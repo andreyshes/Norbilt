@@ -61,7 +61,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 	const cityServiceSlugs = [
 		"handyman", "drywall-repair", "finish-carpentry", "door-window",
 		"flooring", "bathroom-remodel", "kitchen-remodel",
-		"lighting", "home-repair",
+		"lighting", "home-repair", "general-contractor",
+		"home-renovation", "home-additions", "construction-defect-repair",
 	];
 
 	locationKeys.forEach((location) => {
@@ -74,11 +75,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		cityServiceSlugs.forEach((service) => {
 			routes.push({
 				url: `${baseUrl}/locations/${location}/${service}`,
-				lastModified: new Date("2026-07-09"),
+				lastModified: new Date("2026-12-01"),
 				changeFrequency: "monthly",
 				priority: 0.7,
 			});
 		});
+	});
+
+	// Commercial — 9 cities only
+	const commercialCities = ["vancouver", "camas", "ridgefield", "battle-ground", "washougal", "hazel-dell", "salmon-creek", "orchards", "mill-plain"];
+	commercialCities.forEach((city) => {
+		routes.push({ url: `${baseUrl}/locations/${city}/commercial`, lastModified: new Date("2026-12-01"), changeFrequency: "monthly", priority: 0.7 });
+	});
+
+	// Crown molding — 2 cities only
+	["vancouver", "camas"].forEach((city) => {
+		routes.push({ url: `${baseUrl}/locations/${city}/crown-molding`, lastModified: new Date("2026-12-01"), changeFrequency: "monthly", priority: 0.7 });
 	});
 
 	// 4. Add Main Service Pages — only slugs that have a real /services/[slug]/page.tsx
@@ -92,6 +104,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		"flooring",
 		"door-window",
 		"lighting",
+		"general-contractor",
+		"home-renovation",
+		"home-additions",
+		"commercial",
+		"construction-defect-repair",
+		"crown-molding",
+		"deck-repair",
+		"dry-rot-repair",
+		"grab-bar-installation",
+		"fence-repair",
 	];
 	servicePageSlugs.forEach((service) => {
 		routes.push({
@@ -479,6 +501,42 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		{
 			url: `${baseUrl}/blog/finish-carpentry-cost-ridgefield-wa`,
 			lastModified: new Date("2026-10-26"),
+			changeFrequency: "monthly",
+			priority: 0.9,
+		},
+		{
+			url: `${baseUrl}/blog/home-addition-cost-clark-county-wa`,
+			lastModified: new Date("2026-12-01"),
+			changeFrequency: "monthly",
+			priority: 0.9,
+		},
+		{
+			url: `${baseUrl}/blog/adu-in-law-suite-guide-clark-county-wa`,
+			lastModified: new Date("2026-12-01"),
+			changeFrequency: "monthly",
+			priority: 0.9,
+		},
+		{
+			url: `${baseUrl}/blog/crown-molding-installation-cost-vancouver-wa`,
+			lastModified: new Date("2026-12-01"),
+			changeFrequency: "monthly",
+			priority: 0.9,
+		},
+		{
+			url: `${baseUrl}/blog/dry-rot-repair-signs-pacific-northwest-homes`,
+			lastModified: new Date("2026-12-01"),
+			changeFrequency: "monthly",
+			priority: 0.9,
+		},
+		{
+			url: `${baseUrl}/blog/deck-repair-vs-replacement-clark-county-wa`,
+			lastModified: new Date("2026-12-01"),
+			changeFrequency: "monthly",
+			priority: 0.9,
+		},
+		{
+			url: `${baseUrl}/blog/aging-in-place-grab-bars-bathroom-safety-vancouver-wa`,
+			lastModified: new Date("2026-12-01"),
 			changeFrequency: "monthly",
 			priority: 0.9,
 		},

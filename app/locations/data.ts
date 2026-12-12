@@ -32,6 +32,8 @@ export interface ServiceData {
 	features: string[];
 	types?: ServiceType[];
 	faqs?: ServiceFaq[];
+	/** If set, only these city slugs get a city×service page. Others return 404. */
+	limitToCities?: string[];
 }
 
 export const locationsData: Record<string, CityData> = {
@@ -827,6 +829,243 @@ export const servicesData: Record<string, ServiceData> = {
 			{
 				q: "Is your home repair work guaranteed?",
 				a: "Yes. All Norbilt home repair work is backed by our 1-year workmanship warranty. If anything we repaired fails due to workmanship, we return and fix it at no charge.",
+			},
+		],
+	},
+
+	"home-renovation": {
+		title: "Home Renovation",
+		description:
+			"Home renovation is about updating what you have — refreshing multiple rooms, modernizing older finishes, and improving livability without necessarily moving walls or changing layouts. Norbilt handles whole-home interior updates and multi-room renovation scopes throughout Clark County: new flooring throughout, fresh trim packages, updated bathrooms, kitchen cosmetic refreshes, and fixture upgrades across multiple spaces in a single coordinated project. One contractor, one estimate, one point of contact from start to finish.",
+		process:
+			"We start with a full walkthrough of your home to assess what you want updated, in what order, and what's driving the project — presale prep, lifestyle upgrade, or catching up on deferred maintenance. We provide a flat-rate written estimate covering the full scope. Work typically proceeds room by room to minimize disruption. Where permits are required, we pull them. You get a finished, clean home with no coordination required on your end.",
+		features: [
+			"Whole-Home Interior Updates",
+			"Multi-Room Coordination",
+			"Pre-Sale Prep",
+			"Phased Renovation",
+			"Flooring, Trim & Fixtures",
+			"Licensed & Insured in WA",
+		],
+		faqs: [
+			{
+				q: "What's the difference between home renovation and home remodeling?",
+				a: "The terms are often used interchangeably, but in practice renovation tends to mean updating existing spaces — new finishes, fixtures, flooring, and trim without changing the layout. Remodeling usually implies a larger structural change like removing a wall or reconfiguring a kitchen. Norbilt handles both. If your project is primarily cosmetic updates across multiple rooms, renovation is the right term. If you're changing the layout of a kitchen or bath, that's a remodel.",
+			},
+			{
+				q: "What does a home renovation project include?",
+				a: "A typical home renovation might include new LVP flooring throughout the main level, crown molding and updated baseboard in the living areas, a bathroom cosmetic refresh (new vanity, tile, fixtures), a kitchen update (new countertops, backsplash, hardware), and updated lighting throughout. We scope the full list during a site walkthrough and price it as a single coordinated project.",
+			},
+			{
+				q: "How much does home renovation cost in Clark County WA?",
+				a: "Cost depends heavily on scope. A single-room cosmetic update runs $800–$5,000. A multi-room renovation covering flooring, trim, bathroom, and kitchen cosmetics might run $12,000–$35,000. Full whole-home renovations with structural work run higher. We provide free written estimates — no vague ranges, no surprise changes.",
+			},
+			{
+				q: "Should I renovate before selling my home?",
+				a: "Often yes — the right updates make a measurable difference on sale price and time on market. We've done pre-sale prep for many Clark County homeowners. The best-return projects are typically flooring replacement, fresh trim and paint, bathroom cosmetic refreshes, and kitchen hardware/countertop updates. We'll tell you honestly which updates are worth it at your price point.",
+			},
+			{
+				q: "Can you work in phases over several months?",
+				a: "Yes. We work on phased renovation scopes regularly — many homeowners prefer to spread out the work and cost. We document the full scope upfront so the pricing is established, then schedule phases as your timeline allows.",
+			},
+		],
+	},
+
+	"home-additions": {
+		title: "Home Additions & In-Law Suites",
+		description:
+			"Adding space to your home — whether it's a new room off the back, a garage conversion, or a detached ADU for a family member — is one of the highest-value investments a Clark County homeowner can make. Norbilt handles room additions, bump-outs, garage conversions to living space, and in-law suite construction as a licensed Washington general contractor. We manage the full process: coordinating design, pulling permits, and building from framing through finish work.",
+		process:
+			"We start with a site assessment and a conversation about what you want to accomplish — extra bedroom, in-law suite, home office, or added living space. We work with a designer or engineer for plans if the scope requires it. Once plans are drawn, we submit for permits through the appropriate jurisdiction. Construction begins once permits are approved. We handle all finish work in-house.",
+		features: [
+			"Room Additions",
+			"Garage Conversions",
+			"ADU / In-Law Suites",
+			"Bump-Outs",
+			"Permit Management",
+			"Licensed & Insured in WA",
+		],
+		faqs: [
+			{
+				q: "What types of home additions does Norbilt handle?",
+				a: "We handle room additions (adding a new room to an existing structure), bump-outs (extending an existing room), garage conversions (converting an attached or detached garage to conditioned living space), and ADU / in-law suite construction. We do not build second stories or new construction homes.",
+			},
+			{
+				q: "Do home additions require a permit in Clark County?",
+				a: "Yes — all room additions, garage conversions, and ADU construction require permits in Clark County. The permit jurisdiction depends on your address: City of Vancouver, City of Camas, City of Battle Ground, City of Ridgefield, City of Washougal, or Clark County Community Development for unincorporated areas. Norbilt handles the permit application as part of the project.",
+			},
+			{
+				q: "How long does a room addition take?",
+				a: "A typical room addition — foundation, framing, rough-in, insulation, drywall, finish — takes 6–12 weeks from permit approval, depending on scope. Garage conversions with no foundation work are typically 4–8 weeks. We provide a written schedule during the estimate.",
+			},
+			{
+				q: "What are the rules for ADUs and in-law suites in Clark County?",
+				a: "ADU rules vary by jurisdiction in Clark County. Each city and Clark County have different requirements for size, setbacks, and owner-occupancy. We describe the general process and connect you with the right permit office during the estimate. We recommend verifying the specific rules for your property with your permit authority before committing to a scope.",
+				// <!-- VERIFY: check current Clark County ADU rules for accuracy before publishing -->
+			},
+			{
+				q: "How much does a room addition cost in Clark County?",
+				a: "Room addition costs vary significantly by size, foundation type, and finish level. A simple bump-out addition runs considerably less than a full framed addition with new foundation. We provide free written estimates after a site walkthrough — without seeing the specific site and scope, any number we quote here would be misleading.",
+				// <!-- VERIFY: add price range if comfortable -->
+			},
+		],
+	},
+
+	"commercial": {
+		title: "Commercial Handyman & Building Maintenance",
+		description:
+			"Norbilt provides commercial handyman and building maintenance services for businesses, property managers, and facility management companies in Clark County. We handle tenant improvement work, restroom accessory and partition installs, door and hardware repair, drywall and ceiling tile repair, and general facility maintenance punch lists. Certificate of insurance available. After-hours scheduling available for occupied businesses.",
+		process:
+			"We assess the scope, provide a written estimate, and coordinate scheduling around your business hours. For after-hours work, we schedule arrivals after close and secure the space before we leave. We submit our COI to property managers and national GC subcontractor programs on request. Work is completed to commercial code standards under WA License NORBI**741CS.",
+		features: [
+			"Tenant Improvements",
+			"Facility Maintenance",
+			"Door & Hardware Repair",
+			"Drywall & Ceiling Repair",
+			"After-Hours Available",
+			"COI Available",
+		],
+		limitToCities: ["vancouver", "camas", "ridgefield", "battle-ground", "washougal", "hazel-dell", "salmon-creek", "orchards", "mill-plain"],
+		faqs: [
+			{
+				q: "What commercial work does Norbilt handle?",
+				a: "We handle tenant improvement work (drywall, flooring, trim, paint prep), restroom partition and accessory installs, door and hardware repair and replacement, drywall and ceiling tile repair, and general punch list and maintenance work for commercial properties in Clark County. We also work as a subcontractor for national facility management companies on a per-task basis.",
+			},
+			{
+				q: "Can you work after hours for occupied businesses?",
+				a: "Yes. We schedule around business hours for active retail, office, and hospitality locations. Early morning, evening, and weekend scheduling is available. We stage materials in advance and work efficiently to minimize any disruption.",
+			},
+			{
+				q: "Do you provide a certificate of insurance for commercial work?",
+				a: "Yes. Norbilt carries $1M in liability insurance and can provide a COI naming your property management company or general contractor as additional insured on request.",
+			},
+			{
+				q: "Do you work as a subcontractor for facility management companies?",
+				a: "Yes. We have worked as a local subcontractor for facility management programs in Clark County. We can submit our license, insurance, and work history for vendor onboarding on request.",
+			},
+		],
+	},
+
+	"construction-defect-repair": {
+		title: "Construction Defect & Water Damage Repair",
+		description:
+			"When a previous contractor left something wrong, or when water has worked its way into walls, framing, or flooring, Norbilt handles the assessment and rebuild. We repair builder defects and poor prior workmanship, dry rot and rot-damaged trim and siding, water intrusion damage from leaking windows and doors, and post-water-damage rebuilds — drywall, flooring, and trim — after mitigation is complete. We document our findings clearly, which supports insurance and HOA claims.",
+		process:
+			"We start with a thorough assessment: identifying the source of water intrusion or defective work, determining the full extent of damage, and providing a written scope of repair. We do not patch over problems — we trace them to the source and fix the underlying cause before closing the wall. Post-mitigation rebuilds can begin once a mitigation company has cleared the area.",
+		features: [
+			"Builder Defect Repair",
+			"Dry Rot & Rot Removal",
+			"Water Intrusion Repair",
+			"Post-Damage Rebuild",
+			"Insurance Documentation",
+			"Licensed & Insured in WA",
+		],
+		faqs: [
+			{
+				q: "What is construction defect repair?",
+				a: "Construction defect repair addresses problems left by poor or incorrect original construction — gaps in flashing, improperly installed windows or doors, inadequate waterproofing, wood that was set in moisture, and structural issues from builder shortcuts. Norbilt identifies the defect, removes damaged material, corrects the underlying issue, and restores the finish.",
+			},
+			{
+				q: "Do you do mold remediation or water extraction?",
+				a: "No — Norbilt handles repair and rebuild after water damage, not emergency extraction or mold remediation. Those require specialized equipment and certification. We work after a mitigation company has extracted water and dried the structure. We can rebuild the drywall, flooring, trim, and finish work once the area is cleared.",
+				// <!-- VERIFY: Andrey to confirm this boundary is accurate for all project types -->
+			},
+			{
+				q: "What is dry rot and what does repair involve?",
+				a: "Dry rot is fungal decay in wood caused by repeated moisture exposure. In Clark County's wet climate, it's most common in exterior trim, window and door sills, siding, and any wood in contact with the ground or exposed to drainage issues. Repair involves removing all rotted wood, treating adjacent areas, and replacing with new material — usually with paint-grade or moisture-resistant wood appropriate to the location.",
+			},
+			{
+				q: "Can you help document damage for an insurance claim?",
+				a: "We provide detailed written scopes of repair that describe the damage found, its likely cause, and the work required to restore it. Many Clark County homeowners have used our documentation to support homeowner's insurance or HOA warranty claims. We are not public adjusters and do not negotiate with insurers on your behalf.",
+			},
+			{
+				q: "Do you repair window and door leaks?",
+				a: "Yes. Window and door leak repair is one of the most common calls in Clark County's wet climate. We identify the entry point — often failed flashing, caulk, or improper installation — fix the source, and restore any interior damage to drywall, trim, or flooring.",
+			},
+		],
+	},
+
+	"crown-molding": {
+		title: "Crown Molding & Trim Installation",
+		description:
+			"Crown molding is one of the most impactful upgrades a homeowner can make — it adds architectural character, visual height, and a finished quality that builder-grade homes rarely have from the start. Norbilt installs crown molding, cove molding, coffered ceiling details, wainscoting, chair rail, and full custom trim packages throughout Clark County. Every piece is hand-fit to your actual walls, coped at inside corners for tight joints, and nailed cleanly before you paint.",
+		process:
+			"We measure every wall and ceiling angle in the room before cutting anything. Inside corners are coped — not mitered — for joints that stay tight as the house moves seasonally. Outside corners are mitered to degree. Nail holes are filled and sanded before we leave. A single room (crown, baseboard, door casing) is typically completed in one day, leaving it ready to paint.",
+		features: [
+			"Crown Molding",
+			"Cove & Coffered Details",
+			"Wainscoting & Chair Rail",
+			"Door & Window Casing",
+			"Baseboard Install",
+			"Precision Coped Joints",
+		],
+		limitToCities: ["vancouver", "camas"],
+		faqs: [
+			{
+				q: "What is crown molding installation?",
+				a: "Crown molding is a decorative trim profile installed at the junction of walls and ceilings. It frames rooms, adds architectural detail, and visually raises the ceiling line. Profiles range from simple 3-inch cove to elaborate multi-piece built-up crown. We install everything from standard paint-grade profiles to custom stacked assemblies.",
+			},
+			{
+				q: "How much does crown molding installation cost in Vancouver WA?",
+				a: "Crown molding installation in Clark County typically runs $8–$18 per linear foot installed, depending on profile complexity, ceiling height, and room shape. A standard 12×14 living room might be $450–$900 fully installed. Built-up stacked crown and coffered ceilings run higher. We provide free written estimates — the number is based on your specific room, not a generic average.",
+			},
+			{
+				q: "What's the difference between coped and mitered inside corners?",
+				a: "Mitered inside corners (two pieces cut at 45°) look fine initially but open as wood expands and contracts seasonally. Coped corners (one piece cut to follow the profile of the other) stay tight year-round. Norbilt copes all inside corners as standard practice. It takes longer but produces joints that last.",
+			},
+			{
+				q: "Can crown molding be installed in rooms with cathedral or vaulted ceilings?",
+				a: "Crown molding on vaulted ceilings requires spring-angle calculations and compound miter cuts — it's significantly more complex than standard flat-ceiling installation. We handle vaulted crown installation, though we recommend a site walkthrough before quoting since every vault is different.",
+			},
+			{
+				q: "Do you install wainscoting and chair rail too?",
+				a: "Yes. We install traditional raised-panel wainscoting, beadboard wainscoting, board and batten, chair rail, and picture rail. These are frequently done as part of the same trim package as crown molding — one project, one visit, one consistent finish.",
+			},
+		],
+	},
+
+	"general-contractor": {
+		title: "General Contractor",
+		description:
+			"A licensed general contractor manages the full scope of a project — estimating, permitting, coordinating trades, and delivering a finished result. Norbilt is a licensed Washington State general contractor (WA Lic. NORBI**741CS) specializing in residential remodeling, home repair, and light commercial work throughout Clark County. We handle everything from a one-day punch list to a full kitchen or bathroom gut remodel, with a written flat-rate estimate and 1-year workmanship warranty on every job.",
+		process:
+			"We start with a site walkthrough and a written estimate. For permitted scopes, we prepare and submit the permit application and schedule inspections. We coordinate any required specialty trades — electricians, plumbers — while handling all finish and carpentry work directly. You get one point of contact from start to finish, and a final walkthrough to confirm every item is closed out before we leave the job site.",
+		features: [
+			"Full Residential Remodels",
+			"Permit Management",
+			"Multi-Trade Coordination",
+			"Home Repairs & Maintenance",
+			"Kitchen & Bath Renovation",
+			"Licensed & Insured in WA",
+		],
+		faqs: [
+			{
+				q: "What is a licensed general contractor?",
+				a: "A licensed general contractor in Washington State holds an active state contractor license, is bonded, and carries liability insurance. They can legally take on remodeling and repair work above the monetary threshold set by state law, pull permits, and coordinate specialty trades. Norbilt holds WA License NORBI**741CS and carries $1M in liability insurance.",
+			},
+			{
+				q: "What's the difference between a general contractor and a handyman?",
+				a: "In Washington State, unlicensed handymen can legally work only on projects below a certain dollar threshold. A licensed GC can take on any residential or commercial scope, pull permits, and legally coordinate subcontractors. For larger remodels — full kitchens, bathrooms, room additions, structural changes — a licensed GC is both legally required and the right choice for the job.",
+			},
+			{
+				q: "When do I need a general contractor instead of a handyman?",
+				a: "You need a licensed GC whenever the project involves permits (structural changes, plumbing relocation, electrical work), when the total project cost exceeds the threshold where unlicensed work becomes illegal in WA, or when the scope involves coordinating multiple trades. Norbilt will tell you honestly during the estimate whether your project requires a licensed contractor.",
+			},
+			{
+				q: "Does Norbilt pull permits?",
+				a: "Yes. We pull all required permits through the appropriate jurisdiction — City of Vancouver, City of Camas, City of Battle Ground, or Clark County Community Development, depending on your property's location. Permit fees are included in the project estimate so there are no surprises.",
+			},
+			{
+				q: "What areas does Norbilt serve as a general contractor?",
+				a: "We serve all of Clark County, WA — including Vancouver, Camas, Ridgefield, Battle Ground, Washougal, Brush Prairie, Felida, Hazel Dell, Salmon Creek, Five Corners, Orchards, Mill Plain, and Lake Shore. We do not serve Oregon or any area outside Clark County.",
+			},
+			{
+				q: "How do I get a general contractor estimate?",
+				a: "Call or text (360) 216-9920, or submit your project through the online estimate form. We schedule same-week walkthroughs for most Clark County locations and provide a flat-rate written estimate — no hourly billing, no surprises.",
+			},
+			{
+				q: "Is Norbilt's work covered by a warranty?",
+				a: "Yes. All Norbilt work is covered by a 1-year workmanship warranty. If anything fails due to our workmanship within the warranty period, we return and fix it at no charge.",
 			},
 		],
 	},

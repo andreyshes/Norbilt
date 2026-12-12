@@ -7,15 +7,21 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const serviceLinks = [
 	{ name: "Home Remodeling", href: "/remodeling" },
+	{ name: "General Contractor", href: "/services/general-contractor" },
+	{ name: "Home Renovation", href: "/services/home-renovation" },
+	{ name: "Home Additions", href: "/services/home-additions" },
 	{ name: "Kitchen Remodeling", href: "/services/kitchen-remodel" },
 	{ name: "Bathroom Remodeling", href: "/services/bathroom-remodel" },
 	{ name: "Finish Carpentry", href: "/services/finish-carpentry" },
+	{ name: "Crown Molding", href: "/services/crown-molding" },
 	{ name: "Flooring", href: "/services/flooring" },
 	{ name: "Drywall Repair", href: "/services/drywall-repair" },
 	{ name: "Door & Window Repair", href: "/services/door-window" },
 	{ name: "Lighting & Fixtures", href: "/services/lighting" },
 	{ name: "Home Repair", href: "/services/home-repair" },
 	{ name: "Handyman Services", href: "/services/handyman" },
+	{ name: "Deck Repair", href: "/services/deck-repair" },
+	{ name: "Dry Rot Repair", href: "/services/dry-rot-repair" },
 ];
 
 const locationLinks = [

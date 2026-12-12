@@ -20,6 +20,9 @@ import {
 	BadgeCheck,
 	DollarSign,
 	Zap,
+	Building2,
+	Layers,
+	PlusSquare,
 } from "lucide-react";
 import Link from "next/link";
 import { locationsData } from "../../data";
@@ -32,6 +35,12 @@ const iconMap: Record<string, any> = {
 	"flooring": Paintbrush,
 	"kitchen-bath": Lightbulb,
 	"home-repair": Home,
+	"general-contractor": HardHat,
+	"home-renovation": Paintbrush,
+	"home-additions": PlusSquare,
+	"commercial": Building2,
+	"construction-defect-repair": Wrench,
+	"crown-molding": Layers,
 };
 
 function getHeroIntro(city: any, cityNameShort: string, serviceSlug: string, serviceTitle: string): string {
@@ -61,6 +70,12 @@ function getTimelineFaq(serviceSlug: string, cityNameShort: string): string {
 		"door-window": `Door and window installs in ${cityNameShort} usually take a few hours per unit. A full door replacement including trim typically wraps in half a day.`,
 		"home-repair": `Home repair timelines in ${cityNameShort} vary by scope. Most single-item repairs finish in a few hours; multi-item punch lists are typically done in one visit.`,
 		"lighting": `Lighting and fixture swaps in ${cityNameShort} usually run 1–3 hours per fixture. Recessed lighting installations take a half-day to full day depending on the number of cans.`,
+		"general-contractor": `General contractor project timelines in ${cityNameShort} vary by scope — from a half-day repair visit to a 6-week full kitchen or bathroom remodel. We provide a detailed written schedule with every estimate so you know exactly what to expect.`,
+		"home-renovation": `A whole-home renovation in ${cityNameShort} is typically scheduled across 1–3 weeks depending on the number of rooms in scope. Single-room cosmetic updates wrap in 1–2 days. We plan the sequence to minimize disruption and give you a written timeline before work starts.`,
+		"home-additions": `Room addition timelines in ${cityNameShort} depend heavily on permit approval speed and scope. Once permits are approved, a framed room addition typically takes 6–10 weeks from groundwork to finish. Garage conversions with no structural changes run 4–8 weeks.`,
+		"commercial": `Commercial work in ${cityNameShort} is scheduled around your business hours. Single-trade punch list work is typically completed in one visit. Multi-trade tenant improvement scopes are phased over days to weeks and planned to minimize disruption to operations.`,
+		"construction-defect-repair": `Construction defect and water damage repair timelines vary by the extent of damage found. A typical water damage rebuild — drywall, flooring, and trim — takes 3–7 days once mitigation is complete and the area is dried out. We assess the full scope and give you a written timeline at the estimate.`,
+		"crown-molding": `Crown molding installation in a standard room in ${cityNameShort} takes one day from measuring to filling nail holes. Larger scopes covering multiple rooms, wainscoting, and built-up profiles are typically completed in 2–3 days. Ready to paint when we leave.`,
 	};
 	return timelines[serviceSlug] || `Most projects in ${cityNameShort} finish in 1–2 days. We give you a written timeline before any work begins.`;
 }

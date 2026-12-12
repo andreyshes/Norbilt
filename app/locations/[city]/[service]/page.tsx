@@ -6,7 +6,8 @@ import { Metadata } from "next";
 export async function generateStaticParams() {
 	const params = [];
 	for (const city of Object.keys(locationsData)) {
-		for (const service of Object.keys(servicesData)) {
+		for (const [service, serviceData] of Object.entries(servicesData)) {
+			if (serviceData.limitToCities && !serviceData.limitToCities.includes(city)) continue;
 			params.push({ city, service });
 		}
 	}
@@ -37,6 +38,12 @@ export async function generateMetadata({ params }: any): Promise<Metadata> {
 		"bathroom-remodel": `Bathroom Remodeling in ${cityName} WA | Licensed Contractor | Norbilt`,
 		"kitchen-remodel": `Kitchen Remodeling in ${cityName} WA | Licensed Contractor | Norbilt`,
 		"lighting": `Lighting & Fixtures in ${cityName} WA | Licensed Installation | Norbilt`,
+		"general-contractor": `General Contractor in ${cityName} WA | Licensed & Bonded | Norbilt`,
+		"home-renovation": `Home Renovation in ${cityName} WA | Multi-Room Updates | Norbilt`,
+		"home-additions": `Home Additions in ${cityName} WA | Room Additions & ADUs | Norbilt`,
+		"commercial": `Commercial Handyman in ${cityName} WA | Facility Maintenance | Norbilt`,
+		"construction-defect-repair": `Construction Defect Repair in ${cityName} WA | Water Damage | Norbilt`,
+		"crown-molding": `Crown Molding Installation in ${cityName} WA | Trim & Finish | Norbilt`,
 	};
 
 	const descMap: Record<string, string> = {
@@ -50,6 +57,12 @@ export async function generateMetadata({ params }: any): Promise<Metadata> {
 		"bathroom-remodel": `Licensed bathroom remodeling in ${cityName}, WA. Full gut remodels, tub-to-shower conversions, vanity & tile. Free same-week estimate.`,
 		"kitchen-remodel": `Licensed kitchen remodeling in ${cityName}, WA. Full remodels, cabinet replacement, countertops & backsplash. Free same-week estimate.`,
 		"lighting": `Licensed lighting & fixture installation in ${cityName}, WA. Ceiling fans, recessed lighting & fixture upgrades. Free estimate.`,
+		"general-contractor": `Licensed general contractor in ${cityName}, WA. Kitchen & bath remodels, finish carpentry, drywall, permits & more. Free written estimate.`,
+		"home-renovation": `Home renovation in ${cityName}, WA — flooring, trim, bathroom & kitchen updates across multiple rooms. Licensed contractor. Free written estimate.`,
+		"home-additions": `Licensed room additions, garage conversions & in-law suites in ${cityName}, WA. Permit management included. Free written estimate.`,
+		"commercial": `Commercial handyman & building maintenance in ${cityName}, WA. Tenant improvements, door repair, drywall. COI available. After-hours scheduling.`,
+		"construction-defect-repair": `Construction defect & water damage repair in ${cityName}, WA. Dry rot, water intrusion, builder defects & post-damage rebuild. Free written estimate.`,
+		"crown-molding": `Crown molding & trim installation in ${cityName}, WA. Coped joints, wainscoting, casing & built-up profiles. Licensed. Free estimate.`,
 	};
 
 	const shortTitle = titleMap[serviceSlug] ?? `${serviceData.title} in ${cityName} WA | Licensed & 5-Star Rated | Norbilt`;
@@ -91,6 +104,7 @@ export default async function Page({ params }: any) {
 	const service = servicesData[resolvedParams.service];
 
 	if (!city || !service) return notFound();
+	if (service.limitToCities && !service.limitToCities.includes(resolvedParams.city)) return notFound();
 
 	return (
 		<ServicePageClient
