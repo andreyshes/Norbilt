@@ -210,7 +210,7 @@ export default function CityLandingClient({ city, citySlug }: any) {
 				</div>
 
 				<div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-					{Object.entries(servicesData).filter(([slug, service]) =>
+					{Object.entries(servicesData).filter(([, service]) =>
 						!service.limitToCities || service.limitToCities.includes(citySlug)
 					).map(([slug, service]) => {
 						const Icon = iconMap[slug] || Wrench;
