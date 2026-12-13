@@ -127,20 +127,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 	// 6. Reviews, Pricing, Portfolio, FAQ, AI tools
 	routes.push(
 		{
-			url: `${baseUrl}/photo-estimate`,
-			lastModified: new Date("2026-07-09"),
-			changeFrequency: "monthly",
-			priority: 0.8,
-		},
-		{
-			url: `${baseUrl}/renovation-advisor`,
-			lastModified: new Date("2026-07-09"),
-			changeFrequency: "monthly",
-			priority: 0.8,
-		},
-	);
-	routes.push(
-		{
 			url: `${baseUrl}/calculator`,
 			lastModified: new Date("2026-04-15"),
 			changeFrequency: "monthly",

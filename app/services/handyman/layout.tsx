@@ -25,7 +25,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 				"name": "Do I need a licensed handyman in Vancouver WA?",
 				"acceptedAnswer": {
 					"@type": "Answer",
-					"text": "In Washington State, repair work above a set dollar amount requires a licensed contractor. As a result, hiring a registered WA General Contractor like Norbilt protects you legally and ensures the work meets code. In fact, unlicensed repair work can affect your home insurance and future resale value.",
+					"text": "Under RCW 18.27, Washington State requires contractor registration for all paid construction and repair work — there is no dollar threshold. Hiring a registered WA General Contractor like Norbilt protects you legally and ensures work meets code. Unlicensed repair work can affect your home insurance and future resale value.",
 				},
 			},
 			{

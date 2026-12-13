@@ -208,8 +208,8 @@ export default function BathroomRemodel() {
 								DIY vs. Hiring a Licensed Contractor
 							</h2>
 							<p className="text-[#A7C4B5] leading-relaxed">
-								Washington State requires a licensed contractor for bathroom
-								remodel work above a certain dollar threshold. Beyond the legal
+								Under RCW 18.27, Washington State requires a licensed contractor for all paid
+								construction and repair work — there is no dollar threshold. Beyond the legal
 								requirement, tile work done incorrectly leads to cracking and
 								water intrusion within 1–3 years. We regularly re-do DIY tile
 								jobs for homeowners who are now dealing with moisture damage

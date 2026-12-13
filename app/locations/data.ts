@@ -937,7 +937,7 @@ export const servicesData: Record<string, ServiceData> = {
 			},
 			{
 				q: "How much does home renovation cost in Clark County WA?",
-				a: "Cost depends heavily on scope. A single-room cosmetic update runs $800–$5,000. A multi-room renovation covering flooring, trim, bathroom, and kitchen cosmetics might run $12,000–$35,000. Full whole-home renovations with structural work run higher. We provide free written estimates — no vague ranges, no surprise changes.",
+				a: "Cost depends heavily on scope, materials, and how many rooms are involved. A single-room cosmetic update (flooring, trim, one bathroom) runs considerably less than a multi-room renovation covering flooring, trim, bathroom, and kitchen cosmetics throughout the main level. Full whole-home renovations with structural work run higher. We provide free written estimates after a site walkthrough — no vague ranges, no surprise changes.",
 			},
 			{
 				q: "Should I renovate before selling my home?",

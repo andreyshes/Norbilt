@@ -18,7 +18,7 @@ import SectionHeader from "@/app/components/SectionHeader";
 
 export const metadata = {
 	title: "Home Repair Vancouver WA | Licensed | Norbilt",
-	description: "Licensed home repair contractor near you in Vancouver WA & Clark County. Drywall, fixtures, doors, weatherization & more. Bonded & insured.",
+	description: "Licensed home repair contractor near you in Vancouver WA & Clark County. Drywall, fixtures, doors, weatherization & more. Bonded & insured. Free written estimates.",
 	alternates: { canonical: "https://www.norbilt.com/services/home-repair" },
 	openGraph: {
 		title: "Home Repairs Near Me Vancouver WA | Norbilt",
@@ -527,7 +527,7 @@ export default function HomeRepairPage() {
 				</div>
 			</section>
 
-			
+
 			{/* HANDYMAN CROSS-LINK */}
 			<section className="py-8 bg-[#FFFBEA] border-y border-[#FFB800]/30">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">

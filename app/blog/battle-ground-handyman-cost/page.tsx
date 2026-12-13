@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Handyman Services Battle Ground WA | Norbilt",
+	title: "Handyman Cost in Battle Ground WA | Norbilt",
 	description:
 		"Looking for a handyman in Battle Ground WA? Real 2026 pricing for home repairs, drywall, fixtures, doors, and punch lists in Battle Ground and north Clark.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/battle-ground-handyman-cost",
 	},
 	openGraph: {
-		title: "Handyman Services Battle Ground WA | Norbilt",
+		title: "Handyman Cost in Battle Ground WA | Norbilt",
 		description:
 			"Real 2026 handyman costs in Battle Ground WA. Hourly rates, job-by-job pricing for common repairs, and what to know before hiring in north Clark County.",
 		url: "https://www.norbilt.com/blog/battle-ground-handyman-cost",

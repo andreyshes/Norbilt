@@ -535,7 +535,7 @@ export default function ServicesPage() {
 							},
 							{
 								q: "Why hire a licensed contractor instead of a handyman?",
-								a: "In Washington State, repair work above a certain dollar threshold legally requires a licensed contractor. A licensed general contractor carries proper insurance, is bonded, and performs work that meets state code — which protects your home value and homeowner's insurance coverage.",
+								a: "Under RCW 18.27, Washington State requires contractor registration for all paid construction and repair work — there is no dollar threshold. A licensed general contractor carries proper insurance, is bonded, and performs work that meets state code — which protects your home value and homeowner's insurance coverage.",
 							},
 							{
 								q: "How long do most home repair jobs take?",
