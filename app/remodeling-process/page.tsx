@@ -2,14 +2,14 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling Process: What to Expect | Norbilt Vancouver WA",
+	title: "Home Remodeling Process | Norbilt Vancouver WA",
 	description:
-		"Walk through Norbilt's 6-step remodeling process — from free on-site estimate to final walkthrough. What to expect, how long it takes, and what causes delays in Clark County WA.",
+		"Walk through Norbilt's 6-step remodeling process — from free on-site estimate to final walkthrough. What to expect, how long it takes, and what causes.",
 	alternates: {
 		canonical: "https://www.norbilt.com/remodeling-process",
 	},
 	openGraph: {
-		title: "Home Remodeling Process: What to Expect | Norbilt Vancouver WA",
+		title: "Home Remodeling Process | Norbilt Vancouver WA",
 		description:
 			"Norbilt's 6-step remodeling process explained — estimate, contract, materials, demo, installation, and final walkthrough. Real timelines and honest answers.",
 		url: "https://www.norbilt.com/remodeling-process",

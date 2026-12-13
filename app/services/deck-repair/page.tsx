@@ -67,9 +67,9 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Deck Repair Vancouver WA | Rotted Boards & Structural Repair | Norbilt",
+	title: "Deck Repair Vancouver WA | Norbilt",
 	description:
-		"Licensed deck repair in Vancouver WA and Clark County. Rotted boards, joist and beam repair, ledger flashing, railing repair. Honest repair vs. replace assessment. Free written estimate.",
+		"Licensed deck repair in Vancouver WA and Clark County. Rotted boards, joist and beam repair, ledger flashing, railing repair. Honest repair vs.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/deck-repair",
 	},

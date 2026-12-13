@@ -72,9 +72,9 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Dry Rot Repair Vancouver WA | Source-First Rot Repair | Norbilt",
+	title: "Dry Rot Repair Vancouver WA | Norbilt",
 	description:
-		"Licensed dry rot repair in Vancouver WA and Clark County. We find the moisture source, remove all rotted wood, and install new material. WA Lic. NORBI**741CS. Free written estimate.",
+		"Licensed dry rot repair in Vancouver WA and Clark County. We find the moisture source, remove all rotted wood, and install new material. WA Lic.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/dry-rot-repair",
 	},

@@ -171,7 +171,7 @@ const schema = {
 export const metadata = {
 	title: "General Contractor Vancouver WA | Licensed | Norbilt",
 	description:
-		"Licensed general contractor in Vancouver WA. Kitchen & bath remodels, finish carpentry, drywall, flooring, permits & more. Free written estimate. Serving all Clark County.",
+		"Licensed general contractor in Vancouver WA. Kitchen & bath remodels, finish carpentry, drywall, flooring, permits & more. Free written estimate.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/general-contractor",
 	},

@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, XCircle, Phone, MapPin } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Improvement Permits in Clark County WA: What You Need (2026) | Norbilt",
+	title: "Home Improvement Permits Clark County WA | Norbilt",
 	description:
-		"Which home improvement projects require a permit in Clark County WA? A licensed contractor explains what needs a permit, what doesn't, and how to avoid costly mistakes.",
+		"Which home improvement projects require a permit in Clark County WA? A licensed contractor explains what needs a permit, what doesn't, and how to avoid.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/home-improvement-permits-clark-county-wa",
 	},
 	openGraph: {
-		title: "Home Improvement Permits in Clark County WA: What You Need (2026) | Norbilt",
+		title: "Home Improvement Permits Clark County WA | Norbilt",
 		description:
 			"When do you need a permit for home improvement in Clark County WA? Real answers from a licensed contractor — what's required, what's not, and what happens if you skip it.",
 		url: "https://www.norbilt.com/blog/home-improvement-permits-clark-county-wa",

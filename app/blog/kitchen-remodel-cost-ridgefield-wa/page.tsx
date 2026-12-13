@@ -3,11 +3,11 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Kitchen Remodel Cost in Ridgefield WA: 2026 Pricing Guide | Norbilt",
-	description: "How much does a kitchen remodel cost in Ridgefield WA? Real 2026 price ranges for every scope — from a $1,725 cosmetic refresh to a $100,000 custom build — from a licensed contractor.",
+	title: "Kitchen Remodel Cost Ridgefield WA | Norbilt",
+	description: "How much does a kitchen remodel cost in Ridgefield WA? Real 2026 price ranges for every scope — from a $1,725 cosmetic refresh to a $100,000 custom build.",
 	alternates: { canonical: "https://www.norbilt.com/blog/kitchen-remodel-cost-ridgefield-wa" },
 	openGraph: {
-		title: "Kitchen Remodel Cost in Ridgefield WA: 2026 Pricing Guide | Norbilt",
+		title: "Kitchen Remodel Cost Ridgefield WA | Norbilt",
 		description: "Complete 2026 cost guide for kitchen remodels in Ridgefield WA — real price ranges, component costs, neighborhood breakdowns.",
 		url: "https://www.norbilt.com/blog/kitchen-remodel-cost-ridgefield-wa",
 		siteName: "Norbilt", type: "article",

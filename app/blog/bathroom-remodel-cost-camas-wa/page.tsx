@@ -3,8 +3,8 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Bathroom Remodel Camas WA | Licensed Contractor & 2026 Costs | Norbilt",
-	description: "Licensed bathroom remodel contractor in Camas WA — Prune Hill, Lacamas Shores & all neighborhoods. Real 2026 costs from $920 to $35,000+. Free estimate this week. (360) 216-9920.",
+	title: "Bathroom Remodel Camas WA | Norbilt",
+	description: "Licensed bathroom remodel contractor in Camas WA — Prune Hill, Lacamas Shores & all neighborhoods. Real 2026 costs from $920 to $35,000+.",
 	alternates: { canonical: "https://www.norbilt.com/blog/bathroom-remodel-cost-camas-wa" },
 	openGraph: {
 		title: "Bathroom Remodel Cost in Camas WA: 2026 Pricing Guide | Norbilt",

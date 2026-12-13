@@ -214,9 +214,9 @@ export default function ServicePageClient({
 			<section className="py-10 bg-white border-b border-gray-100">
 				<div className="max-w-7xl mx-auto px-6 grid grid-cols-3 gap-8 text-center">
 					<div>
-						<p className="text-2xl font-black">NORBI</p>
+						<p className="text-sm font-black whitespace-nowrap">WA Lic. NORBI**741CS</p>
 						<p className="text-[10px] uppercase font-black text-gray-400">
-							WA Lic. **741CS
+							Licensed Contractor
 						</p>
 					</div>
 					<div>

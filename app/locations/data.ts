@@ -895,7 +895,7 @@ export const servicesData: Record<string, ServiceData> = {
 			},
 			{
 				q: "Do I need a licensed contractor for home repairs in Washington State?",
-				a: "Washington State requires a licensed contractor for repair work above a set dollar threshold. Hiring an unlicensed handyman above that limit is illegal and can void your homeowner's insurance. As a licensed WA General Contractor, every Norbilt repair is legal, insured, and code-compliant.",
+				a: "In Washington, RCW 18.27 requires contractor registration for all paid construction and repair work — there is no dollar threshold below which unlicensed work is legal. Hiring an unlicensed worker is illegal and can void your homeowner's insurance. Norbilt holds WA License NORBI**741CS — every job is code-compliant and insured.",
 			},
 			{
 				q: "How much do home repairs cost near me in Clark County?",
@@ -1086,7 +1086,7 @@ export const servicesData: Record<string, ServiceData> = {
 			},
 			{
 				q: "How much does crown molding installation cost in Vancouver WA?",
-				a: "Crown molding installation in Clark County typically runs $8–$18 per linear foot installed, depending on profile complexity, ceiling height, and room shape. A standard 12×14 living room might be $450–$900 fully installed. Built-up stacked crown and coffered ceilings run higher. We provide free written estimates — the number is based on your specific room, not a generic average.",
+				a: "Crown molding installation in Clark County typically runs $8–$20 per linear foot installed, depending on profile complexity, ceiling height, and room shape. A standard 12×14 living room (roughly 52 LF of crown) typically runs $500–$1,500 fully installed. Built-up stacked crown runs $20–$35/LF. We provide free written estimates — the number is based on your specific room, not a generic average.",
 			},
 			{
 				q: "What's the difference between coped and mitered inside corners?",
@@ -1128,7 +1128,7 @@ export const servicesData: Record<string, ServiceData> = {
 			},
 			{
 				q: "When do I need a general contractor instead of a handyman?",
-				a: "You need a licensed GC whenever the project involves permits (structural changes, plumbing relocation, electrical work), when the total project cost exceeds the threshold where unlicensed work becomes illegal in WA, or when the scope involves coordinating multiple trades. Norbilt will tell you honestly during the estimate whether your project requires a licensed contractor.",
+				a: "You need a licensed GC whenever the project involves permits (structural changes, plumbing relocation, electrical work) or when the scope involves coordinating multiple trades. Under RCW 18.27, contractor registration is required for all paid construction and repair work in Washington — there is no dollar threshold. Norbilt will tell you honestly during the estimate whether your project requires a licensed contractor.",
 			},
 			{
 				q: "Does Norbilt pull permits?",

@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, AlertTriangle, Phone, ShieldCheck } from "luc
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "How to Hire a Licensed Remodeling Contractor in Clark County WA | Norbilt",
+	title: "Hire a Licensed Remodeling Contractor Clark County | Norbilt",
 	description:
-		"Step-by-step guide to hiring a licensed remodeling contractor in Clark County WA. How to verify licenses, what to check before signing, and red flags to avoid — from a licensed Clark County contractor.",
+		"Step-by-step guide to hiring a licensed remodeling contractor in Clark County WA. How to verify licenses, what to check before signing, and red flags to.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/how-to-hire-licensed-remodeling-contractor-clark-county-wa",
 	},
 	openGraph: {
-		title: "How to Hire a Licensed Remodeling Contractor in Clark County WA | Norbilt",
+		title: "Hire a Licensed Remodeling Contractor Clark County | Norbilt",
 		description:
 			"How to verify WA contractor licenses, what to check before signing, and red flags to watch for in Clark County.",
 		url: "https://www.norbilt.com/blog/how-to-hire-licensed-remodeling-contractor-clark-county-wa",

@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Handyman Services in Washougal WA: 2026 Costs & What to Expect | Norbilt",
+	title: "Handyman Services Washougal WA | Norbilt",
 	description:
-		"Honest 2026 pricing for licensed handyman work in Washougal WA. Hourly rates, flat-rate job costs, what Washougal's housing stock means for your project, and how to hire right.",
+		"Honest 2026 pricing for licensed handyman work in Washougal WA. Hourly rates, flat-rate job costs, what Washougal's housing stock means for your project,.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/handyman-services-washougal-wa",
 	},
 	openGraph: {
-		title: "Handyman Services in Washougal WA: 2026 Costs & What to Expect | Norbilt",
+		title: "Handyman Services Washougal WA | Norbilt",
 		description:
 			"2026 handyman pricing for Washougal WA homeowners — hourly rates, job-by-job cost table, and what to know before hiring a contractor in eastern Clark County.",
 		url: "https://www.norbilt.com/blog/handyman-services-washougal-wa",

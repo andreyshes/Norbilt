@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "Deck Repair vs. Replacement in Clark County WA | Norbilt",
 	description:
-		"Should you repair or replace your deck in Clark County? Learn how to tell when repair is the smarter investment and when replacement is unavoidable. Practical guide from a licensed contractor.",
+		"Should you repair or replace your deck in Clark County? Learn how to tell when repair is the smarter investment and when replacement is unavoidable.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/deck-repair-vs-replacement-clark-county-wa",
 	},
@@ -94,7 +94,7 @@ export default function DeckRepairVsReplacement() {
 							Why Clark County Decks Deteriorate Faster
 						</h2>
 						<p className="text-gray-700 leading-relaxed">
-							The Pacific Northwest gets 37–40 inches of annual rainfall, most of it in long, low-intensity wet seasons. That moisture pattern is particularly hard on wood decks: wood gets wet, can't dry out between rain events, stays damp for weeks at a time, and fungal decay takes hold.
+							Vancouver averages roughly 40 inches of rain a year — and totals climb as you head north and east, with Salmon Creek and Battle Ground seeing noticeably more. Most of it falls in long, low-intensity wet seasons. That moisture pattern is particularly hard on wood decks: wood gets wet, can't dry out between rain events, stays damp for weeks at a time, and fungal decay takes hold.
 						</p>
 						<p className="text-gray-700 leading-relaxed">
 							Builder-grade decks in Clark County often have additional risk factors: posts set directly in soil without proper footing isolation, missing post caps that allow water to pool on post tops, inadequate ledger flashing that lets water migrate into the house framing, and horizontal boards without enough gap for drainage.

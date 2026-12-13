@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Finish Carpentry Cost Camas WA | Crown Molding, Trim & Wainscoting | Norbilt",
+	title: "Finish Carpentry Cost Camas WA | Norbilt",
 	description:
-		"How much does finish carpentry cost in Camas, WA? Real 2026 price ranges for crown molding, baseboards, wainscoting & built-ins from a licensed Clark County contractor.",
+		"How much does finish carpentry cost in Camas, WA? Real 2026 price ranges for crown molding, baseboards, wainscoting & built-ins from a licensed Clark.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/finish-carpentry-cost-camas-wa",
 	},
 	openGraph: {
-		title: "Finish Carpentry Cost Camas WA | Crown Molding, Trim & Wainscoting | Norbilt",
+		title: "Finish Carpentry Cost Camas WA | Norbilt",
 		description:
 			"Real 2026 price ranges for crown molding, baseboards, wainscoting & built-ins in Camas WA. From a licensed Clark County contractor.",
 		url: "https://www.norbilt.com/blog/finish-carpentry-cost-camas-wa",

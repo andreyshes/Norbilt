@@ -3,12 +3,12 @@ import { CheckCircle2, MapPin, Phone, ArrowRight } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling Contractor Brush Prairie WA | Kitchen, Bath & More | Norbilt",
+	title: "Home Remodeling Brush Prairie WA | Norbilt",
 	description:
-		"Looking for a home remodeling contractor in Brush Prairie, WA? Kitchen & bath remodels, finish carpentry, flooring & drywall. Licensed, local. Free estimate. (360) 216-9920.",
+		"Looking for a home remodeling contractor in Brush Prairie, WA? Kitchen & bath remodels, finish carpentry, flooring & drywall. Licensed, local.",
 	alternates: { canonical: "https://www.norbilt.com/blog/home-remodeling-brush-prairie-wa" },
 	openGraph: {
-		title: "Home Remodeling Contractor Brush Prairie WA | Kitchen, Bath & More | Norbilt",
+		title: "Home Remodeling Brush Prairie WA | Norbilt",
 		description:
 			"2026 home remodeling costs in Brush Prairie WA — kitchen and bath renovations, finish carpentry, flooring, and drywall. Licensed Clark County contractor. Free estimate.",
 		url: "https://www.norbilt.com/blog/home-remodeling-brush-prairie-wa",

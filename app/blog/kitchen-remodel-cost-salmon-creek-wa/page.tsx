@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "Kitchen Remodel Cost Salmon Creek WA | Norbilt",
 	description:
-		"How much does a kitchen remodel cost in Salmon Creek, WA? Real 2026 price ranges for cabinet refreshes through full gut remodels from a licensed Clark County contractor.",
+		"How much does a kitchen remodel cost in Salmon Creek, WA? Real 2026 price ranges for cabinet refreshes through full gut remodels from a licensed Clark.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/kitchen-remodel-cost-salmon-creek-wa",
 	},

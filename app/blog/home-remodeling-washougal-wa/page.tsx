@@ -2,9 +2,9 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling Washougal WA | Costs & Contractors (2026) | Norbilt",
+	title: "Home Remodeling Washougal WA | Norbilt",
 	description:
-		"Home remodeling in Washougal WA — real 2026 costs for bathroom updates, moisture and water damage repair, and finish work in the Columbia River Gorge corridor. Licensed Clark County contractor.",
+		"Home remodeling in Washougal WA — real 2026 costs for bathroom updates, moisture and water damage repair, and finish work in the Columbia River Gorge.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/home-remodeling-washougal-wa",
 	},

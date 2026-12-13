@@ -85,9 +85,9 @@ const cities = [
 ];
 
 export const metadata = {
-	title: "Commercial Handyman Vancouver WA | Facility Maintenance | Norbilt",
+	title: "Commercial Handyman Vancouver WA | Norbilt",
 	description:
-		"Licensed commercial handyman and building maintenance in Vancouver WA and Clark County. Tenant improvements, door repair, drywall, restroom accessories. COI available. After-hours scheduling.",
+		"Licensed commercial handyman and building maintenance in Vancouver WA and Clark County. Tenant improvements, door repair, drywall, restroom accessories.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/commercial",
 	},

@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "How Much Does a Handyman Cost in Vancouver WA? (2026 Rates) | Norbilt",
+	title: "Handyman Cost Vancouver WA | 2026 Rates | Norbilt",
 	description:
-		"Affordable handyman services in Vancouver WA — real 2026 rates, per-job pricing for 20+ common tasks, and transparent flat-rate quotes from a licensed Clark County contractor. (360) 216-9920.",
+		"Affordable handyman services in Vancouver WA — real 2026 rates, per-job pricing for 20+ common tasks, and transparent flat-rate quotes from a licensed.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/handyman-cost-vancouver-wa",
 	},
 	openGraph: {
-		title: "How Much Does a Handyman Cost in Vancouver WA? (2026 Rates) | Norbilt",
+		title: "Handyman Cost Vancouver WA | 2026 Rates | Norbilt",
 		description:
 			"Real 2026 handyman pricing in Vancouver WA and Clark County. Hourly rates, job-by-job cost table, and what to watch for when hiring.",
 		url: "https://www.norbilt.com/blog/handyman-cost-vancouver-wa",
@@ -291,7 +291,7 @@ export default function HandymanCostPage() {
 							},
 							{
 								label: "Code-Compliant Work",
-								detail: "Washington State requires a licensed contractor for repair work above a set dollar threshold. Unlicensed work above that threshold is illegal — and can cause problems with your homeowner's insurance and at resale when a home inspector flags unpermitted work.",
+								detail: "Under RCW 18.27, Washington requires contractor registration for all paid construction and repair work — there is no dollar threshold. Unlicensed work is illegal and can cause problems with your homeowner's insurance and at resale when a home inspector flags unpermitted work.",
 							},
 							{
 								label: "Permit Authority",

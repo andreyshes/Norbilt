@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "Drywall Repair Cost Hazel Dell WA | Norbilt",
 	description:
-		"How much does drywall repair cost in Hazel Dell, WA? Real 2026 prices for hole patching, texture matching & water damage repair. Licensed Clark County contractor.",
+		"How much does drywall repair cost in Hazel Dell, WA? Real 2026 prices for hole patching, texture matching & water damage repair.",
 	alternates: { canonical: "https://www.norbilt.com/blog/drywall-repair-cost-hazel-dell-wa" },
 	openGraph: {
 		title: "Drywall Repair Cost Hazel Dell WA | Norbilt",

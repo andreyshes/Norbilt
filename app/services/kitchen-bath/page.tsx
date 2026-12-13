@@ -134,7 +134,7 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Kitchen Renovation & Bathroom Remodeling Vancouver WA | Norbilt",
+	title: "Kitchen & Bath Remodeling Vancouver WA | Norbilt",
 	description:
 		"Licensed kitchen & bathroom remodeling contractor in Vancouver WA. Full gut remodels, tile, vanity, backsplash & tub-to-shower. All Clark County. Free estimate.",
 	alternates: {

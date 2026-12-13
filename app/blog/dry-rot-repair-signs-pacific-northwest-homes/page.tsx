@@ -3,9 +3,9 @@ import { ArrowRight, AlertTriangle, CheckCircle2 } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Signs of Dry Rot in Pacific Northwest Homes | Clark County WA | Norbilt",
+	title: "Dry Rot Signs Pacific Northwest | Clark County | Norbilt",
 	description:
-		"How to identify dry rot early in your Pacific Northwest home — before it spreads to framing. Signs, common locations, and how to decide when to repair. Clark County WA guide.",
+		"How to identify dry rot early in your Pacific Northwest home — before it spreads to framing. Signs, common locations, and how to decide when to repair.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/dry-rot-repair-signs-pacific-northwest-homes",
 	},

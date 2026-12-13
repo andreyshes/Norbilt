@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2, Clock, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Kitchen Remodel Case Study — Vancouver WA | What to Expect | Norbilt",
+	title: "Kitchen Remodel Case Study Vancouver WA | Norbilt",
 	description:
-		"A full kitchen remodel in Vancouver WA from estimate to final walkthrough. What we found, what changed, what it cost, and what the homeowners said. Real project documented by Norbilt.",
+		"A full kitchen remodel in Vancouver WA from estimate to final walkthrough. What we found, what changed, what it cost, and what the homeowners said.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/kitchen-remodel-case-study-vancouver-wa",
 	},

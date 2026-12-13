@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "What a Camas Bathroom Remodel Actually Looks Like | Norbilt",
 	description:
-		"A real walkthrough of a Camas WA bathroom remodel — what we find behind the walls, how we price it, the timeline, and what Prune Hill homeowners actually get for their budget.",
+		"A real walkthrough of a Camas WA bathroom remodel — what we find behind the walls, how we price it, the timeline, and what Prune Hill homeowners actually.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/camas-bathroom-remodel-what-to-expect",
 	},

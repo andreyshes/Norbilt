@@ -76,9 +76,9 @@ const cities = [
 ];
 
 export const metadata = {
-	title: "Crown Molding Installation Vancouver WA | Coped Joints | Norbilt",
+	title: "Crown Molding Vancouver WA | Coped Joints | Norbilt",
 	description:
-		"Crown molding installation in Vancouver WA and Camas. Coped inside corners, wainscoting, built-up crown, chair rail, and full trim packages. Licensed finish carpenter. Free written estimate.",
+		"Crown molding installation in Vancouver WA and Camas. Coped inside corners, wainscoting, built-up crown, chair rail, and full trim packages.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/crown-molding",
 	},

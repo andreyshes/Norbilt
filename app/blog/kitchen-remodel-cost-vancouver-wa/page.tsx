@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Kitchen Remodel Cost in Vancouver WA: 2026 Pricing Guide | Norbilt",
+	title: "Kitchen Remodel Cost Vancouver WA | Norbilt",
 	description:
-		"How much does a kitchen remodel cost in Vancouver WA? Real 2026 price ranges — from a $1,725 cosmetic refresh to an $80,000 custom build — from a licensed Vancouver contractor.",
+		"How much does a kitchen remodel cost in Vancouver WA? Real 2026 price ranges — from a $1,725 cosmetic refresh to an $80,000 custom build — from a licensed.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/kitchen-remodel-cost-vancouver-wa",
 	},
 	openGraph: {
-		title: "Kitchen Remodel Cost in Vancouver WA: 2026 Pricing Guide | Norbilt",
+		title: "Kitchen Remodel Cost Vancouver WA | Norbilt",
 		description:
 			"Complete 2026 cost guide for kitchen remodels in Vancouver WA. Real price ranges by scope, component costs, neighborhood breakdowns, and what drives the price up.",
 		url: "https://www.norbilt.com/blog/kitchen-remodel-cost-vancouver-wa",

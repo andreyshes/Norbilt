@@ -3,7 +3,7 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Flooring Installation Cost Camas WA | LVP, Tile & Hardwood | Norbilt",
+	title: "Flooring Cost Camas WA | LVP, Tile & Hardwood | Norbilt",
 	description:
 		"How much does flooring installation cost in Camas, WA? Real price ranges for LVP, hardwood, and tile from a licensed Clark County contractor. Free estimates.",
 	alternates: {

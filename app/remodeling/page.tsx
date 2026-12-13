@@ -13,14 +13,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-	title: "Whole Home Renovations & Remodeling in Vancouver WA | Norbilt",
+	title: "Whole Home Remodeling Vancouver WA | Norbilt",
 	description:
 		"Whole home and multi-room renovations in Vancouver WA — kitchens, bathrooms, flooring & finish carpentry on one schedule. Licensed contractor. (360) 216-9920.",
 	alternates: {
 		canonical: "https://www.norbilt.com/remodeling",
 	},
 	openGraph: {
-		title: "Whole Home Renovations & Remodeling in Vancouver WA | Norbilt",
+		title: "Whole Home Remodeling Vancouver WA | Norbilt",
 		description:
 			"Multi-room and whole home renovations across Clark County — kitchens, bathrooms, flooring and finish carpentry coordinated by one licensed contractor.",
 		url: "https://www.norbilt.com/remodeling",

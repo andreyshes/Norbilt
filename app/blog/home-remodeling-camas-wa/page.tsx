@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling in Camas WA: 2026 Cost Guide & What to Expect | Norbilt",
+	title: "Home Remodeling Camas WA | 2026 Guide | Norbilt",
 	description:
-		"Planning a home remodel in Camas WA? Real 2026 costs for kitchen, bathroom, flooring, finish carpentry, and whole-home updates. What Camas homeowners actually spend.",
+		"Planning a home remodel in Camas WA? Real 2026 costs for kitchen, bathroom, flooring, finish carpentry, and whole-home updates.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/home-remodeling-camas-wa",
 	},
 	openGraph: {
-		title: "Home Remodeling in Camas WA: 2026 Cost Guide & What to Expect | Norbilt",
+		title: "Home Remodeling Camas WA | 2026 Guide | Norbilt",
 		description:
 			"Real 2026 costs for home remodeling in Camas WA. Kitchen, bathroom, flooring, finish carpentry, and whole-home project pricing from a licensed Clark County contractor.",
 		url: "https://www.norbilt.com/blog/home-remodeling-camas-wa",

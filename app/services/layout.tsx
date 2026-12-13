@@ -1,9 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling Services Vancouver WA | Licensed Contractor | Norbilt",
+	title: "Home Remodeling Services Vancouver WA | Norbilt",
 	description:
-		"Home remodeling services in Vancouver WA and Clark County. Kitchen & bath remodels, finish carpentry, flooring, drywall, and more. Licensed contractor. Free estimate!",
+		"Home remodeling services in Vancouver WA and Clark County. Kitchen & bath remodels, finish carpentry, flooring, drywall, and more. Licensed contractor.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services",
 	},

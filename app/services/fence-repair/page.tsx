@@ -71,7 +71,7 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Fence Repair Vancouver WA | Leaning Posts & Rotted Boards | Norbilt",
+	title: "Fence Repair Vancouver WA | Norbilt",
 	description:
 		"Licensed fence repair in Vancouver WA and Clark County. Leaning posts, rotted boards, gate repair and hardware. WA Lic. NORBI**741CS. Written estimate.",
 	alternates: {

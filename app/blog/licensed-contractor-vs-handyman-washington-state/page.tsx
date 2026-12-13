@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, MapPin, Phone, XCircle } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Licensed Contractor vs Handyman in Washington State | Norbilt",
+	title: "Licensed vs. Handyman in Washington State | Norbilt",
 	description:
-		"What's the difference between a licensed contractor and a handyman in WA state? Learn when the law requires a license and how to protect yourself hiring for home repairs.",
+		"What's the difference between a licensed contractor and a handyman in WA state? Learn when the law requires a license and how to protect yourself hiring.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/licensed-contractor-vs-handyman-washington-state",
 	},
 	openGraph: {
-		title: "Licensed Contractor vs Handyman in Washington State | Norbilt",
+		title: "Licensed vs. Handyman in Washington State | Norbilt",
 		description:
 			"Know the difference before you hire. Washington State law, licensing requirements, and how to protect your home investment.",
 		url: "https://www.norbilt.com/blog/licensed-contractor-vs-handyman-washington-state",

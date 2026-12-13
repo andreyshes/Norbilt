@@ -6,7 +6,7 @@ export const metadata = {
 
 	// 156 Characters: Hits the 150-160 target perfectly
 	description:
-		"Licensed home remodeling contractor in Vancouver WA. Norbilt handles kitchen & bath remodels, finish carpentry, flooring & full home renovations in Clark County. Get a free estimate!",
+		"Licensed home remodeling contractor in Vancouver WA. Norbilt handles kitchen & bath remodels, finish carpentry, flooring & full home renovations in Clark.",
 
 	alternates: {
 		canonical: "https://www.norbilt.com/about",

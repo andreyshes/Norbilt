@@ -90,9 +90,9 @@ const cities = [
 ];
 
 export const metadata = {
-	title: "Home Additions Vancouver WA | Room Additions & ADUs | Norbilt",
+	title: "Home Additions Vancouver WA | Norbilt",
 	description:
-		"Licensed home addition contractor in Vancouver WA. Room additions, garage conversions, in-law suites & ADUs throughout Clark County. Permit management included. Free written estimate.",
+		"Licensed home addition contractor in Vancouver WA. Room additions, garage conversions, in-law suites & ADUs throughout Clark County.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/home-additions",
 	},

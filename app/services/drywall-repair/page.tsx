@@ -138,7 +138,7 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Drywall Repair Vancouver WA | Patches, Texture Match & Ceiling Repair | Norbilt",
+	title: "Drywall Repair Vancouver WA | Norbilt",
 	description:
 		"Licensed drywall repair in Vancouver WA. Hole patches, texture matching, water damage & popcorn ceiling removal. All of Clark County. Free estimates.",
 	alternates: {

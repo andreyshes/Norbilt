@@ -2,9 +2,9 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling Salmon Creek WA | Costs & Contractors (2026) | Norbilt",
+	title: "Home Remodeling Salmon Creek WA | Norbilt",
 	description:
-		"Home remodeling in Salmon Creek WA — real 2026 costs for bathroom remodels, kitchen updates, and finish carpentry in Mount Vista, Salmon Creek Estates, and Felida Ridge. Licensed Clark County contractor.",
+		"Home remodeling in Salmon Creek WA — real 2026 costs for bathroom remodels, kitchen updates, and finish carpentry in Mount Vista, Salmon Creek Estates,.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/home-remodeling-salmon-creek-wa",
 	},

@@ -3,10 +3,10 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Bathroom Remodel Cost in Battle Ground WA: 2026 Guide | Norbilt",
-	description: "How much does a bathroom remodel cost in Battle Ground WA? Real 2026 price ranges — from a $920 cosmetic refresh to a $35,000 primary suite — from a licensed north Clark County contractor.",
+	title: "Bathroom Remodel Cost Battle Ground WA | Norbilt",
+	description: "How much does a bathroom remodel cost in Battle Ground WA? Real 2026 price ranges — from a $920 cosmetic refresh to a $35,000 primary suite — from a.",
 	alternates: { canonical: "https://www.norbilt.com/blog/bathroom-remodel-cost-battle-ground-wa" },
-	openGraph: { title: "Bathroom Remodel Cost in Battle Ground WA: 2026 Guide | Norbilt", description: "Complete 2026 cost guide for bathroom remodels in Battle Ground WA.", url: "https://www.norbilt.com/blog/bathroom-remodel-cost-battle-ground-wa", siteName: "Norbilt", type: "article", images: [{ url: "https://www.norbilt.com/og-image.jpg", width: 1200, height: 630 }] },
+	openGraph: { title: "Bathroom Remodel Cost Battle Ground WA | Norbilt", description: "Complete 2026 cost guide for bathroom remodels in Battle Ground WA.", url: "https://www.norbilt.com/blog/bathroom-remodel-cost-battle-ground-wa", siteName: "Norbilt", type: "article", images: [{ url: "https://www.norbilt.com/og-image.jpg", width: 1200, height: 630 }] },
 };
 
 const costTiers = [

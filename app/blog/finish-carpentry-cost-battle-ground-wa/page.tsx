@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Finish Carpentry Cost Battle Ground WA | Baseboards, Trim & Crown Molding | Norbilt",
+	title: "Finish Carpentry Cost Battle Ground WA | Norbilt",
 	description:
-		"How much does finish carpentry cost in Battle Ground WA? 2026 prices for baseboard installation, crown molding, door casing, and wainscoting — from a licensed Clark County contractor. Free estimates. (360) 216-9920.",
+		"How much does finish carpentry cost in Battle Ground WA? 2026 prices for baseboard installation, crown molding, door casing, and wainscoting — from a.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/finish-carpentry-cost-battle-ground-wa",
 	},

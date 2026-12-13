@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Bathtub to Shower Conversion Cost in Clark County WA | Norbilt",
+	title: "Tub-to-Shower Conversion Cost Clark County WA | Norbilt",
 	description:
-		"How much does a bathtub to shower conversion cost in Clark County WA? Real 2026 price ranges for tub-to-shower conversions in Vancouver, Camas, Ridgefield, and surrounding areas.",
+		"How much does a bathtub to shower conversion cost in Clark County WA? Real 2026 price ranges for tub-to-shower conversions in Vancouver, Camas,.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/bathtub-to-shower-conversion-cost-clark-county-wa",
 	},
 	openGraph: {
-		title: "Bathtub to Shower Conversion Cost in Clark County WA | Norbilt",
+		title: "Tub-to-Shower Conversion Cost Clark County WA | Norbilt",
 		description:
 			"Real 2026 cost breakdown for tub-to-shower conversions in Clark County WA. Scope tiers, what drives the price, and what to watch out for.",
 		url: "https://www.norbilt.com/blog/bathtub-to-shower-conversion-cost-clark-county-wa",

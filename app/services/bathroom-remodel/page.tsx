@@ -170,9 +170,9 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Bathroom Remodeling Vancouver WA | Licensed Contractor | Norbilt",
+	title: "Bathroom Remodeling Vancouver WA | Norbilt",
 	description:
-		"Licensed bathroom remodeling contractor in Vancouver WA. Full gut remodels, tub-to-shower conversions, tile & vanity. Free estimate. Serving all of Clark County.",
+		"Licensed bathroom remodeling contractor in Vancouver WA. Full gut remodels, tub-to-shower conversions, tile & vanity. Free estimate.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/bathroom-remodel",
 	},

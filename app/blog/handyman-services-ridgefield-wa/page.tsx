@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Handyman Services in Ridgefield WA: 2026 Pricing & What to Expect | Norbilt",
+	title: "Handyman Services Ridgefield WA | Norbilt",
 	description:
-		"Looking for a handyman in Ridgefield WA? Real 2026 pricing for home repairs, drywall, fixtures, doors, and punch lists. Licensed, licensed, free same-week estimates.",
+		"Looking for a handyman in Ridgefield WA? Real 2026 pricing for home repairs, drywall, fixtures, doors, and punch lists.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/handyman-services-ridgefield-wa",
 	},
 	openGraph: {
-		title: "Handyman Services in Ridgefield WA: 2026 Pricing & What to Expect | Norbilt",
+		title: "Handyman Services Ridgefield WA | Norbilt",
 		description:
 			"Real 2026 handyman pricing in Ridgefield WA. Licensed contractor for drywall, fixtures, doors, mounting, punch lists & more. Free same-week estimates.",
 		url: "https://www.norbilt.com/blog/handyman-services-ridgefield-wa",
@@ -58,7 +58,7 @@ const faqs = [
 	},
 	{
 		q: "Do you need a licensed handyman in Ridgefield WA?",
-		a: "Washington State requires a licensed contractor for repair work above a set dollar threshold. Hiring an unlicensed handyman above that limit can void your homeowner's insurance and create problems at resale. Norbilt is a fully licensed WA General Contractor — every job is code-compliant and insured.",
+		a: "In Washington, RCW 18.27 requires contractor registration for all paid construction and repair work — there is no dollar threshold below which unlicensed work is legal. Hiring an unlicensed worker can void your homeowner's insurance and create problems at resale. Norbilt holds WA License NORBI**741CS — every job is code-compliant and insured.",
 	},
 	{
 		q: "Is your handyman work in Ridgefield guaranteed?",
@@ -220,7 +220,7 @@ export default function RidgefieldHandymanPost() {
 						Why Hire a Licensed Handyman in Ridgefield WA
 					</h2>
 					<p className="text-[#A7C4B5] font-medium leading-relaxed">
-						Washington State requires a licensed contractor for repair work above a set dollar threshold. Beyond the legal requirement, here&apos;s what you actually get with a licensed contractor:
+						Under RCW 18.27, Washington requires contractor registration for all paid construction and repair work — there is no dollar threshold. Beyond the legal requirement, here&apos;s what you actually get with a licensed contractor:
 					</p>
 					<div className="space-y-4">
 						{[

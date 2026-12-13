@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "7 Signs You Need a Bathroom Remodel | Vancouver WA | Norbilt",
 	description:
-		"Is your bathroom due for an update? Here are 7 signs Vancouver WA homeowners shouldn't ignore — from mold and water damage to outdated fixtures that hurt home value.",
+		"Is your bathroom due for an update? Here are 7 signs Vancouver WA homeowners shouldn't ignore — from mold and water damage to outdated fixtures that hurt.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/signs-you-need-bathroom-remodel-vancouver-wa",
 	},

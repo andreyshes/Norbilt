@@ -4,7 +4,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
 	title: "Drywall Repair Cost in Clark County WA: 2026 Guide | Norbilt",
-	description: "How much does drywall repair cost in Clark County WA? Real 2026 price ranges — from a $175 nail hole patch to a $4,000 full room replacement — from a licensed Vancouver contractor.",
+	description: "How much does drywall repair cost in Clark County WA? Real 2026 price ranges — from a $175 nail hole patch to a $4,000 full room replacement — from a.",
 	alternates: { canonical: "https://www.norbilt.com/blog/drywall-repair-cost-clark-county-wa" },
 	openGraph: { title: "Drywall Repair Cost in Clark County WA: 2026 Guide | Norbilt", description: "Complete 2026 cost guide for drywall repair in Clark County WA.", url: "https://www.norbilt.com/blog/drywall-repair-cost-clark-county-wa", siteName: "Norbilt", type: "article", images: [{ url: "https://www.norbilt.com/og-image.jpg", width: 1200, height: 630 }] },
 };

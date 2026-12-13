@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Project Portfolio | Home Remodeling Photos | Norbilt Vancouver WA",
+	title: "Project Portfolio | Norbilt Vancouver WA",
 	description:
 		"Browse real completed projects by Norbilt — bathroom remodels, kitchen updates, fence installation, and more across Clark County WA.",
 	alternates: {

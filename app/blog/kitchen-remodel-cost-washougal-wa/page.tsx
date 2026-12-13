@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Kitchen Remodel Cost Washougal WA | Licensed Contractor & 2026 Prices | Norbilt",
+	title: "Kitchen Remodel Cost Washougal WA | Norbilt",
 	description:
-		"How much does a kitchen remodel cost in Washougal WA? Real 2026 prices from a $1,500 cosmetic refresh to a $80,000 full gut — from a licensed Clark County contractor. Free estimate. (360) 216-9920.",
+		"How much does a kitchen remodel cost in Washougal WA? Real 2026 prices from a $1,500 cosmetic refresh to a $80,000 full gut — from a licensed Clark County.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/kitchen-remodel-cost-washougal-wa",
 	},

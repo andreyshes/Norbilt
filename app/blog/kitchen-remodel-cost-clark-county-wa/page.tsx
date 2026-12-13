@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Kitchen Remodel Cost in Clark County WA: 2026 Guide | Norbilt",
+	title: "Kitchen Remodel Cost Clark County WA | Norbilt",
 	description:
-		"How much does a kitchen remodel cost in Clark County WA? Real 2026 price ranges for Vancouver, Camas, and Ridgefield — from a $1,500 cosmetic refresh to a $80,000 custom build.",
+		"How much does a kitchen remodel cost in Clark County WA? Real 2026 price ranges for Vancouver, Camas, and Ridgefield — from a $1,500 cosmetic refresh to a.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/kitchen-remodel-cost-clark-county-wa",
 	},
 	openGraph: {
-		title: "Kitchen Remodel Cost in Clark County WA: 2026 Guide | Norbilt",
+		title: "Kitchen Remodel Cost Clark County WA | Norbilt",
 		description:
 			"Real 2026 cost breakdown for kitchen remodels in Clark County WA. Scope tiers, component pricing, city breakdowns, and what drives the price up.",
 		url: "https://www.norbilt.com/blog/kitchen-remodel-cost-clark-county-wa",

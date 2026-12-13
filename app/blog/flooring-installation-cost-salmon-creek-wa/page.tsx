@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Flooring Installation Cost Salmon Creek WA: 2026 Guide | Norbilt",
+	title: "Flooring Cost Salmon Creek WA | Norbilt",
 	description:
-		"How much does flooring installation cost in Salmon Creek WA? Real 2026 prices for LVP, hardwood, tile & carpet from a licensed Clark County contractor. Free estimate. (360) 216-9920.",
+		"How much does flooring installation cost in Salmon Creek WA? Real 2026 prices for LVP, hardwood, tile & carpet from a licensed Clark County contractor.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/flooring-installation-cost-salmon-creek-wa",
 	},

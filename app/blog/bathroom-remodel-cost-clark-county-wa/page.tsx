@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Bathroom Remodel Clark County WA | Licensed Contractor & 2026 Costs | Norbilt",
+	title: "Bathroom Remodel Clark County WA | Norbilt",
 	description:
-		"Licensed bathroom remodel contractor serving all of Clark County WA — Vancouver, Camas, Battle Ground & beyond. Real 2026 costs from $800 to $35,000. Free estimate this week. (360) 216-9920.",
+		"Licensed bathroom remodel contractor serving all of Clark County WA — Vancouver, Camas, Battle Ground & beyond. Real 2026 costs from $800 to $35,000.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/bathroom-remodel-cost-clark-county-wa",
 	},

@@ -3,22 +3,49 @@ import { ArrowRight, CheckCircle2, AlertTriangle, MapPin } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Addition Cost in Clark County WA | 2026 Guide | Norbilt",
+	title: "Home Addition Cost Clark County WA | 2026 Guide | Norbilt",
 	description:
-		"What does a home addition cost in Clark County WA? Room additions, garage conversions, and ADUs — price ranges, what affects cost, and how permits work. Licensed GC guide.",
+		"Room additions in Clark County run $175–$350/sq ft. Garage conversions: $80–$160/sq ft. Permit timelines, what drives cost, and how to get an accurate estimate.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/home-addition-cost-clark-county-wa",
 	},
 	openGraph: {
-		title: "Home Addition Cost in Clark County WA | Norbilt",
+		title: "Home Addition Cost Clark County WA | 2026 | Norbilt",
 		description:
-			"Room addition, garage conversion, and ADU cost guide for Clark County WA homeowners. What affects price and how to get an accurate estimate.",
+			"Room additions in Clark County run $175–$350/sq ft finished. Garage conversions: $80–$160/sq ft. What drives cost, permit timelines, and how to get an accurate estimate.",
 		url: "https://www.norbilt.com/blog/home-addition-cost-clark-county-wa",
 		siteName: "Norbilt",
 		type: "article",
 		images: [{ url: "https://www.norbilt.com/og-image.jpg", width: 1200, height: 630 }],
 	},
 };
+
+const faqs = [
+	{
+		q: "How much does a room addition cost in Clark County WA?",
+		a: "Ground-level room additions in Clark County typically run $175–$350 per square foot finished, depending on foundation type, finish level, and whether HVAC and plumbing are extended. A 200 sq ft bedroom addition runs approximately $35,000–$70,000. Bump-outs run higher per square foot due to structural tie-in complexity.",
+	},
+	{
+		q: "How much does a garage conversion cost in Clark County?",
+		a: "Attached garage conversions to conditioned living space typically run $80–$160 per square foot, depending on how much insulation, HVAC, electrical, and window/door work is needed. A 400 sq ft single-car garage conversion runs approximately $32,000–$64,000. The existing structure reduces cost versus a new addition.",
+	},
+	{
+		q: "Do home additions require a permit in Clark County?",
+		a: "Yes — all room additions, garage conversions, and ADU construction require permits in Clark County. The jurisdiction depends on your address: City of Vancouver, City of Camas, City of Battle Ground, City of Ridgefield, City of Washougal, or Clark County Community Development for unincorporated areas. Norbilt handles the permit application as part of the project.",
+	},
+	{
+		q: "How long does permit approval take for a room addition in Clark County?",
+		a: "Permit review times vary by jurisdiction and project complexity. A straightforward garage conversion permit may be approved in 3–6 weeks. An engineered room addition with structural plans typically takes 6–12 weeks. We submit permit applications as part of the project scope and account for review time in the schedule.",
+	},
+	{
+		q: "What is the difference between a room addition, a bump-out, and a garage conversion?",
+		a: "A room addition is an entirely new structure built adjacent to the house on a new foundation. A bump-out extends an existing room by pushing out an exterior wall — smaller scope, no new foundation, but requires careful structural tie-in. A garage conversion converts an existing attached or detached garage to conditioned living space — the least expensive per square foot because the structure already exists.",
+	},
+	{
+		q: "How long does a room addition take to build in Clark County?",
+		a: "After permit approval, a framed room addition — foundation, framing, rough-in, insulation, drywall, finish — typically takes 6–12 weeks from groundwork to final walkthrough. Garage conversions with no foundation work run 4–8 weeks. We provide a written schedule during the estimate.",
+	},
+];
 
 export default function HomeAdditionCostPage() {
 	return (
@@ -49,8 +76,22 @@ export default function HomeAdditionCostPage() {
 						itemListElement: [
 							{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.norbilt.com" },
 							{ "@type": "ListItem", position: 2, name: "Blog", item: "https://www.norbilt.com/blog" },
-							{ "@type": "ListItem", position: 3, name: "Home Addition Cost in Clark County WA", item: "https://www.norbilt.com/blog/home-addition-cost-clark-county-wa" },
+							{ "@type": "ListItem", position: 3, name: "Home Addition Cost Clark County WA", item: "https://www.norbilt.com/blog/home-addition-cost-clark-county-wa" },
 						],
+					}),
+				}}
+			/>
+			<script
+				type="application/ld+json"
+				dangerouslySetInnerHTML={{
+					__html: JSON.stringify({
+						"@context": "https://schema.org",
+						"@type": "FAQPage",
+						mainEntity: faqs.map((f) => ({
+							"@type": "Question",
+							name: f.q,
+							acceptedAnswer: { "@type": "Answer", text: f.a },
+						})),
 					}),
 				}}
 			/>
@@ -75,7 +116,7 @@ export default function HomeAdditionCostPage() {
 						<div className="bg-[#2D5A3D]/10 border-l-4 border-[#2D5A3D] rounded-r-2xl p-6 my-6">
 							<p className="text-[10px] font-black uppercase tracking-widest text-[#2D5A3D] mb-2">Quick Answer</p>
 							<p className="text-gray-700 leading-relaxed text-sm">
-								Room additions in Clark County typically run $150–$300 per square foot finished — a 200 sq ft bedroom addition costs roughly $30,000–$60,000 depending on foundation type, finish level, and permit timeline. Garage conversions run lower ($40–$90 per square foot) because the structure exists; a 400 sq ft garage conversion might run $16,000–$36,000. Bump-outs run $200–$350 per square foot due to the complexity of tying into an existing structure. These are typical ranges — an accurate number requires a site walkthrough and written estimate.
+								Ground-level room additions in Clark County run <strong>$175–$350 per square foot finished</strong> — a 200 sq ft bedroom addition costs roughly $35,000–$70,000 depending on foundation type, finish level, and permit timeline. Garage conversions run considerably lower at <strong>$80–$160 per square foot</strong> because the structure already exists; a 400 sq ft garage conversion typically runs $32,000–$64,000. Bump-outs run $200–$350/sq ft due to structural tie-in complexity. These are typical ranges — an accurate number requires a site walkthrough and written estimate.
 							</p>
 						</div>
 
@@ -96,27 +137,45 @@ export default function HomeAdditionCostPage() {
 								<thead>
 									<tr className="bg-[#1F2E2B] text-white">
 										<th className="text-left p-4 font-black uppercase text-xs tracking-widest rounded-tl-xl">Addition Type</th>
-										<th className="text-left p-4 font-black uppercase text-xs tracking-widest">Typical Range</th>
-										<th className="text-left p-4 font-black uppercase text-xs tracking-widest rounded-tr-xl">Key Variables</th>
+										<th className="text-left p-4 font-black uppercase text-xs tracking-widest">Cost per Sq Ft</th>
+										<th className="text-left p-4 font-black uppercase text-xs tracking-widest rounded-tr-xl">Example Total</th>
 									</tr>
 								</thead>
 								<tbody className="divide-y divide-gray-100">
 									{[
-										["Room addition (new structure)", "$150–$300 / sq ft", "Foundation type, ceiling height, finish"],
-										["Bump-out (extend existing room)", "$200–$350 / sq ft", "Structural tie-in complexity, size"],
-										["Garage conversion", "$40–$90 / sq ft", "HVAC, insulation, window/door additions"],
-										["ADU / in-law suite (conversion)", "$50–$120 / sq ft", "Plumbing, electrical, finish level"],
-									].map(([type, range, vars], i) => (
+										["Ground-level room addition", "$175–$350/sq ft", "200 sq ft → $35,000–$70,000"],
+										["Bump-out (extend existing room)", "$200–$350/sq ft", "80 sq ft → $16,000–$28,000"],
+										["Garage conversion to living space", "$80–$160/sq ft", "400 sq ft → $32,000–$64,000"],
+										["ADU / in-law suite (conversion)", "$90–$170/sq ft", "500 sq ft → $45,000–$85,000"],
+									].map(([type, rate, example], i) => (
 										<tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-[#F8F6F3]"}>
 											<td className="p-4 text-gray-800 font-medium">{type}</td>
-											<td className="p-4 font-bold text-[#1F2E2B]">{range}</td>
-											<td className="p-4 text-gray-500 text-xs">{vars}</td>
+											<td className="p-4 font-bold text-[#1F2E2B]">{rate}</td>
+											<td className="p-4 text-gray-500 text-xs">{example}</td>
 										</tr>
 									))}
 								</tbody>
 							</table>
 						</div>
-						<p className="text-xs text-gray-500">Ranges reflect Clark County WA market conditions. Permit fees, design/engineering costs, and specialty work (plumbing relocation, structural engineering) may add to these figures. We provide free written estimates after a site walkthrough.</p>
+						<p className="text-xs text-gray-500">Ranges reflect Clark County WA market conditions in 2026. Permit fees, design/engineering costs, and specialty work (plumbing relocation, structural engineering) may add to these figures. We provide free written estimates after a site walkthrough.</p>
+					</section>
+
+					<section className="space-y-4">
+						<h2 className="text-2xl font-black text-[#1F2E2B] uppercase tracking-tight">
+							Room Addition vs. Garage Conversion: What&apos;s the Difference?
+						</h2>
+						<p className="text-gray-700 leading-relaxed">
+							The biggest cost driver in home additions is whether you&apos;re building new structure or working with what already exists. This is why garage conversions cost significantly less per square foot than ground-level room additions.
+						</p>
+						<p className="text-gray-700 leading-relaxed">
+							A <strong>ground-level room addition</strong> requires new foundation work (continuous perimeter or poured slab), new framing, new exterior sheathing and siding, a new roof section that ties into the existing structure, and all new mechanical rough-ins. It&apos;s a building project from the ground up. The foundation alone typically runs 15–25% of the total addition budget.
+						</p>
+						<p className="text-gray-700 leading-relaxed">
+							A <strong>garage conversion</strong> starts with an existing structure — walls, a roof, a concrete slab. The work is about making that space livable: insulating the walls and ceiling, adding proper heating (mini-split or extending HVAC), installing drywall and finish flooring, adding windows and electrical circuits. No new foundation. No new framing from scratch. That&apos;s why the per-square-foot cost is roughly half of a full addition.
+						</p>
+						<p className="text-gray-700 leading-relaxed">
+							In Clark County, single-car garages are typically 400–440 sq ft and two-car garages are 440–600 sq ft. Converting a standard single-car attached garage into a bedroom with a closet and small bathroom is one of the more cost-effective ways to add square footage in the region.
+						</p>
 					</section>
 
 					<section className="space-y-4">
@@ -127,23 +186,27 @@ export default function HomeAdditionCostPage() {
 							{[
 								{
 									factor: "Foundation Type",
-									detail: "A room addition on a continuous perimeter foundation (most common for crawlspace homes in Clark County) is significantly more than one on a concrete-on-grade slab or deck-on-grade with piers. Foundation work is often 20–30% of a full addition budget.",
+									detail: "Continuous perimeter foundation (most common for crawlspace homes in Clark County) is significantly more expensive than a concrete-on-grade slab or deck-on-grade with piers. Soil conditions matter too — some Clark County properties require engineered foundations due to soil type. Foundation work is often 15–25% of a full addition budget.",
 								},
 								{
 									factor: "Structural Complexity",
-									detail: "Bump-outs require removing sections of exterior wall and tying the new structure into existing framing — more engineering and careful work than a freestanding addition. The more existing structure you're connecting to, the more complex.",
+									detail: "Bump-outs require removing sections of exterior wall and tying the new structure into existing framing — engineering-intensive work compared to a freestanding addition. The more existing structure involved, the more careful the work needs to be. Expect bump-outs to cost $200–$350/sq ft even at modest size.",
 								},
 								{
 									factor: "Mechanical Systems",
-									detail: "Every conditioned space needs heat. Whether that means extending existing HVAC, adding a mini-split, or installing baseboard heat significantly affects cost. Plumbing extensions (for a bathroom in an addition) add substantially.",
+									detail: "Every conditioned space needs heat. Whether that means extending existing HVAC ductwork, installing a mini-split, or adding baseboard electric heat significantly affects cost. Plumbing extensions (a bathroom in an addition) add substantially — budget $5,000–$15,000 for a basic bathroom in an addition, depending on distance from existing lines.",
 								},
 								{
 									factor: "Permit Timeline",
-									detail: "Clark County permit review times vary by jurisdiction and project complexity. A straightforward garage conversion permit might take a few weeks; an engineered room addition could take 6–12 weeks. Permit fees are project-specific but typically run $1,500–$5,000 for residential additions.",
+									detail: "Clark County permit review times vary by jurisdiction and project complexity. A straightforward garage conversion permit may be approved in 3–6 weeks. An engineered room addition with structural drawings typically takes 6–12 weeks for review. You can't break ground until permits are approved, so this affects the overall project timeline.",
 								},
 								{
 									factor: "Finish Level",
-									detail: "Builder-grade finish (standard LVP, basic trim, builder-grade fixtures) vs. a finish that matches or exceeds your existing home makes a significant difference. We document the finish level in the written estimate so there are no surprises.",
+									detail: "Builder-grade finish (standard LVP, basic trim, builder-grade fixtures) vs. a finish that matches or exceeds your existing home makes a significant difference. We document the finish level in the written estimate so there are no surprises at close-out.",
+								},
+								{
+									factor: "Engineering Requirements",
+									detail: "Room additions typically require structural drawings stamped by a licensed engineer, adding $1,500–$4,000 depending on scope. Garage conversions often don't require engineering unless structural changes are involved. We determine engineering requirements during the estimate walkthrough.",
 								},
 							].map(({ factor, detail }) => (
 								<div key={factor} className="flex gap-4 p-5 bg-[#F8F6F3] rounded-2xl">
@@ -159,10 +222,39 @@ export default function HomeAdditionCostPage() {
 
 					<section className="space-y-4">
 						<h2 className="text-2xl font-black text-[#1F2E2B] uppercase tracking-tight">
+							Garage Conversion: Where the Cost Goes
+						</h2>
+						<p className="text-gray-700 leading-relaxed">
+							Here&apos;s a typical scope breakdown for a standard single-car garage conversion to a bedroom or home office:
+						</p>
+						<div className="grid sm:grid-cols-2 gap-4">
+							{[
+								{ item: "Insulation (walls, ceiling, door wall)", cost: "$1,500–$4,000" },
+								{ item: "Drywall hang and finish", cost: "$2,000–$4,500" },
+								{ item: "Flooring (LVP over slab)", cost: "$2,000–$5,000" },
+								{ item: "Mini-split or HVAC extension", cost: "$3,500–$8,000" },
+								{ item: "Electrical circuits and outlets", cost: "$1,500–$3,500" },
+								{ item: "Windows (1–2 added)", cost: "$1,200–$3,000" },
+								{ item: "Garage door wall conversion", cost: "$3,000–$7,000" },
+								{ item: "Permit", cost: "$800–$2,500" },
+							].map(({ item, cost }) => (
+								<div key={item} className="flex justify-between items-start p-4 bg-[#F8F6F3] rounded-xl gap-4">
+									<p className="text-gray-700 text-sm">{item}</p>
+									<p className="font-bold text-[#1F2E2B] text-sm whitespace-nowrap">{cost}</p>
+								</div>
+							))}
+						</div>
+						<p className="text-sm text-gray-500">
+							Adding a bathroom adds $12,000–$25,000 depending on distance from existing plumbing lines. Without a bathroom, a garage conversion creates a bedroom, home office, or flex space.
+						</p>
+					</section>
+
+					<section className="space-y-4">
+						<h2 className="text-2xl font-black text-[#1F2E2B] uppercase tracking-tight">
 							Permits for Home Additions in Clark County
 						</h2>
 						<p className="text-gray-700 leading-relaxed">
-							All room additions and garage conversions require permits in Clark County. The jurisdiction depends on your property's location:
+							All room additions and garage conversions require permits in Clark County. The jurisdiction depends on your property&apos;s location:
 						</p>
 						<div className="grid sm:grid-cols-2 gap-3">
 							{[
@@ -171,7 +263,7 @@ export default function HomeAdditionCostPage() {
 								{ city: "Battle Ground", office: "City of Battle Ground" },
 								{ city: "Ridgefield", office: "City of Ridgefield" },
 								{ city: "Washougal", office: "City of Washougal" },
-								{ city: "Unincorporated areas", office: "Clark County Community Development" },
+								{ city: "Unincorporated Clark County", office: "Clark County Community Development" },
 							].map(({ city, office }) => (
 								<div key={city} className="flex items-start gap-3 p-4 bg-[#F8F6F3] rounded-xl">
 									<MapPin className="w-4 h-4 text-[#2D5A3D] shrink-0 mt-0.5" />
@@ -187,6 +279,54 @@ export default function HomeAdditionCostPage() {
 							<Link href="/blog/home-improvement-permits-clark-county-wa" className="text-[#2D5A3D] font-bold hover:text-[#FFB800]">permits guide for Clark County</Link>{" "}
 							for more context.
 						</p>
+					</section>
+
+					<section className="space-y-4">
+						<h2 className="text-2xl font-black text-[#1F2E2B] uppercase tracking-tight">
+							Common Mistakes to Avoid
+						</h2>
+						<div className="space-y-3">
+							{[
+								{
+									mistake: "Starting before permits are approved",
+									detail: "Some homeowners or contractors begin work before permits are issued. In Clark County, unpermitted work must be torn out or brought up to current code — often at significant expense. We won't start structural work until permits are in hand.",
+								},
+								{
+									mistake: "Undersizing the HVAC",
+									detail: "Adding a room without calculating the heat load is a common mistake. Undersized heating leaves the new space uncomfortable in winter. We include HVAC assessment in the scope and either extend existing ductwork or size a new mini-split correctly for the addition.",
+								},
+								{
+									mistake: "Not accounting for setbacks",
+									detail: "Every Clark County property has setback requirements — minimum distances from property lines for structures. Some lots have more restrictive setbacks than you might expect. We verify setback compliance during the site walkthrough before any design work begins.",
+								},
+								{
+									mistake: "Skipping the engineer on structural additions",
+									detail: "Room additions that require removing sections of load-bearing wall, adding a new ridge connection, or tying into existing framing at a complex angle need an engineer's stamp. Skipping this creates liability and can fail inspection. We coordinate with a local licensed structural engineer for applicable scopes.",
+								},
+							].map(({ mistake, detail }) => (
+								<div key={mistake} className="flex gap-4 p-5 bg-amber-50 rounded-2xl border border-amber-100">
+									<AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
+									<div>
+										<p className="font-black text-[#1F2E2B] text-sm uppercase tracking-wide mb-1">{mistake}</p>
+										<p className="text-gray-600 text-sm leading-relaxed">{detail}</p>
+									</div>
+								</div>
+							))}
+						</div>
+					</section>
+
+					<section className="space-y-4">
+						<h2 className="text-2xl font-black text-[#1F2E2B] uppercase tracking-tight">
+							Frequently Asked Questions
+						</h2>
+						<div className="space-y-4">
+							{faqs.map((faq, i) => (
+								<div key={i} className="p-5 bg-[#F8F6F3] rounded-2xl">
+									<p className="font-black text-[#1F2E2B] text-sm mb-2">{faq.q}</p>
+									<p className="text-gray-600 text-sm leading-relaxed">{faq.a}</p>
+								</div>
+							))}
+						</div>
 					</section>
 
 					<div className="p-6 bg-[#1F2E2B] rounded-2xl">
@@ -205,6 +345,9 @@ export default function HomeAdditionCostPage() {
 						</h2>
 						<p className="text-[#1F2E2B]/80 font-medium">
 							We walk your property, discuss scope and goals, and give you a written estimate covering the full project — permits, design coordination, and all finish work.
+						</p>
+						<p className="text-[#1F2E2B]/60 text-sm font-medium">
+							WA Lic. NORBI**741CS · Licensed GC in Clark County WA
 						</p>
 						<Link
 							href="/contact"

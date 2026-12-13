@@ -3,9 +3,9 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling in Clark County WA: Complete 2026 Cost Guide | Norbilt",
+	title: "Home Remodeling Clark County WA | 2026 Guide | Norbilt",
 	description:
-		"Complete 2026 cost guide for home remodeling in Clark County WA. Real price ranges for kitchen remodels, bathroom remodels, flooring, carpentry, and drywall across Vancouver, Camas, Battle Ground, and Ridgefield.",
+		"Complete 2026 cost guide for home remodeling in Clark County WA. Real price ranges for kitchen remodels, bathroom remodels, flooring, carpentry, and.",
 	alternates: { canonical: "https://www.norbilt.com/blog/home-remodeling-clark-county-wa" },
 	openGraph: {
 		title: "Home Remodeling in Clark County WA: Complete 2026 Cost Guide",

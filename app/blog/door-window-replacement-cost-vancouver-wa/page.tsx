@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "Door & Window Replacement Cost Vancouver WA | Norbilt",
 	description:
-		"How much does door or window replacement cost in Vancouver, WA? Real 2026 price ranges for interior doors, exterior doors & window installation from a licensed Clark County contractor.",
+		"How much does door or window replacement cost in Vancouver, WA? Real 2026 price ranges for interior doors, exterior doors & window installation from a.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/door-window-replacement-cost-vancouver-wa",
 	},

@@ -2,9 +2,9 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling Battle Ground WA | Costs, Contractors & What to Expect (2026)",
+	title: "Home Remodeling Battle Ground WA | 2026 | Norbilt",
 	description:
-		"Planning a home remodel in Battle Ground WA? See real 2026 costs for kitchen remodels, bathroom renovations, and full home projects. Licensed contractor serving Battle Ground and Clark County.",
+		"Planning a home remodel in Battle Ground WA? See real 2026 costs for kitchen remodels, bathroom renovations, and full home projects.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/home-remodeling-battle-ground-wa",
 	},

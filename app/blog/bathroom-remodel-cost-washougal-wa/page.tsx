@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Bathroom Remodel Cost Washougal WA | Licensed Contractor & 2026 Prices | Norbilt",
+	title: "Bathroom Remodel Cost Washougal WA | Norbilt",
 	description:
-		"How much does a bathroom remodel cost in Washougal WA? Real 2026 prices from a $900 cosmetic refresh to a $32,000 primary suite — from a licensed Clark County contractor. Free estimate. (360) 216-9920.",
+		"How much does a bathroom remodel cost in Washougal WA? Real 2026 prices from a $900 cosmetic refresh to a $32,000 primary suite — from a licensed Clark.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/bathroom-remodel-cost-washougal-wa",
 	},

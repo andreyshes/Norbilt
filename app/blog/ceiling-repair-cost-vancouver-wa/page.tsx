@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "Ceiling Repair Cost Vancouver WA | Norbilt",
 	description:
-		"How much does ceiling repair cost in Vancouver, WA? Real price ranges for water damage, cracks, sagging drywall & popcorn ceiling removal from a licensed Clark County contractor.",
+		"How much does ceiling repair cost in Vancouver, WA? Real price ranges for water damage, cracks, sagging drywall & popcorn ceiling removal from a licensed.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/ceiling-repair-cost-vancouver-wa",
 	},

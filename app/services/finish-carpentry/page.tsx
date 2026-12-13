@@ -20,9 +20,9 @@ import SectionHeader from "@/app/components/SectionHeader";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Finish Carpentry Contractor Vancouver WA | Crown Molding, Trim & Baseboards | Norbilt",
+	title: "Finish Carpentry Vancouver WA | Norbilt",
 	description:
-		"Licensed finish carpentry contractor in Vancouver WA — crown molding, baseboards, door & window casing, wainscoting & built-ins. All Clark County. Free estimate.",
+		"Licensed finish carpentry contractor in Vancouver WA — crown molding, baseboards, door & window casing, wainscoting & built-ins. All Clark County.",
 	alternates: { canonical: "https://www.norbilt.com/services/finish-carpentry" },
 	openGraph: {
 		title: "Finish Carpentry Contractor Vancouver WA | Norbilt",

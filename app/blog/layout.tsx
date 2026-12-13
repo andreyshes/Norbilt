@@ -1,9 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling Tips & Cost Guides Clark County WA | Norbilt Blog",
+	title: "Home Remodeling Tips & Cost Guides Clark County WA",
 	description:
-		"Home remodeling cost guides and tips for Clark County homeowners. Kitchen remodels, bathroom renovations, flooring, and more for Vancouver, Battle Ground, Camas & Ridgefield.",
+		"Home remodeling cost guides and tips for Clark County homeowners. Kitchen remodels, bathroom renovations, flooring, and more for Vancouver, Battle Ground,.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog",
 	},

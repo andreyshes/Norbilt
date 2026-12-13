@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Flooring Installation Cost in Vancouver WA & Clark County: 2026 Guide | Norbilt",
+	title: "Flooring Cost Vancouver WA & Clark County | Norbilt",
 	description:
-		"How much does flooring installation cost in Vancouver WA? Real 2026 price ranges for LVP, hardwood, and tile across Clark County — plus what drives the cost and what older homes hide.",
+		"How much does flooring installation cost in Vancouver WA? Real 2026 price ranges for LVP, hardwood, and tile across Clark County — plus what drives the.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/flooring-installation-cost-vancouver-wa",
 	},
 	openGraph: {
-		title: "Flooring Installation Cost in Vancouver WA & Clark County: 2026 Guide | Norbilt",
+		title: "Flooring Cost Vancouver WA & Clark County | Norbilt",
 		description:
 			"Real 2026 cost breakdown for flooring installation in Vancouver WA and Clark County. LVP, hardwood, tile pricing, subfloor costs, and city breakdowns.",
 		url: "https://www.norbilt.com/blog/flooring-installation-cost-vancouver-wa",

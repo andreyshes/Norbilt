@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2, AlertTriangle } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Aging-in-Place Bathroom Safety in Vancouver WA | Grab Bars & More | Norbilt",
+	title: "Aging-in-Place Grab Bars Vancouver WA | Norbilt",
 	description:
-		"How to make a bathroom safe for aging adults in Vancouver WA — grab bar placement, barrier-free showers, and other modifications. Licensed contractor guide for Clark County homeowners.",
+		"How to make a bathroom safe for aging adults in Vancouver WA — grab bar placement, barrier-free showers, and other modifications.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/aging-in-place-grab-bars-bathroom-safety-vancouver-wa",
 	},

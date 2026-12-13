@@ -89,9 +89,9 @@ const cities = [
 ];
 
 export const metadata = {
-	title: "Construction Defect & Water Damage Repair Vancouver WA | Norbilt",
+	title: "Construction Defect Repair Vancouver WA | Norbilt",
 	description:
-		"Construction defect repair, dry rot removal, and water damage rebuild in Vancouver WA and Clark County. Identify the source, fix it right, restore the finish. Licensed. Free written estimate.",
+		"Construction defect repair, dry rot removal, and water damage rebuild in Vancouver WA and Clark County. Identify the source, fix it right, restore the.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/construction-defect-repair",
 	},

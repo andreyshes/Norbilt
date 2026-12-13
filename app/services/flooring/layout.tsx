@@ -1,9 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Flooring Installation Vancouver WA | LVP, Hardwood & Tile | Norbilt",
+	title: "Flooring Installation Vancouver WA | Norbilt",
 	description:
-		"Licensed flooring contractor in Vancouver WA & Clark County. LVP, hardwood, tile & laminate installation. Also repairs planks, squeaks & thresholds. Free estimate.",
+		"Licensed flooring contractor in Vancouver WA & Clark County. LVP, hardwood, tile & laminate installation. Also repairs planks, squeaks & thresholds.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/flooring",
 	},

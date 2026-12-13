@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Baseboard Installation & Finish Carpentry Vancouver WA | 2026 Costs | Norbilt",
+	title: "Finish Carpentry & Baseboards Vancouver WA | Norbilt",
 	description:
-		"Licensed baseboard installation & finish carpentry contractor in Vancouver WA — baseboards, crown molding, door casing, wainscoting & built-ins. All Clark County. Free estimate. (360) 216-9920.",
+		"Licensed baseboard installation & finish carpentry contractor in Vancouver WA — baseboards, crown molding, door casing, wainscoting & built-ins.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/finish-carpentry-cost-vancouver-wa",
 	},

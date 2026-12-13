@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Get a Free Estimate | Home Remodeling Contractor Clark County WA | Norbilt",
+	title: "Free Estimate | Home Remodeling Clark County WA | Norbilt",
 	description:
-		"Get a free, no-obligation estimate for home remodeling in Vancouver WA and Clark County. Kitchen & bath, finish carpentry, flooring & more. Licensed contractor, same-week response.",
+		"Get a free, no-obligation estimate for home remodeling in Vancouver WA and Clark County. Kitchen & bath, finish carpentry, flooring & more.",
 	alternates: { canonical: "https://www.norbilt.com/estimate" },
 	openGraph: {
 		title: "Get a Free Remodeling Estimate | Norbilt Vancouver WA",

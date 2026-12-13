@@ -188,7 +188,7 @@ const schema = {
 export const metadata = {
 	title: "Kitchen Remodel Contractor Vancouver WA | Norbilt",
 	description:
-		"Licensed kitchen remodel contractor in Vancouver WA and Clark County. Full gut remodels, cabinets, countertops, backsplash & more. Free written estimates. WA Licensed Contractor.",
+		"Licensed kitchen remodel contractor in Vancouver WA and Clark County. Full gut remodels, cabinets, countertops, backsplash & more. Free written estimates.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/kitchen-remodel",
 	},

@@ -17,8 +17,8 @@ import {
 import SectionHeader from "@/app/components/SectionHeader";
 
 export const metadata = {
-	title: "Home Repair Near Me Vancouver WA | Licensed Contractor | Norbilt",
-	description: "Licensed home repair contractor near you in Vancouver WA & Clark County. Drywall, fixtures, doors, weatherization & more. Bonded & insured. Free written estimates.",
+	title: "Home Repair Vancouver WA | Licensed | Norbilt",
+	description: "Licensed home repair contractor near you in Vancouver WA & Clark County. Drywall, fixtures, doors, weatherization & more. Bonded & insured.",
 	alternates: { canonical: "https://www.norbilt.com/services/home-repair" },
 	openGraph: {
 		title: "Home Repairs Near Me Vancouver WA | Norbilt",
@@ -125,7 +125,7 @@ export default function HomeRepairPage() {
 										"name": "Do I need a licensed contractor for home repairs in Washington?",
 										"acceptedAnswer": {
 											"@type": "Answer",
-											"text": "In Washington State, repair work above a set dollar threshold requires a licensed contractor. Hiring a registered WA General Contractor like Norbilt protects you legally, ensures work meets code, and keeps your homeowner's insurance intact. Unlicensed repair work can affect both your coverage and future resale value."
+											"text": "Under RCW 18.27, Washington requires contractor registration for all paid construction and repair work — there is no dollar threshold. Hiring a registered WA General Contractor like Norbilt (WA Lic. NORBI**741CS) protects you legally, ensures work meets code, and keeps your homeowner's insurance intact."
 										}
 									},
 									{
@@ -492,7 +492,7 @@ export default function HomeRepairPage() {
 							},
 							{
 								q: "Do I need a licensed contractor for home repairs in Washington?",
-								a: "In Washington State, repair work above a set dollar threshold requires a licensed contractor. Hiring a registered WA General Contractor like Norbilt protects you legally, ensures work meets code, and keeps your homeowner's insurance intact. Unlicensed repair work can affect both your coverage and future resale value.",
+								a: "Under RCW 18.27, Washington requires contractor registration for all paid construction and repair work — there is no dollar threshold. Hiring a registered WA General Contractor like Norbilt (WA Lic. NORBI**741CS) protects you legally, ensures work meets code, and keeps your homeowner's insurance intact.",
 							},
 							{
 								q: "How much do home repairs cost in Vancouver WA?",

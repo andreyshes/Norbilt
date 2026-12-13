@@ -2,9 +2,9 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling Felida WA | Costs & Contractors (2026) | Norbilt",
+	title: "Home Remodeling Felida WA | Norbilt",
 	description:
-		"Home remodeling in Felida WA — 2026 costs for bathroom remodels, kitchen upgrades, finish carpentry, and flooring in Felida Overlook, Lakeshore Park, and Erickson Farms. Licensed Clark County contractor.",
+		"Home remodeling in Felida WA — 2026 costs for bathroom remodels, kitchen upgrades, finish carpentry, and flooring in Felida Overlook, Lakeshore Park, and.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/home-remodeling-felida-wa",
 	},

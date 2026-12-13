@@ -1,9 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Bathroom & Kitchen Remodel Cost Calculator | Clark County WA | Norbilt",
+	title: "Remodel Cost Calculator Clark County WA | Norbilt",
 	description:
-		"Free bathroom and kitchen remodel cost calculator for Clark County WA homeowners. Get an instant estimate for your Vancouver, Camas, or Ridgefield remodel — no signup required.",
+		"Free bathroom and kitchen remodel cost calculator for Clark County WA homeowners. Get an instant estimate for your Vancouver, Camas, or Ridgefield remodel.",
 	alternates: {
 		canonical: "https://www.norbilt.com/calculator",
 	},

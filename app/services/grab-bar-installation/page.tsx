@@ -72,9 +72,9 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Grab Bar Installation Vancouver WA | Aging-in-Place Safety | Norbilt",
+	title: "Grab Bar Installation Vancouver WA | Norbilt",
 	description:
-		"Licensed grab bar installation in Vancouver WA and Clark County. Stud-mounted shower, tub, and toilet safety bars for seniors and aging-in-place modifications. Free written estimate.",
+		"Licensed grab bar installation in Vancouver WA and Clark County. Stud-mounted shower, tub, and toilet safety bars for seniors and aging-in-place.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/grab-bar-installation",
 	},

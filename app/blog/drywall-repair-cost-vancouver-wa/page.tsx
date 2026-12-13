@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "Drywall Repair Cost Vancouver WA | Norbilt",
 	description:
-		"How much does drywall repair cost in Vancouver, WA? Real price ranges for patching, texture matching, and water damage repair from a licensed Clark County contractor.",
+		"How much does drywall repair cost in Vancouver, WA? Real price ranges for patching, texture matching, and water damage repair from a licensed Clark County.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/drywall-repair-cost-vancouver-wa",
 	},

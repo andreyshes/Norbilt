@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Bathroom Remodel Cost in Hazel Dell WA: 2026 Pricing Guide | Norbilt",
+	title: "Bathroom Remodel Cost Hazel Dell WA | Norbilt",
 	description:
-		"How much does a bathroom remodel cost in Hazel Dell WA? Real 2026 price ranges for every scope — from a $920 cosmetic refresh to a $35,000 primary suite gut — from a licensed Clark County contractor who works in Hazel Dell every week.",
+		"How much does a bathroom remodel cost in Hazel Dell WA? Real 2026 price ranges for every scope — from a $920 cosmetic refresh to a $35,000 primary suite.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/bathroom-remodel-cost-hazel-dell-wa",
 	},
 	openGraph: {
-		title: "Bathroom Remodel Cost in Hazel Dell WA: 2026 Pricing Guide | Norbilt",
+		title: "Bathroom Remodel Cost Hazel Dell WA | Norbilt",
 		description:
 			"Complete 2026 cost guide for bathroom remodels in Hazel Dell WA. Real price ranges by scope, component-level costs, and what Hazel Dell&apos;s older housing stock actually adds to the budget.",
 		url: "https://www.norbilt.com/blog/bathroom-remodel-cost-hazel-dell-wa",

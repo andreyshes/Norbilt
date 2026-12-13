@@ -3,9 +3,9 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-	title: "Flooring Installation Cost in Clark County WA: 2026 Guide | Norbilt",
+	title: "Flooring Cost Clark County WA | Norbilt",
 	description:
-		"Real 2026 installed flooring prices for LVP, hardwood, tile, laminate, and carpet in Clark County WA. Cost tables, subfloor factors, city breakdowns for Vancouver, Camas, Battle Ground & more.",
+		"Real 2026 installed flooring prices for LVP, hardwood, tile, laminate, and carpet in Clark County WA. Cost tables, subfloor factors, city breakdowns for.",
 	alternates: { canonical: "https://www.norbilt.com/blog/flooring-installation-cost-clark-county-wa" },
 	openGraph: {
 		title: "Flooring Installation Cost in Clark County WA: 2026 Guide",

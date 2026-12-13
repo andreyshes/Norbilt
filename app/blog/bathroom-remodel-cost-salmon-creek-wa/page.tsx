@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "Bathroom Remodel Cost Salmon Creek WA | Norbilt",
 	description:
-		"How much does a bathroom remodel cost in Salmon Creek, WA? Real 2026 price ranges for cosmetic updates through full gut remodels from a licensed Clark County contractor.",
+		"How much does a bathroom remodel cost in Salmon Creek, WA? Real 2026 price ranges for cosmetic updates through full gut remodels from a licensed Clark.",
 	alternates: { canonical: "https://www.norbilt.com/blog/bathroom-remodel-cost-salmon-creek-wa" },
 	openGraph: {
 		title: "Bathroom Remodel Cost Salmon Creek WA | Norbilt",

@@ -3,14 +3,14 @@ import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Kitchen Remodel Cost in Camas WA: 2026 Pricing Guide | Norbilt",
+	title: "Kitchen Remodel Cost Camas WA | Norbilt",
 	description:
-		"How much does a kitchen remodel cost in Camas WA? Real 2026 price ranges for every scope — from a cosmetic refresh to a full custom build. Camas-specific pricing, cabinet options, and what to expect.",
+		"How much does a kitchen remodel cost in Camas WA? Real 2026 price ranges for every scope — from a cosmetic refresh to a full custom build.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/kitchen-remodel-cost-camas-wa",
 	},
 	openGraph: {
-		title: "Kitchen Remodel Cost in Camas WA: 2026 Pricing Guide | Norbilt",
+		title: "Kitchen Remodel Cost Camas WA | Norbilt",
 		description:
 			"Real 2026 price ranges for kitchen remodels in Camas WA — from a $1,500 cosmetic refresh to a $80,000+ custom build. Camas-specific pricing, cabinet options, and what to expect.",
 		url: "https://www.norbilt.com/blog/kitchen-remodel-cost-camas-wa",

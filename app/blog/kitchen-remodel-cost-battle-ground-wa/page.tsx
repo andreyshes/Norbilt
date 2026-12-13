@@ -3,10 +3,10 @@ import { ArrowRight, CheckCircle2, MapPin, Phone } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Kitchen Remodel Cost in Battle Ground WA: 2026 Guide | Norbilt",
-	description: "How much does a kitchen remodel cost in Battle Ground WA? Real 2026 price ranges from a $1,725 refresh to a $100,000 custom build — from a licensed contractor serving north Clark County.",
+	title: "Kitchen Remodel Cost Battle Ground WA | Norbilt",
+	description: "How much does a kitchen remodel cost in Battle Ground WA? Real 2026 price ranges from a $1,725 refresh to a $100,000 custom build — from a licensed.",
 	alternates: { canonical: "https://www.norbilt.com/blog/kitchen-remodel-cost-battle-ground-wa" },
-	openGraph: { title: "Kitchen Remodel Cost in Battle Ground WA: 2026 Guide | Norbilt", description: "Complete 2026 cost guide for kitchen remodels in Battle Ground WA.", url: "https://www.norbilt.com/blog/kitchen-remodel-cost-battle-ground-wa", siteName: "Norbilt", type: "article", images: [{ url: "https://www.norbilt.com/og-image.jpg", width: 1200, height: 630 }] },
+	openGraph: { title: "Kitchen Remodel Cost Battle Ground WA | Norbilt", description: "Complete 2026 cost guide for kitchen remodels in Battle Ground WA.", url: "https://www.norbilt.com/blog/kitchen-remodel-cost-battle-ground-wa", siteName: "Norbilt", type: "article", images: [{ url: "https://www.norbilt.com/og-image.jpg", width: 1200, height: 630 }] },
 };
 
 const costTiers = [

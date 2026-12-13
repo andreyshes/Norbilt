@@ -1,9 +1,9 @@
 import Link from "next/link";
 
 export const metadata = {
-	title: "Finish Carpentry Cost in Ridgefield WA: 2026 Pricing Guide | Norbilt",
+	title: "Finish Carpentry Cost Ridgefield WA | Norbilt",
 	description:
-		"Real 2026 prices for baseboard installation, crown molding, door casing, and wainscoting in Ridgefield WA — with neighborhood breakdowns for Clark County's fastest-growing city.",
+		"Real 2026 prices for baseboard installation, crown molding, door casing, and wainscoting in Ridgefield WA — with neighborhood breakdowns for Clark.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/finish-carpentry-cost-ridgefield-wa",
 	},

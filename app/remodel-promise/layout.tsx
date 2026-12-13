@@ -1,9 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Our Remodel Promise | Kitchen & Bath Remodeling in Vancouver, WA | Norbilt",
+	title: "Our Remodel Promise | Norbilt Vancouver WA",
 	description:
-		"11 written commitments for every Norbilt kitchen and bathroom remodel in Clark County: itemized estimate in 3 business days, owner on site, weekly photo updates, no surprise charges.",
+		"11 written commitments for every Norbilt kitchen and bathroom remodel in Clark County: itemized estimate in 3 business days, owner on site, weekly photo.",
 	alternates: {
 		canonical: "https://www.norbilt.com/remodel-promise",
 	},

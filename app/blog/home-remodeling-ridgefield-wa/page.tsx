@@ -2,9 +2,9 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home Remodeling Ridgefield WA | Costs & Contractors (2026) | Norbilt",
+	title: "Home Remodeling Ridgefield WA | Norbilt",
 	description:
-		"Planning a home remodel in Ridgefield WA? See real 2026 costs for bathroom remodels, kitchen updates, and finish carpentry in Union Ridge, Bellwood, and Hillhurst. Licensed Clark County contractor.",
+		"Planning a home remodel in Ridgefield WA? See real 2026 costs for bathroom remodels, kitchen updates, and finish carpentry in Union Ridge, Bellwood, and.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/home-remodeling-ridgefield-wa",
 	},
