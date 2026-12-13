@@ -439,7 +439,7 @@ export default function FlooringCostSalmonCreek() {
 				<section className="py-16 lg:py-24 bg-[#1F2E2B]">
 					<div className="max-w-3xl mx-auto px-6 lg:px-8 text-center space-y-6">
 						<p className="text-[#FFB800] font-bold uppercase tracking-widest text-sm">
-							Licensed in Salmon Creek — WA Lic. NORBI**741CS
+							Licensed in Salmon Creek — WA Licensed Contractor
 						</p>
 						<h2 className="text-3xl font-black text-white">Get a Free Flooring Estimate in Salmon Creek</h2>
 						<p className="text-gray-300 leading-relaxed">

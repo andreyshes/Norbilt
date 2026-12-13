@@ -28,34 +28,34 @@ export async function generateMetadata({ params }: any): Promise<Metadata> {
 
 	// Service-specific title and description patterns for higher CTR
 	const titleMap: Record<string, string> = {
-		"handyman": `Handyman in ${cityName} WA | 5-Star Licensed | Same-Week | Norbilt`,
-		"home-repair": `Home Repair in ${cityName} WA | Licensed & 5-Star Rated | Norbilt`,
-		"drywall-repair": `Drywall Repair in ${cityName} WA | Seamless Patches | Free Estimate | Norbilt`,
-		"finish-carpentry": `Finish Carpentry in ${cityName} WA | Crown Molding & Trim | Norbilt`,
-		"kitchen-bath": `Kitchen & Bathroom Remodeling in ${cityName} WA | Licensed Contractor | Norbilt`,
-		"flooring": `Flooring Repair in ${cityName} WA | LVP & Tile | Free Estimate | Norbilt`,
-		"door-window": `Door & Window Repair in ${cityName} WA | Licensed | Free Estimate | Norbilt`,
-		"bathroom-remodel": `Bathroom Remodeling in ${cityName} WA | Licensed Contractor | Norbilt`,
-		"kitchen-remodel": `Kitchen Remodeling in ${cityName} WA | Licensed Contractor | Norbilt`,
-		"lighting": `Lighting & Fixtures in ${cityName} WA | Licensed Installation | Norbilt`,
-		"general-contractor": `General Contractor in ${cityName} WA | Licensed & Bonded | Norbilt`,
-		"home-renovation": `Home Renovation in ${cityName} WA | Multi-Room Updates | Norbilt`,
-		"home-additions": `Home Additions in ${cityName} WA | Room Additions & ADUs | Norbilt`,
-		"commercial": `Commercial Handyman in ${cityName} WA | Facility Maintenance | Norbilt`,
-		"construction-defect-repair": `Construction Defect Repair in ${cityName} WA | Water Damage | Norbilt`,
-		"crown-molding": `Crown Molding Installation in ${cityName} WA | Trim & Finish | Norbilt`,
+		"handyman": `Handyman in ${cityName} WA | Norbilt`,
+		"home-repair": `Home Repair in ${cityName} WA | Norbilt`,
+		"drywall-repair": `Drywall Repair in ${cityName} WA | Norbilt`,
+		"finish-carpentry": `Finish Carpentry in ${cityName} WA | Norbilt`,
+		"kitchen-bath": `Kitchen & Bathroom Remodeling in ${cityName} WA | Norbilt`,
+		"flooring": `Flooring in ${cityName} WA | Norbilt`,
+		"door-window": `Door & Window Repair in ${cityName} WA | Norbilt`,
+		"bathroom-remodel": `Bathroom Remodeling in ${cityName} WA | Norbilt`,
+		"kitchen-remodel": `Kitchen Remodeling in ${cityName} WA | Norbilt`,
+		"lighting": `Lighting & Fixtures in ${cityName} WA | Norbilt`,
+		"general-contractor": `General Contractor in ${cityName} WA | Norbilt`,
+		"home-renovation": `Home Renovation in ${cityName} WA | Norbilt`,
+		"home-additions": `Home Additions in ${cityName} WA | Norbilt`,
+		"commercial": `Commercial Handyman in ${cityName} WA | Norbilt`,
+		"construction-defect-repair": `Construction Defect Repair in ${cityName} WA | Norbilt`,
+		"crown-molding": `Crown Molding in ${cityName} WA | Norbilt`,
 	};
 
 	const descMap: Record<string, string> = {
-		"handyman": `5-star rated handyman in ${cityName}, WA. Drywall, fixtures, doors, mounting & punch lists. Licensed & bonded. Free same-week estimate.`,
-		"home-repair": `Licensed home repair in ${cityName}, WA. 5-star rated. Drywall, fixtures, doors, caulking & more. Free same-week estimate.`,
-		"drywall-repair": `Expert drywall repair in ${cityName}, WA. Hole patching, texture matching & water damage repair. Licensed, 1-year warranty. Free estimate.`,
-		"finish-carpentry": `Licensed finish carpentry in ${cityName}, WA. Baseboards, crown molding, wainscoting & trim. Free estimates, 1-year warranty.`,
-		"kitchen-bath": `Licensed kitchen & bathroom remodeling in ${cityName}, WA. Full remodels, tub-to-shower, tile & vanity. Free same-week estimate.`,
+		"handyman": `Licensed handyman in ${cityName}, WA. Drywall, fixtures, doors, mounting & punch lists. Free written estimate. Serving Clark County.`,
+		"home-repair": `Licensed home repair in ${cityName}, WA. Drywall, fixtures, doors, caulking & maintenance. Free written estimate. Serving Clark County.`,
+		"drywall-repair": `Expert drywall repair in ${cityName}, WA. Hole patching, texture matching & water damage repair. Free written estimate.`,
+		"finish-carpentry": `Licensed finish carpentry in ${cityName}, WA. Baseboards, crown molding, wainscoting & trim. Free written estimate.`,
+		"kitchen-bath": `Licensed kitchen & bathroom remodeling in ${cityName}, WA. Full remodels, tub-to-shower conversions, tile & vanity. Free written estimate.`,
 		"flooring": `Flooring repair & installation in ${cityName}, WA. LVP, tile, hardwood & subfloor repair. Licensed contractor. Free estimate.`,
 		"door-window": `Door & window repair in ${cityName}, WA. Installs, weatherstripping, sticking doors & hardware. Licensed. Free estimate.`,
-		"bathroom-remodel": `Licensed bathroom remodeling in ${cityName}, WA. Full gut remodels, tub-to-shower conversions, vanity & tile. Free same-week estimate.`,
-		"kitchen-remodel": `Licensed kitchen remodeling in ${cityName}, WA. Full remodels, cabinet replacement, countertops & backsplash. Free same-week estimate.`,
+		"bathroom-remodel": `Licensed bathroom remodeling in ${cityName}, WA. Full gut remodels, tub-to-shower conversions, vanity & tile. Free written estimate.`,
+		"kitchen-remodel": `Licensed kitchen remodeling in ${cityName}, WA. Full remodels, cabinet replacement, countertops & backsplash. Free written estimate.`,
 		"lighting": `Licensed lighting & fixture installation in ${cityName}, WA. Ceiling fans, recessed lighting & fixture upgrades. Free estimate.`,
 		"general-contractor": `Licensed general contractor in ${cityName}, WA. Kitchen & bath remodels, finish carpentry, drywall, permits & more. Free written estimate.`,
 		"home-renovation": `Home renovation in ${cityName}, WA — flooring, trim, bathroom & kitchen updates across multiple rooms. Licensed contractor. Free written estimate.`,
@@ -65,8 +65,8 @@ export async function generateMetadata({ params }: any): Promise<Metadata> {
 		"crown-molding": `Crown molding & trim installation in ${cityName}, WA. Coped joints, wainscoting, casing & built-up profiles. Licensed. Free estimate.`,
 	};
 
-	const shortTitle = titleMap[serviceSlug] ?? `${serviceData.title} in ${cityName} WA | Licensed & 5-Star Rated | Norbilt`;
-	const fullDesc = descMap[serviceSlug] ?? `5-star rated ${serviceData.title.toLowerCase()} in ${cityName}, WA. Licensed, bonded & insured. Free same-week estimate.`;
+	const shortTitle = titleMap[serviceSlug] ?? `${serviceData.title} in ${cityName} WA | Norbilt`;
+	const fullDesc = descMap[serviceSlug] ?? `Licensed ${serviceData.title.toLowerCase()} in ${cityName}, WA. Free written estimate. Serving Clark County.`;
 	const pageUrl = `https://www.norbilt.com/locations/${resolvedParams.city}/${resolvedParams.service}`;
 
 	return {

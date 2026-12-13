@@ -90,13 +90,7 @@ export default function HomeRepairPage() {
 									"postalCode": "98660",
 									"addressCountry": "US"
 								},
-								"areaServed": ["Vancouver WA", "Camas WA", "Ridgefield WA", "Battle Ground WA", "Washougal WA", "Clark County WA"],
-								"aggregateRating": {
-									"@type": "AggregateRating",
-									"ratingValue": "5.0",
-									"reviewCount": "13",
-									"bestRating": "5"
-								}
+								"areaServed": ["Vancouver WA", "Camas WA", "Ridgefield WA", "Battle Ground WA", "Washougal WA", "Clark County WA"]
 							},
 							{
 								"@type": "Service",
@@ -230,7 +224,7 @@ export default function HomeRepairPage() {
 					<div className="flex items-center gap-3">
 						<ShieldCheck className="text-[#FFB800] w-5 h-5" />
 						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Fully Licensed & Bonded
+							Fully Licensed
 						</span>
 					</div>
 					<div className="flex items-center gap-3">

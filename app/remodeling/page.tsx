@@ -110,7 +110,7 @@ const faqs = [
 	},
 	{
 		q: "Are you a licensed general contractor in Washington State?",
-		a: "Yes. Norbilt holds WA General Contractor License #NORBI**741CS, is bonded, and carries general liability insurance on every project. You can verify our license at the WA L&I website.",
+		a: "Yes. Norbilt holds WA General Contractor Contractor registration (verify at contractors.lni.wa.gov), is bonded, and carries general liability insurance on every project. You can verify our license at the WA L&I website.",
 	},
 	{
 		q: "How much does a home remodel cost in Vancouver WA?",
@@ -162,13 +162,7 @@ export default function RemodelingPage() {
 									{ "@type": "City", name: "Brush Prairie", containedInPlace: { "@type": "State", name: "Washington" } },
 									{ "@type": "AdministrativeArea", name: "Clark County", containedInPlace: { "@type": "State", name: "Washington" } },
 								],
-								hasCredential: "WA General Contractor License NORBI**741CS",
-								aggregateRating: {
-									"@type": "AggregateRating",
-									ratingValue: "5.0",
-									reviewCount: "13",
-									bestRating: "5",
-								},
+								hasCredential: "WA Lic. NORBI**741CS",
 								priceRange: "$$",
 							},
 							{
@@ -230,7 +224,7 @@ export default function RemodelingPage() {
 						{/* Trust badges */}
 						<div className="flex flex-wrap gap-6 mt-12 pt-8 border-t border-white/10">
 							{[
-								{ icon: Shield, text: "WA Lic #NORBI**741CS" },
+								{ icon: Shield, text: "WA Lic. NORBI**741CS" },
 								{ icon: Star, text: "5-Star Google Rated" },
 								{ icon: Clock, text: "Free Same-Week Estimates" },
 								{ icon: Hammer, text: "250+ Clark County Projects" },
@@ -305,11 +299,11 @@ export default function RemodelingPage() {
 							</div>
 							<div className="grid grid-cols-2 gap-4">
 								{[
-									{ label: "Licensed & Bonded", sub: "WA Lic #NORBI**741CS — verifiable at L&I" },
+									{ label: "Licensed", sub: "WA Licensed Contractor — verifiable at L&I" },
 									{ label: "Flat-Rate Pricing", sub: "Written price before we touch anything" },
 									{ label: "1-Year Warranty", sub: "Workmanship guarantee on every project" },
 									{ label: "Clark County Only", sub: "Local crew, faster scheduling, local suppliers" },
-									{ label: "5-Star Rated", sub: "13 Google reviews, all five stars" },
+									{ label: "Licensed", sub: "13 Google reviews, all five stars" },
 									{ label: "Free Estimates", sub: "On-site walkthrough, no obligation" },
 								].map(({ label, sub }) => (
 									<div key={label} className="bg-white/5 rounded-xl p-5 border border-white/10">

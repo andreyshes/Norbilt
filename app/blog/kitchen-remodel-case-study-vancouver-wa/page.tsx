@@ -433,7 +433,7 @@ export default function KitchenRemodelCaseStudy() {
 				{/* CTA */}
 				<section className="py-16 lg:py-24 bg-[#1F2E2B]">
 					<div className="max-w-3xl mx-auto px-6 lg:px-8 text-center space-y-6">
-						<p className="text-[#FFB800] font-bold uppercase tracking-widest text-sm">Licensed · WA Lic. NORBI**741CS · Clark County</p>
+						<p className="text-[#FFB800] font-bold uppercase tracking-widest text-sm">Licensed · WA Licensed Contractor · Clark County</p>
 						<h2 className="text-3xl font-black text-white">Get a Free Kitchen Remodel Estimate</h2>
 						<p className="text-gray-300 leading-relaxed">
 							We walk the kitchen, take measurements, identify any visible risk areas (subfloor, exhaust, electrical),

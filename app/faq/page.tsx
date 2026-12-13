@@ -38,7 +38,7 @@ const faqs = [
 		questions: [
 			{
 				q: "Is Norbilt a licensed contractor in Washington State?",
-				a: "Yes. Norbilt is a licensed, bonded, and insured general contractor in Washington State. Our WA contractor license number is NORBI**741CS. We carry general liability insurance on every job.",
+				a: "Yes. Norbilt is a licensed and insured general contractor in Washington State. Our WA contractor registration is active (verify at contractors.lni.wa.gov). We carry general liability insurance on every job.",
 				verifyLink: "https://secure.lni.wa.gov/verify/",
 				verifyText: "Verify our license at Washington State L&I →",
 			},
@@ -70,7 +70,7 @@ const faqs = [
 			},
 			{
 				q: "Do you work in Camas, WA?",
-				a: "Yes. Norbilt serves Camas homeowners with the same licensed, bonded service as our Vancouver clients. We handle kitchen remodels, tile work, trim carpentry, and general repairs across Camas and Washougal.",
+				a: "Yes. Norbilt serves Camas homeowners with the same licensed service as our Vancouver clients. We handle kitchen remodels, tile work, trim carpentry, and general repairs across Camas and Washougal.",
 			},
 			{
 				q: "Do you work in Brush Prairie or Ridgefield?",
@@ -207,7 +207,7 @@ export default function FAQPage() {
 						</div>
 						<div>
 							<p className="text-2xl font-black text-black">Licensed</p>
-							<p className="text-xs font-black uppercase tracking-widest text-black/70">WA Contractor #NORBI**741CS</p>
+							<p className="text-xs font-black uppercase tracking-widest text-black/70">WA Licensed Contractor</p>
 						</div>
 						<div>
 							<p className="text-2xl font-black text-black">Flat Rate</p>

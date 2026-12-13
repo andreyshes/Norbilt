@@ -43,7 +43,7 @@ const faqs = [
 	},
 	{
 		q: "How do I find a licensed remodeling contractor in Ridgefield?",
-		a: "Verify any contractor's Washington license number at the WA Department of Labor & Industries website before signing anything. Norbilt holds WA General Contractor License #NORBI**741CS, is bonded and insured, and serves Ridgefield and all of Clark County. Call Andrey directly at (360) 216-9920 to schedule a free on-site estimate.",
+		a: "Verify any contractor's Washington license number at the WA Department of Labor & Industries website before signing anything. Norbilt holds WA General Contractor Contractor registration (verify at contractors.lni.wa.gov), is bonded and insured, and serves Ridgefield and all of Clark County. Call Andrey directly at (360) 216-9920 to schedule a free on-site estimate.",
 	},
 ];
 
@@ -281,7 +281,7 @@ export default function BlogPost() {
 							))}
 						</ul>
 						<p className="text-[#2C3E3A] leading-relaxed">
-							Norbilt holds WA General Contractor License <strong>#NORBI**741CS</strong>, is bonded and insured,
+							Norbilt holds WA General Contractor License <strong></strong>, is bonded and insured,
 							and provides written flat-rate pricing before any project starts. Andrey can be reached at{" "}
 							<a href="tel:+13602169920" className="text-[#2D5A3D] font-bold hover:underline">(360) 216-9920</a>.
 						</p>

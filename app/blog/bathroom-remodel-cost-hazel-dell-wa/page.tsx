@@ -96,7 +96,7 @@ const faqs = [
 	},
 	{
 		q: "Do I need a permit for a bathroom remodel in Hazel Dell WA?",
-		a: "Hazel Dell is unincorporated Clark County, so permits go through Clark County Community Development — not the City of Vancouver. Clark County requires permits for structural changes, plumbing relocation, and electrical work. Cosmetic remodels — replacing fixtures, vanity, tile, and paint within the existing layout — typically don&apos;t require a permit. Norbilt is a licensed WA general contractor (Lic. NORBI**741CS) and pulls permits when required.",
+		a: "Hazel Dell is unincorporated Clark County, so permits go through Clark County Community Development — not the City of Vancouver. Clark County requires permits for structural changes, plumbing relocation, and electrical work. Cosmetic remodels — replacing fixtures, vanity, tile, and paint within the existing layout — typically don&apos;t require a permit. Norbilt is a licensed WA general contractor (Licensed Contractor) and pulls permits when required.",
 	},
 	{
 		q: "Why are Hazel Dell bathroom remodels more likely to have hidden costs?",
@@ -174,7 +174,7 @@ export default function BathroomRemodelCostHazelDellWA() {
 						<div className="bg-[#2D5A3D]/10 border-l-4 border-[#2D5A3D] rounded-r-2xl p-6 my-6">
 							<p className="text-[10px] font-black uppercase tracking-widest text-[#2D5A3D] mb-2">Quick Answer</p>
 							<p className="text-gray-700 leading-relaxed text-sm">
-								A bathroom remodel in Hazel Dell WA costs between $920 for a cosmetic refresh and $35,000+ for a full primary suite gut. A cosmetic refresh — new toilet, faucet, mirror, recaulk, and paint — runs $920–$2,500 and takes 1–2 days. A mid-range remodel with new vanity, tile floor, shower surround, and all fixtures costs $3,450–$7,500 over 3–5 days. A full gut remodel runs $9,200–$18,000 in 1–2 weeks. Hazel Dell&apos;s 1960s–1990s housing stock regularly hides soft subfloors, original galvanized pipe, and tile over drywall — add $575–$1,800 as a contingency on any full remodel. Permits go through Clark County Community Development, not the City of Vancouver. All prices are 2026 rates from Norbilt, a licensed Clark County general contractor (WA Lic. NORBI**741CS).
+								A bathroom remodel in Hazel Dell WA costs between $920 for a cosmetic refresh and $35,000+ for a full primary suite gut. A cosmetic refresh — new toilet, faucet, mirror, recaulk, and paint — runs $920–$2,500 and takes 1–2 days. A mid-range remodel with new vanity, tile floor, shower surround, and all fixtures costs $3,450–$7,500 over 3–5 days. A full gut remodel runs $9,200–$18,000 in 1–2 weeks. Hazel Dell&apos;s 1960s–1990s housing stock regularly hides soft subfloors, original galvanized pipe, and tile over drywall — add $575–$1,800 as a contingency on any full remodel. Permits go through Clark County Community Development, not the City of Vancouver. All prices are 2026 rates from Norbilt, a licensed Clark County general contractor (WA Licensed Contractor).
 							</p>
 						</div>
 						<p className="text-xl text-white/70 leading-relaxed max-w-2xl border-l-4 border-[#FFB800] pl-6">
@@ -221,9 +221,9 @@ export default function BathroomRemodelCostHazelDellWA() {
 							</p>
 							<p>
 								Norbilt is a licensed general contractor (WA Lic.{" "}
-								<strong>NORBI**741CS</strong>) serving Hazel Dell and all of Clark
+								<strong></strong>) serving Hazel Dell and all of Clark
 								County. We carry $1,000,000 liability insurance and back all
-								bathroom work with a 1-year workmanship warranty.
+								bathroom work with a written flat-rate estimate.
 							</p>
 						</section>
 
@@ -406,9 +406,9 @@ export default function BathroomRemodelCostHazelDellWA() {
 							</div>
 							<div className="flex flex-wrap gap-4 pt-2">
 								{[
-									"Licensed & Bonded · WA Lic. NORBI**741CS",
-									"$1M Liability Insurance",
-									"1-Year Workmanship Warranty",
+									"Licensed · WA Licensed Contractor",
+									"Liability Insurance Carried",
+									"Written Flat-Rate Estimate",
 									"Serving Hazel Dell & Clark County",
 								].map((item) => (
 									<div key={item} className="flex items-center gap-2">

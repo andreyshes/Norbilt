@@ -131,7 +131,7 @@ export default function HomeRemodelingClarkCounty() {
 						<div className="bg-[#2D5A3D]/10 border-l-4 border-[#2D5A3D] rounded-r-2xl p-6">
 							<p className="text-[10px] font-black uppercase tracking-widest text-[#2D5A3D] mb-2">Quick Answer</p>
 							<p className="text-gray-700 leading-relaxed text-sm">
-								Home remodeling in Clark County WA spans a wide range: kitchen remodels run $1,725–$100,000+, bathroom remodels $920–$35,000+, flooring installation $2.30–$23.00 per square foot, finish carpentry $460–$11,500+, and drywall repair $115–$2,300+. Mid-range projects — the most common scope in Vancouver, Camas, Battle Ground, and Ridgefield — typically run $3,450–$35,000 depending on the service. Camas homeowners generally spend more on materials than other Clark County cities due to market expectations. Older Vancouver homes (Hazel Dell, Orchards, pre-1980) frequently have hidden water damage or outdated electrical that adds $460–$2,300 to any remodel scope. Ridgefield and newer Battle Ground subdivisions have cleaner infrastructure and more predictable budgets. Washington State requires a licensed contractor for all work over $500. Norbilt (WA Lic. NORBI**741CS) serves all of Clark County with free same-week estimates.
+								Home remodeling in Clark County WA spans a wide range: kitchen remodels run $1,725–$100,000+, bathroom remodels $920–$35,000+, flooring installation $2.30–$23.00 per square foot, finish carpentry $460–$11,500+, and drywall repair $115–$2,300+. Mid-range projects — the most common scope in Vancouver, Camas, Battle Ground, and Ridgefield — typically run $3,450–$35,000 depending on the service. Camas homeowners generally spend more on materials than other Clark County cities due to market expectations. Older Vancouver homes (Hazel Dell, Orchards, pre-1980) frequently have hidden water damage or outdated electrical that adds $460–$2,300 to any remodel scope. Ridgefield and newer Battle Ground subdivisions have cleaner infrastructure and more predictable budgets. Washington State requires a licensed contractor for all work over $500. Norbilt (WA Licensed Contractor) serves all of Clark County with free same-week estimates.
 							</p>
 						</div>
 					</div>
@@ -374,7 +374,7 @@ export default function HomeRemodelingClarkCounty() {
 						</div>
 						<div className="bg-[#1F2E2B] rounded-2xl p-6 mt-4">
 							<p className="text-white/70 text-sm leading-relaxed">
-								Norbilt carries <strong className="text-white">WA General Contractor License NORBI**741CS</strong>, $1,000,000 liability insurance, and a surety bond. We pull all required permits and back every project with a 1-year workmanship warranty. <Link href="/contact" className="text-[#FFB800] font-bold hover:underline">Get a free estimate →</Link>
+								Norbilt carries <strong className="text-white">WA General Contractor Licensed Contractor</strong>, $1,000,000 liability insurance, and a surety bond. We pull all required permits and back every project with a written flat-rate estimate. <Link href="/contact" className="text-[#FFB800] font-bold hover:underline">Get a free estimate →</Link>
 							</p>
 						</div>
 					</div>
@@ -384,7 +384,7 @@ export default function HomeRemodelingClarkCounty() {
 				<div className="bg-[#1F2E2B] rounded-2xl p-8 text-center">
 					<p className="text-[#FFB800] text-xs font-black uppercase tracking-widest mb-3">Norbilt · Home Remodeling Contractor</p>
 					<h3 className="text-xl font-black text-white mb-3">Ready to Start Your Home Remodel?</h3>
-					<p className="text-white/60 text-sm mb-5 max-w-md mx-auto">Licensed home remodeling contractor in Vancouver WA and Clark County. Free written estimates, flat-rate pricing, 1-year workmanship warranty.</p>
+					<p className="text-white/60 text-sm mb-5 max-w-md mx-auto">Licensed home remodeling contractor in Vancouver WA and Clark County. Free written estimates, flat-rate pricing, written flat-rate estimate.</p>
 					<div className="flex flex-wrap justify-center gap-3">
 						<Link href="/remodeling" className="inline-flex items-center gap-2 bg-[#FFB800] text-black px-6 py-3 rounded-xl font-black uppercase tracking-widest text-sm hover:scale-105 transition-all">See Our Remodeling Services</Link>
 						<Link href="/estimate" className="inline-flex items-center gap-2 border border-white/20 text-white px-6 py-3 rounded-xl font-black uppercase tracking-widest text-sm hover:bg-white/10 transition-colors">Get Free Estimate</Link>
@@ -441,7 +441,7 @@ export default function HomeRemodelingClarkCounty() {
 							Ready to Start Your Remodel?
 						</h2>
 						<p className="text-white/70 text-lg">
-							Norbilt is a licensed, bonded, and insured general contractor serving all of Clark County. Free same-week estimates on kitchen remodels, bathroom remodels, flooring, and more.
+							Norbilt is a licensed and insured general contractor serving all of Clark County. Free same-week estimates on kitchen remodels, bathroom remodels, flooring, and more.
 						</p>
 						<div className="flex flex-col sm:flex-row gap-4 justify-center">
 							<Link href="/contact" className="inline-flex items-center gap-3 px-10 py-5 bg-[#FFB800] text-black font-black uppercase tracking-widest rounded-xl shadow-xl hover:scale-105 transition-all">
@@ -452,7 +452,7 @@ export default function HomeRemodelingClarkCounty() {
 								Use Cost Estimator
 							</Link>
 						</div>
-						<p className="text-white/40 text-sm">WA Lic. NORBI**741CS · $1M Liability Insurance · Bonded · 1-Year Warranty</p>
+						<p className="text-white/40 text-sm">WA Lic. NORBI**741CS · Liability Insurance Carried · 1-Year Warranty</p>
 					</div>
 				</section>
 			</div>

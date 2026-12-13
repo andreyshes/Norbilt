@@ -18,7 +18,7 @@ const faqs = [
 	},
 	{
 		q: "How much does crown molding installation cost in Vancouver WA?",
-		a: "Crown molding installation in Clark County typically runs $8–$18 per linear foot installed, depending on profile complexity, ceiling height, and room shape. A standard 12×14 living room might be $450–$900 fully installed. Built-up stacked crown and coffered ceiling details run higher. We provide free written estimates — the number is based on your specific room, not a generic average.",
+		a: "Crown molding installation typically runs $8–$20 per linear foot installed, depending on profile complexity, ceiling height, and room shape. A typical room runs $500–$1,500 fully installed. Built-up stacked crown and coffered ceiling details run higher. We provide free written estimates — the number is based on your specific room, not a generic average.",
 	},
 	{
 		q: "What's the difference between coped and mitered inside corners?",
@@ -57,13 +57,7 @@ const schema = {
 			areaServed: "Vancouver WA, Camas WA",
 			description:
 				"Crown molding and trim installation in Vancouver WA and Camas. Coped joints, wainscoting, built-up crown, casing, and baseboard. WA Lic. NORBI**741CS.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+
 		},
 		{
 			"@type": "FAQPage",

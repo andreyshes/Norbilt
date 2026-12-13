@@ -75,7 +75,7 @@ export default function ContractorVsHandyman() {
 						</h1>
 				<div className="bg-[#2D5A3D]/10 border-l-4 border-[#2D5A3D] rounded-r-2xl p-6 my-6">
 					<p className="text-[10px] font-black uppercase tracking-widest text-[#2D5A3D] mb-2">Quick Answer</p>
-					<p className="text-gray-700 leading-relaxed text-sm">In Washington State, any remodeling or repair job priced at $500 or more must be performed by a licensed general contractor. An unlicensed handyman is legally limited to jobs under $500. Hiring unlicensed for larger work has real consequences: your homeowner's insurance may deny claims related to that work, and Washington real estate law requires disclosure of unpermitted work at resale — which can kill a deal or reduce your sale price. A licensed contractor in Washington must carry a WA General Contractor License (verify at contractors.lni.wa.gov), liability insurance ($500,000 minimum, $1M for larger projects), and be bonded. When to hire a handyman: minor repairs, small maintenance tasks under $500. When to hire a licensed contractor: any bathroom or kitchen work, structural changes, electrical, plumbing, or any project requiring a permit. Norbilt (WA Lic. NORBI**741CS) handles both categories across Clark County.</p>
+					<p className="text-gray-700 leading-relaxed text-sm">In Washington State, contractor registration is required for <strong>all</strong> paid construction and repair work under RCW 18.27 — there is no dollar threshold below which an unlicensed handyman can legally perform paid work. This is a common misconception: the "$500 threshold" is Oregon&apos;s law, not Washington&apos;s. Hiring an unlicensed worker in WA can void homeowner&apos;s insurance claims, create disclosure issues at resale, and leave you without recourse if something goes wrong. A licensed contractor in Washington must be registered with the Department of Labor & Industries (verify at contractors.lni.wa.gov) and carry liability insurance. When to hire a licensed contractor: any paid construction, repair, or remodeling work. Norbilt is a registered Washington State contractor serving all of Clark County.</p>
 				</div>
 						<p className="text-xl text-white/70 leading-relaxed max-w-2xl border-l-4 border-[#FFB800] pl-6">
 							What the law says, what each can legally do, and how to protect
@@ -100,7 +100,7 @@ export default function ContractorVsHandyman() {
 
 						{/* CITATION CAPSULE */}
 						<div className="bg-[#FFB800]/10 border-l-4 border-[#FFB800] rounded-r-2xl p-6">
-							<p className="font-black text-[#1F2E2B] text-lg leading-relaxed" dangerouslySetInnerHTML={{ __html: `In Washington State, unlicensed handymen can legally perform work only on jobs <strong>under $500 in combined labor and materials</strong>. Above that threshold, state law requires a registered contractor — regardless of what the handyman tells you.` }} />
+							<p className="font-black text-[#1F2E2B] text-lg leading-relaxed">In Washington State, <strong>all paid construction and repair work</strong> requires a registered contractor under RCW 18.27 — there is no dollar threshold exemption. The &ldquo;$500 handyman rule&rdquo; is Oregon law. In Washington, the law applies to any compensation for construction or repair work, regardless of amount.</p>
 						</div>
 
 												{/* INTRO */}
@@ -126,20 +126,12 @@ export default function ContractorVsHandyman() {
 							</h2>
 							<div className="space-y-4 text-gray-700 leading-relaxed">
 								<p>
-									In Washington State, anyone performing construction, repair,
-									or improvement work on a residential property for compensation
-									must be registered as a contractor with the Department of
-									Labor & Industries — unless the work falls under the
-									&ldquo;handyman exemption.&rdquo;
+									In Washington State, RCW 18.27 requires contractor registration for all paid construction, repair, or improvement work on a residential property. This is not a dollar threshold rule — there is no minimum job size below which unlicensed paid work is legal. The exemptions in RCW 18.27 cover homeowners doing their own work and certain agricultural structures, but not unlicensed contractors performing paid work at any price.
 								</p>
 								<div className="bg-white rounded-2xl p-6 border border-gray-200">
-									<p className="font-black text-[#1F2E2B] mb-2">The Handyman Exemption</p>
+									<p className="font-black text-[#1F2E2B] mb-2">Common Misconception: The "$500 Rule"</p>
 									<p className="text-gray-600 text-sm">
-										Unregistered handymen can legally perform work in Washington
-										only if each job totals <strong>$500 or less</strong> in
-										combined labor and materials. Above that threshold, the work
-										legally requires a registered contractor. Many homeowners
-										don&apos;t know this — and many handymen don&apos;t follow it.
+										The &ldquo;$500 handyman threshold&rdquo; is Oregon law (ORS 701.010) — not Washington&apos;s. In Oregon, unlicensed handymen can perform work under $500 without a license. In Washington, there is no equivalent exemption. Any paid construction or repair work in Washington requires contractor registration under RCW 18.27, regardless of the job size or price.
 									</p>
 								</div>
 							</div>
@@ -171,7 +163,7 @@ export default function ContractorVsHandyman() {
 								<div className="bg-[#F8F6F3] rounded-2xl p-6 space-y-4">
 									<p className="font-black text-[#1F2E2B] uppercase tracking-widest text-sm">Unlicensed Handyman</p>
 									{[
-										"No registration required under $500",
+										"Registration required for all paid work (no threshold)",
 										"Usually no liability insurance",
 										"No bond — no recourse if damaged",
 										"No code compliance requirement",
@@ -205,7 +197,7 @@ export default function ContractorVsHandyman() {
 									},
 									{
 										title: "Liability",
-										body: "If an unlicensed worker is injured on your property, you may be liable. A licensed, bonded contractor carries workers' comp and general liability, which protects you.",
+										body: "If an unlicensed worker is injured on your property, you may be liable. A licensed contractor registered with WA L&I carries liability insurance, which protects you.",
 									},
 									{
 										title: "Quality of Work",
@@ -231,11 +223,7 @@ export default function ContractorVsHandyman() {
 								When It&apos;s Fine to Use a Handyman
 							</h2>
 							<p className="text-[#A7C4B5] leading-relaxed">
-								Not every job requires a licensed contractor. Small tasks under
-								the $500 threshold — hanging a mirror, assembling furniture,
-								tightening a loose hinge — are perfectly fine for an
-								unlicensed handyman. The key is knowing where that line is and
-								not crossing it.
+								In Washington State, any paid construction or repair work requires a registered contractor. For truly minor tasks — hanging a picture frame, assembling flat-pack furniture, tasks that don&apos;t involve construction or repair — an unlicensed helper is fine. For anything that qualifies as construction, repair, or improvement work, Washington law requires a registered contractor regardless of price.
 							</p>
 							<p className="text-[#A7C4B5] leading-relaxed">
 								At Norbilt, we handle both categories. We are a licensed
@@ -309,7 +297,7 @@ export default function ContractorVsHandyman() {
 						<div className="bg-[#1F2E2B] rounded-2xl p-8 text-center">
 							<p className="text-[#FFB800] text-xs font-black uppercase tracking-widest mb-3">Norbilt · Home Remodeling Contractor</p>
 							<h3 className="text-xl font-black text-white mb-3">Looking for a Licensed Remodeling Contractor?</h3>
-							<p className="text-white/60 text-sm mb-5 max-w-md mx-auto">Norbilt holds WA Lic #NORBI**741CS and handles kitchen & bath remodels, finish carpentry, flooring, and full home renovations across Clark County.</p>
+							<p className="text-white/60 text-sm mb-5 max-w-md mx-auto">Norbilt is a registered Washington State contractor and handles kitchen & bath remodels, finish carpentry, flooring, and full home renovations across Clark County.</p>
 							<div className="flex flex-wrap justify-center gap-3">
 								<Link href="/remodeling" className="inline-flex items-center gap-2 bg-[#FFB800] text-black px-6 py-3 rounded-xl font-black uppercase tracking-widest text-sm hover:scale-105 transition-all">See Our Remodeling Services</Link>
 								<Link href="/estimate" className="inline-flex items-center gap-2 border border-white/20 text-white px-6 py-3 rounded-xl font-black uppercase tracking-widest text-sm hover:bg-white/10 transition-colors">Get Free Estimate</Link>
@@ -344,8 +332,8 @@ export default function ContractorVsHandyman() {
 							Work With a Licensed Clark County Contractor
 						</h2>
 						<p className="text-black/70 text-lg font-medium">
-							Norbilt is a registered Washington State General Contractor —
-							licensed, bonded, and insured. Free estimates for any job,
+							Norbilt is a registered Washington State general contractor —
+							licensed and insured. Free estimates for any job,
 							any size.
 						</p>
 						<div className="flex flex-col sm:flex-row gap-4 justify-center">

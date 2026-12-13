@@ -655,7 +655,7 @@ export default function PricingPage() {
 						</div>
 						<div className="flex flex-wrap justify-center gap-6 pt-2 text-sm font-bold text-black/60 uppercase tracking-widest">
 							<span className="flex items-center gap-2">
-								<ShieldCheck className="w-4 h-4" /> Licensed & Bonded
+								<ShieldCheck className="w-4 h-4" /> Licensed
 							</span>
 							<span className="flex items-center gap-2">
 								<CheckCircle2 className="w-4 h-4" /> Written Quotes

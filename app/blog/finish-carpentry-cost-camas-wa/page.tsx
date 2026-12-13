@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 const faqs = [
 	{
 		q: "Do I need permits for trim installation in Camas?",
-		a: "No permit is required for cosmetic trim work — baseboard, crown molding, wainscoting, door casing, and chair rail are all cosmetic improvements that do not require a permit in Camas or Clark County. Permits are required for structural changes, electrical work, and plumbing modifications. Pure trim installation falls outside those categories. That said, if your project includes built-in cabinetry with electrical components inside the unit, discuss the scope with your contractor before starting. Norbilt holds WA General Contractor License NORBI**741CS and handles permit questions on every estimate call.",
+		a: "No permit is required for cosmetic trim work — baseboard, crown molding, wainscoting, door casing, and chair rail are all cosmetic improvements that do not require a permit in Camas or Clark County. Permits are required for structural changes, electrical work, and plumbing modifications. Pure trim installation falls outside those categories. That said, if your project includes built-in cabinetry with electrical components inside the unit, discuss the scope with your contractor before starting. Norbilt holds WA General Contractor Licensed Contractor and handles permit questions on every estimate call.",
 	},
 	{
 		q: "How long does crown molding take for a typical Camas home?",

@@ -8,7 +8,7 @@ const posts = [
 	{
 		slug: "handyman-services-ridgefield-wa",
 		title: "Handyman Services in Ridgefield WA: 2026 Pricing & What to Expect",
-		excerpt: "Real 2026 handyman pricing in Ridgefield WA — per-job costs, what's included, and common issues in Ridgefield's newer homes. Licensed, 5-star rated, free same-week estimates.",
+		excerpt: "Real 2026 handyman pricing in Ridgefield WA — per-job costs, what's included, and common issues in Ridgefield's newer homes. Licensed, licensed, free same-week estimates.",
 		category: "Local Guide",
 		location: "Ridgefield, WA",
 		readTime: "6 min read",

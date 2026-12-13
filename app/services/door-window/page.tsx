@@ -304,7 +304,7 @@ export default function DoorWindowPage() {
 							},
 							{
 								q: "Is your door and window work covered by a warranty?",
-								a: "Yes. All Norbilt door and window installations are backed by a 1-year workmanship warranty. If hardware fails, weatherstripping lifts, or any installation issue arises within the warranty period, we come back and fix it at no charge.",
+								a: "Yes. All Norbilt door and window installations are backed by a written flat-rate estimate. If hardware fails, weatherstripping lifts, or any installation issue arises within the warranty period, we come back and fix it at no charge.",
 							},
 						].map((item, i) => (
 							<div key={i} className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">

@@ -56,14 +56,8 @@ const schema = {
 			telephone: "+1-3602169920",
 			areaServed: "Clark County, WA",
 			description:
-				"Fence repair in Vancouver WA and Clark County. Leaning posts, rotted boards, gate repair. Licensed contractor. WA Lic. NORBI**741CS.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+				"Fence repair in Vancouver WA and Clark County. Leaning posts, rotted boards, gate repair. WA Lic. NORBI**741CS.",
+
 		},
 		{
 			"@type": "FAQPage",
@@ -79,7 +73,7 @@ const schema = {
 export const metadata = {
 	title: "Fence Repair Vancouver WA | Leaning Posts & Rotted Boards | Norbilt",
 	description:
-		"Licensed fence repair in Vancouver WA and Clark County. Leaning posts, rotted boards, gate repair and hardware. Written estimate. WA Lic. NORBI**741CS.",
+		"Licensed fence repair in Vancouver WA and Clark County. Leaning posts, rotted boards, gate repair and hardware. WA Lic. NORBI**741CS. Written estimate.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/fence-repair",
 	},
@@ -107,6 +101,21 @@ export default function FenceRepairPage() {
 			<script
 				type="application/ld+json"
 				dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+			/>
+			<script
+				type="application/ld+json"
+				dangerouslySetInnerHTML={{
+					__html: JSON.stringify({
+						"@context": "https://schema.org",
+						"@type": "Service",
+						name: "Fence Repair in Vancouver WA",
+						provider: { "@id": "https://www.norbilt.com/#business" },
+						areaServed: "Clark County, WA",
+						description: "Fence repair throughout Clark County WA. Leaning post repair and replacement, rotted board replacement, gate repair and hardware.",
+						serviceType: "Fence Repair",
+						url: "https://www.norbilt.com/services/fence-repair",
+					}),
+				}}
 			/>
 
 			<div className="overflow-hidden bg-[#FDFCFB]">
@@ -184,7 +193,7 @@ export default function FenceRepairPage() {
 					<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
 						{[
 							{ icon: ShieldCheck, text: "WA Lic. NORBI**741CS" },
-							{ icon: BadgeCheck, text: "Licensed & Bonded" },
+							{ icon: BadgeCheck, text: "Licensed" },
 							{ icon: DollarSign, text: "Written Flat-Rate Estimate" },
 							{ icon: CheckCircle2, text: "Same-Week Scheduling" },
 						].map(({ icon: Icon, text }) => (

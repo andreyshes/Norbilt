@@ -125,7 +125,7 @@ const faqs = [
 	},
 	{
 		q: "How do I find a licensed bathroom remodel contractor in Clark County WA?",
-		a: "To find a licensed bathroom remodel contractor in Clark County WA, verify their WA State contractor license at the Labor & Industries lookup (look for 'active' status and 'general contractor' or 'specialty contractor' classification). Make sure they carry general liability and workers' comp. Ask for a written, itemized quote — not a ballpark over the phone. Norbilt is licensed in WA (NORBI**741CS), locally based in Clark County, and handles bathroom remodels from cosmetic updates through full gut renovations. We provide free on-site estimates and written quotes before any work starts.",
+		a: "To find a licensed bathroom remodel contractor in Clark County WA, verify their WA State contractor license at the Labor & Industries lookup (look for 'active' status and 'general contractor' or 'specialty contractor' classification). Make sure they carry general liability and workers' comp. Ask for a written, itemized quote — not a ballpark over the phone. Norbilt is licensed in WA (), locally based in Clark County, and handles bathroom remodels from cosmetic updates through full gut renovations. We provide free on-site estimates and written quotes before any work starts.",
 	},
 	{
 		q: "How much does a licensed bathroom remodel contractor charge in Clark County compared to an unlicensed handyman?",
@@ -484,7 +484,7 @@ export default function BathroomRemodeCostClarkCounty() {
 				<div className="bg-[#1F2E2B] rounded-2xl p-8 text-center">
 					<p className="text-[#FFB800] text-xs font-black uppercase tracking-widest mb-3">Norbilt · Bathroom Remodel Contractor Clark County WA</p>
 					<h3 className="text-xl font-black text-white mb-3">Ready to Start Your Bathroom Remodel?</h3>
-					<p className="text-white/60 text-sm mb-5 max-w-md mx-auto">Licensed bathroom remodel contractor in Clark County WA — Vancouver, Camas, Battle Ground, Ridgefield, and Hazel Dell. Free written estimates, flat-rate pricing, 1-year workmanship warranty.</p>
+					<p className="text-white/60 text-sm mb-5 max-w-md mx-auto">Licensed bathroom remodel contractor in Clark County WA — Vancouver, Camas, Battle Ground, Ridgefield, and Hazel Dell. Free written estimates, flat-rate pricing, written flat-rate estimate.</p>
 					<div className="flex flex-wrap justify-center gap-3">
 						<Link href="/services/bathroom-remodel" className="inline-flex items-center gap-2 bg-[#FFB800] text-black px-6 py-3 rounded-xl font-black uppercase tracking-widest text-sm hover:scale-105 transition-all">Bathroom Remodel Contractor — Clark County WA</Link>
 						<Link href="/estimate" className="inline-flex items-center gap-2 border border-white/20 text-white px-6 py-3 rounded-xl font-black uppercase tracking-widest text-sm hover:bg-white/10 transition-colors">Get Free Estimate</Link>

@@ -105,7 +105,7 @@ const drivers = [
 	},
 	{
 		title: "Fewer Licensed Contractors Serve East Clark County",
-		body: "Most licensed remodeling contractors are based in Vancouver or Camas and treat Washougal as an extended-range area with a travel surcharge. Norbilt (WA Lic. NORBI**741CS) actively works in Washougal — no travel surcharge, direct scheduling, and someone who knows the local housing stock.",
+		body: "Most licensed remodeling contractors are based in Vancouver or Camas and treat Washougal as an extended-range area with a travel surcharge. Norbilt (WA Licensed Contractor) actively works in Washougal — no travel surcharge, direct scheduling, and someone who knows the local housing stock.",
 	},
 ];
 

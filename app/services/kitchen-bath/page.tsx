@@ -81,7 +81,7 @@ const faqs = [
 	},
 	{
 		q: "Is your kitchen and bathroom work covered by a warranty?",
-		a: "Yes. All Norbilt kitchen and bathroom work is backed by a 1-year workmanship warranty. If caulk fails, tile lifts, or any installed fixture has a workmanship issue, we return and fix it at no charge within the warranty period.",
+		a: "Yes. All Norbilt kitchen and bathroom work is backed by a written flat-rate estimate. If caulk fails, tile lifts, or any installed fixture has a workmanship issue, we return and fix it at no charge within the warranty period.",
 	},
 ];
 
@@ -120,13 +120,7 @@ const schema = {
 			areaServed: "Clark County, WA",
 			description:
 				"Licensed kitchen and bathroom update contractor serving Vancouver WA and Clark County. Cabinet hardware, faucets, tile, tub-to-shower conversions, full remodels.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+
 		},
 		{
 			"@type": "FAQPage",
@@ -189,7 +183,7 @@ export default function KitchenBathPage() {
 						"name": "Kitchen & Bathroom Remodeling in Vancouver WA",
 						"provider": { "@id": "https://www.norbilt.com/#business" },
 						"areaServed": "Clark County, WA",
-						"description": "Full gut remodels, tub-to-shower conversions, vanity and tile replacements, backsplash installs, and cosmetic refreshes by a licensed WA contractor throughout Clark County. 1-year workmanship warranty.",
+						"description": "Full gut remodels, tub-to-shower conversions, vanity and tile replacements, backsplash installs, and cosmetic refreshes by a licensed WA contractor throughout Clark County. written flat-rate estimate.",
 						"serviceType": "Kitchen & Bathroom Remodeling",
 						"url": "https://www.norbilt.com/services/kitchen-bath"
 					}),
@@ -225,7 +219,7 @@ export default function KitchenBathPage() {
 						</h1>
 
 						<p className="text-xl text-white/90 leading-relaxed max-w-2xl font-medium border-l-4 border-[#FFB800] pl-6">
-							From a Full gut remodels, tub-to-shower conversions, vanity and tile replacements, kitchen updates, and cosmetic refreshes — Norbilt handles every level of kitchen and bathroom remodeling in Clark County. Licensed WA contractor, backed by a 1-year workmanship warranty.
+							From a Full gut remodels, tub-to-shower conversions, vanity and tile replacements, kitchen updates, and cosmetic refreshes — Norbilt handles every level of kitchen and bathroom remodeling in Clark County. Licensed WA contractor, backed by a written flat-rate estimate.
 						</p>
 
 						<div className="pt-4">
@@ -275,7 +269,7 @@ export default function KitchenBathPage() {
 					<div className="flex items-center gap-3">
 						<BadgeCheck className="text-[#FFB800] w-5 h-5" />
 						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							1-Year Workmanship Warranty
+							Written Flat-Rate Estimate
 						</span>
 					</div>
 					<div className="flex items-center gap-3">
@@ -306,14 +300,14 @@ export default function KitchenBathPage() {
 								As a licensed general contractor in Clark County, we do work that
 								unlicensed handymen legally cannot — including permitted plumbing
 								and electrical. Every project includes a free written estimate and
-								a 1-year workmanship warranty.
+								a written flat-rate estimate.
 							</p>
 
 							<div className="flex items-center gap-4 p-6 bg-[#F8F6F3] rounded-2xl border-l-8 border-[#FFB800]">
 								<BadgeCheck className="w-8 h-8 text-[#2D5A3D] shrink-0" />
 								<div>
 									<p className="text-sm font-black uppercase tracking-widest text-[#1F2E2B]">
-										1-Year Workmanship Warranty on all kitchen & bath work.
+										Written Flat-Rate Estimate on all kitchen & bath work.
 									</p>
 									<Link
 										href="/remodel-promise"

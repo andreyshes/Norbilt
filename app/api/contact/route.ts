@@ -114,7 +114,7 @@ export async function POST(req: Request) {
       <div style="border-top:1px solid #E8E4DE;padding-top:24px;">
         <p style="margin:0;font-weight:900;font-size:14px;letter-spacing:0.05em;text-transform:uppercase;color:#1F2E2B;">NORBILT</p>
         <p style="margin:4px 0 0;color:#6B7280;font-size:13px;">Licensed General Contractor &middot; Vancouver, WA</p>
-        <p style="margin:4px 0 0;color:#6B7280;font-size:13px;">WA Lic. NORBI**741CS</p>
+        <p style="margin:4px 0 0;color:#6B7280;font-size:13px;">WA Licensed Contractor</p>
       </div>
 
     </div>
@@ -142,7 +142,7 @@ Need to reach us sooner? Call or text directly at (360) 216-9920.
 —
 NORBILT
 Licensed General Contractor · Vancouver, WA
-WA Lic. NORBI**741CS`;
+WA Licensed Contractor`;
 
 		// Notification to Norbilt — await this; a failure here returns 500
 		const notifyResult = await resend.emails.send({

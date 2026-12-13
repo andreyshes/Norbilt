@@ -271,7 +271,7 @@ export default function ContactPage() {
 							</div>
 							<ul className="space-y-4">
 								{[
-									"Licensed & Bonded",
+									"Licensed",
 									"Detailed Price Quotes",
 									"Dust-Free Workspace",
 									"On-Time Arrival",

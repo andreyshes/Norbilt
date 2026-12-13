@@ -60,7 +60,7 @@ const faqs = [
 	},
 	{
 		q: "Is Norbilt licensed to do handyman work in Washougal WA?",
-		a: "Yes. Norbilt holds WA General Contractor License NORBI**741CS, is bonded, and carries $1M liability insurance. We serve Washougal and all of Clark County. We schedule Washougal estimates the same week and don't charge extra for the drive.",
+		a: "Yes. Norbilt holds WA General Contractor Licensed Contractor, is bonded, and carries liability insurance liability insurance. We serve Washougal and all of Clark County. We schedule Washougal estimates the same week and don't charge extra for the drive.",
 	},
 	{
 		q: "How do I get a handyman estimate in Washougal?",
@@ -422,7 +422,7 @@ export default function HandymanWashougalPage() {
 						Licensed Handyman in Washougal WA — Free Estimate
 					</h2>
 					<p className="text-[#A7C4B5] font-medium mb-8 max-w-lg mx-auto">
-						Norbilt is a licensed WA general contractor (NORBI**741CS) serving Washougal, Camas, Vancouver, and all of Clark County. Free written estimates. Same-week scheduling. No extra charge for the drive.
+						Norbilt is a licensed WA general contractor () serving Washougal, Camas, Vancouver, and all of Clark County. Free written estimates. Same-week scheduling. No extra charge for the drive.
 					</p>
 					<div className="flex flex-col sm:flex-row gap-4 justify-center">
 						<Link

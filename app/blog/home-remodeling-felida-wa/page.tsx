@@ -43,7 +43,7 @@ const faqs = [
 	},
 	{
 		q: "How do I find a licensed remodeling contractor in Felida?",
-		a: "Verify any contractor's WA license at the Department of Labor & Industries website. Norbilt holds WA General Contractor License #NORBI**741CS and serves Felida and all of northwest Clark County. Call Andrey at (360) 216-9920 for a free on-site estimate.",
+		a: "Verify any contractor's WA license at the Department of Labor & Industries website. Norbilt holds WA General Contractor Contractor registration (verify at contractors.lni.wa.gov) and serves Felida and all of northwest Clark County. Call Andrey at (360) 216-9920 for a free on-site estimate.",
 	},
 ];
 
@@ -292,7 +292,7 @@ export default function BlogPost() {
 							))}
 						</ul>
 						<p className="text-[#2C3E3A] leading-relaxed">
-							Norbilt holds WA General Contractor License <strong>#NORBI**741CS</strong>, is bonded and insured,
+							Norbilt holds WA General Contractor License <strong></strong>, is bonded and insured,
 							and serves Felida and all of northwest Clark County. Andrey can be reached directly at{" "}
 							<a href="tel:+13602169920" className="text-[#2D5A3D] font-bold hover:underline">(360) 216-9920</a>.
 						</p>

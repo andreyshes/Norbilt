@@ -228,7 +228,7 @@ export default function BathroomRemodelCostSalmonCreekWA() {
 							The grout is not. The caulk has failed. And the vanity hasn&apos;t been touched since the Clinton administration.
 						</p>
 						<p>
-							Norbilt is a licensed general contractor (WA Lic. <strong>NORBI**741CS</strong>) with active work in Salmon Creek
+							Norbilt is a licensed general contractor (WA Lic. NORBI**741CS) with active work in Salmon Creek
 							and the surrounding north Clark County area. We give free written estimates, carry $1,000,000 liability insurance,
 							and back all bathroom work with a 1-year labor warranty. This guide covers real 2026 pricing — not national
 							averages that don&apos;t reflect what things actually cost in Clark County.
@@ -407,7 +407,7 @@ export default function BathroomRemodelCostSalmonCreekWA() {
 							</a>
 						</div>
 						<p className="text-black/50 text-xs font-medium uppercase tracking-widest">
-							WA License NORBI**741CS · Serving All of Clark County
+							WA Licensed Contractor · Serving All of Clark County
 						</p>
 					</div>
 				</section>

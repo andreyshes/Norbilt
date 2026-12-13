@@ -451,7 +451,7 @@ export default function FinishCarpentryBlogPost() {
 						Get a Free Trim Estimate in Vancouver WA
 					</h2>
 					<p className="text-[#A7C4B5] font-medium mb-8 max-w-lg mx-auto">
-						Norbilt installs baseboards, crown molding, wainscoting, and custom trim throughout Clark County. Licensed, 5-star rated, and backed by a 1-year workmanship warranty.
+						Norbilt installs baseboards, crown molding, wainscoting, and custom trim throughout Clark County. Licensed, licensed, and backed by a written flat-rate estimate.
 					</p>
 					<div className="flex flex-col sm:flex-row gap-4 justify-center">
 						<Link

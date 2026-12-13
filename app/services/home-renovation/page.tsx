@@ -32,7 +32,7 @@ const faqs = [
 	},
 	{
 		q: "How much does home renovation cost in Clark County?",
-		a: "Cost depends on scope. A single-room cosmetic update runs roughly $800–$5,000. A multi-room renovation covering flooring, trim, bathroom, and kitchen cosmetics might run $12,000–$35,000. Full whole-home renovation with structural work runs higher. We provide free written flat-rate estimates — no vague ranges, no surprise changes.",
+		a: "Cost depends on scope and the number of rooms covered. A bathroom remodel typically runs $12,000–$35,000; a kitchen remodel $15,000–$45,000. For multi-room renovation scopes, we provide a written flat-rate estimate after a walkthrough — no vague ranges, no surprise changes.",
 	},
 	{
 		q: "What permits are needed for home renovation in Clark County?",
@@ -59,13 +59,7 @@ const schema = {
 			areaServed: "Clark County, WA",
 			description:
 				"Home renovation contractor in Vancouver WA and Clark County. Multi-room updates, pre-sale prep, flooring, trim, bathroom and kitchen cosmetic renovations. WA Lic. NORBI**741CS.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+
 		},
 		{
 			"@type": "FAQPage",
@@ -97,7 +91,7 @@ const cities = [
 export const metadata = {
 	title: "Home Renovation Vancouver WA | Multi-Room Updates | Norbilt",
 	description:
-		"Licensed home renovation contractor in Vancouver WA and Clark County. Flooring, trim, bathroom updates, kitchen refreshes, pre-sale prep. Free written estimate. WA Lic. NORBI**741CS.",
+		"Licensed home renovation contractor in Vancouver WA and Clark County. Flooring, trim, bathroom updates, kitchen refreshes, pre-sale prep. Free written estimate.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/home-renovation",
 	},
@@ -221,9 +215,9 @@ export default function HomeRenovationPage() {
 					<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
 						{[
 							{ icon: ShieldCheck, text: "WA Lic. NORBI**741CS" },
-							{ icon: BadgeCheck, text: "Licensed & Bonded" },
+							{ icon: BadgeCheck, text: "Written Estimate" },
 							{ icon: DollarSign, text: "Written Flat-Rate Estimate" },
-							{ icon: CheckCircle2, text: "1-Year Workmanship Warranty" },
+							{ icon: CheckCircle2, text: "Clark County WA" },
 						].map(({ icon: Icon, text }) => (
 							<div key={text} className="flex items-center gap-3">
 								<Icon className="text-[#FFB800] w-5 h-5" />
@@ -362,7 +356,7 @@ export default function HomeRenovationPage() {
 								{
 									number: "06",
 									title: "Final Walkthrough",
-									desc: "Before we leave, we walk every item with you. The site is clean, every scope item is closed, and your 1-year warranty starts.",
+									desc: "Before we leave, we walk every item with you. The site is clean and every scope item is confirmed closed.",
 								},
 							].map(({ number, title, desc }) => (
 								<div key={number} className="flex gap-5">

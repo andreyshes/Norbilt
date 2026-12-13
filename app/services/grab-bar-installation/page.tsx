@@ -58,13 +58,7 @@ const schema = {
 			areaServed: "Clark County, WA",
 			description:
 				"Grab bar installation in Vancouver WA and Clark County. Stud-mounted safety bars for bathrooms — showers, tubs, and toilets. Aging-in-place modifications. WA Lic. NORBI**741CS.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+
 		},
 		{
 			"@type": "FAQPage",
@@ -108,6 +102,21 @@ export default function GrabBarInstallationPage() {
 			<script
 				type="application/ld+json"
 				dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+			/>
+			<script
+				type="application/ld+json"
+				dangerouslySetInnerHTML={{
+					__html: JSON.stringify({
+						"@context": "https://schema.org",
+						"@type": "Service",
+						name: "Grab Bar Installation in Vancouver WA",
+						provider: { "@id": "https://www.norbilt.com/#business" },
+						areaServed: "Clark County, WA",
+						description: "Professional grab bar installation throughout Clark County WA. Stud-mounted safety bars for showers, tubs, and toilets. Aging-in-place bathroom safety modifications.",
+						serviceType: "Grab Bar Installation",
+						url: "https://www.norbilt.com/services/grab-bar-installation",
+					}),
+				}}
 			/>
 
 			<div className="overflow-hidden bg-[#FDFCFB]">

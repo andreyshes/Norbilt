@@ -305,7 +305,7 @@ export default function HireContractorGuide() {
 					<div className="bg-[#2D5A3D]/5 border border-[#2D5A3D]/20 rounded-2xl p-6">
 						<p className="text-sm font-bold text-[#2D5A3D] uppercase tracking-widest mb-2">Norbilt Disclosure</p>
 						<p className="text-gray-600 text-sm leading-relaxed">
-							We're Norbilt — a licensed remodeling contractor in Clark County (WA Lic. NORBI**741CS).
+							We're Norbilt — a licensed remodeling contractor in Clark County (WA Licensed Contractor).
 							This guide is written from our experience working in this market, and it applies to evaluating
 							any contractor — including us. If we can't answer these questions about our own work,
 							you shouldn't hire us either.
@@ -421,7 +421,7 @@ export default function HireContractorGuide() {
 				{/* CTA */}
 				<section className="py-16 lg:py-24 bg-[#1F2E2B]">
 					<div className="max-w-3xl mx-auto px-6 lg:px-8 text-center space-y-6">
-						<p className="text-[#FFB800] font-bold uppercase tracking-widest text-sm">WA Lic. NORBI**741CS · Clark County Since 2019</p>
+						<p className="text-[#FFB800] font-bold uppercase tracking-widest text-sm">WA Licensed Contractor · Clark County Since 2019</p>
 						<h2 className="text-3xl font-black text-white">We&apos;ll Bring Everything on This List</h2>
 						<p className="text-gray-300 leading-relaxed">
 							When you request an estimate from Norbilt, you&apos;ll get a verifiable license number,

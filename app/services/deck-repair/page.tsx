@@ -52,14 +52,8 @@ const schema = {
 			telephone: "+1-3602169920",
 			areaServed: "Clark County, WA",
 			description:
-				"Deck repair in Vancouver WA and Clark County. Rotted boards, structural joist and beam repair, ledger flashing, railing repair. Licensed contractor. WA Lic. NORBI**741CS.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+				"Deck repair in Vancouver WA and Clark County. Rotted boards, structural joist and beam repair, ledger flashing, railing repair. WA Lic. NORBI**741CS.",
+
 		},
 		{
 			"@type": "FAQPage",
@@ -103,6 +97,21 @@ export default function DeckRepairPage() {
 			<script
 				type="application/ld+json"
 				dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+			/>
+			<script
+				type="application/ld+json"
+				dangerouslySetInnerHTML={{
+					__html: JSON.stringify({
+						"@context": "https://schema.org",
+						"@type": "Service",
+						name: "Deck Repair in Vancouver WA",
+						provider: { "@id": "https://www.norbilt.com/#business" },
+						areaServed: "Clark County, WA",
+						description: "Structural deck repair throughout Clark County WA. Rotted board replacement, joist and beam repair, ledger flashing, and railing repair.",
+						serviceType: "Deck Repair",
+						url: "https://www.norbilt.com/services/deck-repair",
+					}),
+				}}
 			/>
 
 			<div className="overflow-hidden bg-[#FDFCFB]">
@@ -180,7 +189,7 @@ export default function DeckRepairPage() {
 					<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
 						{[
 							{ icon: ShieldCheck, text: "WA Lic. NORBI**741CS" },
-							{ icon: BadgeCheck, text: "Licensed & Bonded" },
+							{ icon: BadgeCheck, text: "Licensed" },
 							{ icon: DollarSign, text: "Written Flat-Rate Estimate" },
 							{ icon: CheckCircle2, text: "Honest Repair vs. Replace" },
 						].map(({ icon: Icon, text }) => (

@@ -135,7 +135,7 @@ const stats = [
 	{ value: "5.0", label: "Average Rating" },
 	{ value: "50+", label: "Projects Completed" },
 	{ value: "5+", label: "Years Serving Clark County" },
-	{ value: "100%", label: "Licensed & Bonded" },
+	{ value: "100%", label: "Licensed" },
 ];
 
 const serviceAreas = [
@@ -371,7 +371,7 @@ export default function ReviewsPage() {
 						</div>
 						<div className="flex flex-wrap justify-center gap-6 pt-4 text-sm font-bold text-black/60 uppercase tracking-widest">
 							<span className="flex items-center gap-2">
-								<CheckCircle2 className="w-4 h-4" /> Licensed & Bonded
+								<CheckCircle2 className="w-4 h-4" /> Licensed
 							</span>
 							<span className="flex items-center gap-2">
 								<CheckCircle2 className="w-4 h-4" /> Free Estimates

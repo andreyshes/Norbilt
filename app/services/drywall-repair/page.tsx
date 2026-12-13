@@ -85,7 +85,7 @@ const faqs = [
 	},
 	{
 		q: "Is your drywall work covered by a warranty?",
-		a: "Yes. All Norbilt drywall work is covered by a 1-year workmanship warranty. If a patch cracks, lifts, or the texture mismatches after settling, we come back and fix it at no charge within the warranty period.",
+		a: "Yes. All Norbilt drywall work is covered by a written flat-rate estimate. If a patch cracks, lifts, or the texture mismatches after settling, we come back and fix it at no charge within the warranty period.",
 	},
 ];
 
@@ -124,13 +124,7 @@ const schema = {
 			areaServed: "Clark County, WA",
 			description:
 				"Licensed drywall repair contractor serving Vancouver WA and Clark County. Hole patching, texture matching, water damage repair, popcorn ceiling removal.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+
 		},
 		{
 			"@type": "FAQPage",
@@ -231,7 +225,7 @@ export default function DrywallRepairPage() {
 						<p className="text-xl text-white/90 leading-relaxed max-w-2xl font-medium border-l-4 border-[#FFB800] pl-6">
 							Expert wall restoration for Clark County homeowners. We specialize
 							in invisible patches and precise texture blending — from a $150 hole
-							fix to a full room rebuild. Backed by a 1-year workmanship warranty.
+							fix to a full room rebuild. Backed by a written flat-rate estimate.
 						</p>
 
 						<div className="pt-4">
@@ -281,7 +275,7 @@ export default function DrywallRepairPage() {
 					<div className="flex items-center gap-3">
 						<BadgeCheck className="text-[#FFB800] w-5 h-5" />
 						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							1-Year Workmanship Warranty
+							Written Flat-Rate Estimate
 						</span>
 					</div>
 					<div className="flex items-center gap-3">
@@ -328,13 +322,13 @@ export default function DrywallRepairPage() {
 								Clark County homes — especially those built before 1995 — often
 								have orange peel or knockdown texture that requires an exact match.
 								We test before we touch, and we don't leave until the repair is
-								invisible. Every job is covered by a 1-year workmanship warranty.
+								invisible. Every job is covered by a written flat-rate estimate.
 							</p>
 
 							<div className="flex items-center gap-4 p-6 bg-[#F8F6F3] rounded-2xl border-l-8 border-[#FFB800]">
 								<BadgeCheck className="w-8 h-8 text-[#2D5A3D] shrink-0" />
 								<p className="text-sm font-black uppercase tracking-widest text-[#1F2E2B]">
-									1-Year Workmanship Warranty on all drywall repairs.
+									Written Flat-Rate Estimate on all drywall repairs.
 								</p>
 							</div>
 

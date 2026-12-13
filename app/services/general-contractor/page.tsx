@@ -38,13 +38,11 @@ const scopeRows = [
 		scope: "Kitchen Remodeling",
 		description: "Cabinet replacement, countertop installation, backsplash, lighting, plumbing connections",
 		examples: "Full gut remodel, cabinet swap, backsplash, countertops",
-		// <!-- VERIFY: add price range -->
 	},
 	{
 		scope: "Bathroom Remodeling",
 		description: "Full gut remodels, tub-to-shower conversions, tile, vanity, fixtures, and waterproofing",
 		examples: "Full gut, tub-to-shower, vanity, tile, custom shower",
-		// <!-- VERIFY: add price range -->
 	},
 	{
 		scope: "Door & Window Work",
@@ -87,22 +85,22 @@ const processSteps = [
 	{
 		number: "05",
 		title: "Final Walkthrough & Close-Out",
-		desc: "Before we leave, we walk through every item on the scope with you. All punch-list items are closed, the site is clean, and permits are closed out. Your 1-year workmanship warranty starts on completion day.",
+		desc: "Before we leave, we walk through every item on the scope with you. All punch-list items are closed, the site is clean, and permits are closed out. The project is fully closed out.",
 	},
 ];
 
 const faqs = [
 	{
 		q: "What is a licensed general contractor in Washington State?",
-		a: "A licensed general contractor in Washington State holds an active WA contractor license, is bonded, and carries liability insurance. They can legally take on remodeling and repair projects above the threshold where unlicensed work is prohibited by state law, pull permits, and legally coordinate specialty subcontractors. Norbilt holds WA License NORBI**741CS and carries $1M in liability insurance.",
+		a: "A licensed general contractor in Washington State holds an active state contractor registration and carries liability insurance. Under RCW 18.27, contractor registration is required for all paid construction and repair work in Washington — there is no dollar threshold exemption. Licensed contractors can pull permits and coordinate specialty subcontractors. Norbilt holds WA License NORBI**741CS — verify at contractors.lni.wa.gov.",
 	},
 	{
 		q: "What's the difference between a general contractor and a handyman?",
-		a: "In Washington State, working without a contractor license on projects above a certain dollar threshold is illegal. A licensed GC can take on any residential or commercial scope, pull permits, and coordinate subcontractors. For larger remodels — full kitchens, bathrooms, room additions, structural changes — a licensed GC is both legally required and the right choice. See our full breakdown: Licensed Contractor vs. Handyman in Washington State.",
+		a: "In Washington State, contractor registration is required for all paid construction and repair work under RCW 18.27 — there is no dollar threshold below which unlicensed work is legal. A licensed GC can pull permits and coordinate subcontractors for any scope. See our full breakdown: Licensed Contractor vs. Handyman in Washington State.",
 	},
 	{
 		q: "When do I actually need a GC instead of a handyman?",
-		a: "Any time the project involves permits (structural changes, plumbing relocation, electrical changes at the panel), when total cost exceeds the state threshold for unlicensed work, or when the scope requires coordinating multiple trades. For smaller repairs under a few hundred dollars, an unlicensed handyman may be legal. For anything larger — especially kitchens, baths, or any structural work — use a licensed GC.",
+		a: "Any time the project involves permits — structural changes, plumbing relocation, electrical changes — or when the scope requires coordinating multiple trades. Under RCW 18.27, any paid construction or repair work in Washington requires contractor registration regardless of dollar amount. When in doubt, use a licensed GC.",
 	},
 	{
 		q: "Does Norbilt pull permits for projects in Clark County?",
@@ -110,7 +108,7 @@ const faqs = [
 	},
 	{
 		q: "What is the best general contractor in Vancouver, WA?",
-		a: "We'll leave the superlatives to our reviews. Norbilt is a licensed, bonded, and insured WA general contractor based in Vancouver with a 5-star Google rating. We specialize in residential remodeling and repairs throughout Clark County, and every project comes with a written estimate and 1-year workmanship warranty.",
+		a: "Norbilt is a licensed Washington State general contractor based in Vancouver, specializing in residential remodeling and repairs throughout Clark County. Every project comes with a written flat-rate estimate before work begins. Check our reviews and license status at contractors.lni.wa.gov.",
 	},
 	{
 		q: "What areas in Clark County does Norbilt serve?",
@@ -157,13 +155,7 @@ const schema = {
 			areaServed: "Clark County, WA",
 			description:
 				"Licensed general contractor in Vancouver WA and Clark County. Full residential remodels, kitchen and bathroom renovation, finish carpentry, drywall, flooring, and home repair. WA Lic. NORBI**741CS.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+
 		},
 		{
 			"@type": "FAQPage",
@@ -177,16 +169,16 @@ const schema = {
 };
 
 export const metadata = {
-	title: "General Contractor Vancouver WA | Licensed & Bonded | Norbilt",
+	title: "General Contractor Vancouver WA | Licensed | Norbilt",
 	description:
-		"Licensed general contractor in Vancouver WA. Kitchen & bath remodels, finish carpentry, drywall, flooring, permits & more. Free written estimate. Serving all of Clark County.",
+		"Licensed general contractor in Vancouver WA. Kitchen & bath remodels, finish carpentry, drywall, flooring, permits & more. Free written estimate. Serving all Clark County.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/general-contractor",
 	},
 	openGraph: {
 		title: "General Contractor Vancouver WA | Norbilt",
 		description:
-			"Licensed, bonded WA general contractor serving Vancouver and all of Clark County. Full remodels, repairs, permits. Free written estimate.",
+			"Licensed WA general contractor serving Vancouver and all of Clark County. Full remodels, repairs, permits. Free written estimate.",
 		url: "https://www.norbilt.com/services/general-contractor",
 		type: "website",
 		siteName: "Norbilt",
@@ -204,7 +196,7 @@ export const metadata = {
 		card: "summary_large_image",
 		title: "General Contractor Vancouver WA | Norbilt",
 		description:
-			"Licensed, bonded WA general contractor serving Vancouver and all of Clark County. Full remodels, repairs, permits. Free written estimate.",
+			"Licensed WA general contractor serving Vancouver and all of Clark County. Full remodels, repairs, permits. Free written estimate.",
 		images: ["https://www.norbilt.com/og-image.jpg"],
 	},
 };
@@ -264,7 +256,7 @@ export default function GeneralContractorPage() {
 							</h1>
 
 							<p className="text-xl text-white/90 leading-relaxed max-w-2xl font-medium border-l-4 border-[#FFB800] pl-6">
-								Norbilt is a licensed, bonded, and insured general contractor serving Vancouver and all of Clark County. We manage the full scope — estimates, permits, coordination, and finish work — with a written price before any work begins.
+								Norbilt is a licensed and insured general contractor (WA Lic. NORBI**741CS) serving Vancouver and all of Clark County. We manage the full scope — estimates, permits, coordination, and finish work — with a written price before any work begins.
 							</p>
 
 							<div className="pt-4 flex flex-col sm:flex-row gap-4">
@@ -315,13 +307,13 @@ export default function GeneralContractorPage() {
 						<div className="flex items-center gap-3">
 							<ShieldCheck className="text-[#FFB800] w-5 h-5" />
 							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								WA Lic. NORBI**741CS
+								WA Licensed Contractor
 							</span>
 						</div>
 						<div className="flex items-center gap-3">
 							<BadgeCheck className="text-[#FFB800] w-5 h-5" />
 							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								$1M Liability Insurance
+								Liability Insurance Carried
 							</span>
 						</div>
 						<div className="flex items-center gap-3">
@@ -354,7 +346,7 @@ export default function GeneralContractorPage() {
 								</p>
 
 								<p className="text-gray-600 font-medium leading-relaxed">
-									In Washington State, the law distinguishes between a licensed contractor and an unlicensed handyman. Projects above a certain dollar threshold legally require a licensed contractor — and hiring unlicensed for those jobs can void your homeowner's insurance and create liability if something goes wrong. Norbilt operates under WA License NORBI**741CS for every job in Clark County.
+									In Washington State, RCW 18.27 requires contractor registration for all paid construction and repair work — there is no dollar threshold below which unlicensed work is legal. Hiring an unlicensed worker can void your homeowner's insurance and create liability if something fails inspection. Norbilt is a registered Washington State contractor for every job in Clark County.
 								</p>
 
 								<div className="flex items-start gap-4 p-6 bg-[#F8F6F3] rounded-2xl border-l-8 border-[#FFB800]">
@@ -364,7 +356,7 @@ export default function GeneralContractorPage() {
 											When You Need a Licensed GC
 										</p>
 										<p className="text-sm text-gray-600 font-medium leading-relaxed">
-											Permits, structural changes, plumbing or electrical involvement, multi-trade coordination, or any project where total cost exceeds the WA handyman threshold.
+											Permits, structural changes, plumbing or electrical involvement, multi-trade coordination, or any project requiring licensed contractor compliance under RCW 18.27.
 										</p>
 									</div>
 								</div>
@@ -376,7 +368,7 @@ export default function GeneralContractorPage() {
 										"Specialty trade coordination (plumbing, electrical)",
 										"All finish and carpentry work done in-house",
 										"Written flat-rate price before any work starts",
-										"1-year workmanship warranty on every job",
+										"Written flat-rate price on every job",
 									].map((item) => (
 										<div key={item} className="flex items-center gap-3">
 											<BadgeCheck className="text-[#FFB800] w-5 h-5 shrink-0" />
@@ -455,7 +447,7 @@ export default function GeneralContractorPage() {
 							What Norbilt Handles as Your GC
 						</h2>
 						<p className="text-white/60 font-medium mb-12 max-w-2xl">
-							Everything from a single-day repair to a full multi-week remodel — handled under one contractor license, one written estimate, one warranty.
+							Everything from a single-day repair to a full multi-week remodel — handled under one contractor license, one written estimate.
 						</p>
 						<div className="grid md:grid-cols-2 gap-6">
 							{scopeRows.map((row, i) => (
@@ -562,20 +554,20 @@ export default function GeneralContractorPage() {
 									Why Use a Licensed Contractor?
 								</h3>
 								<p className="text-[#A7C4B5] font-medium leading-relaxed mb-6">
-									Washington State law requires a licensed contractor for work above a dollar threshold. Projects done by unlicensed workers can void your homeowner's insurance, create issues at resale, and leave you liable if something fails inspection.
+									Washington State law (RCW 18.27) requires contractor registration for all paid construction and repair work — there is no dollar threshold exemption. Projects done by unlicensed workers can void your homeowner's insurance, create issues at resale, and leave you liable if something fails inspection.
 								</p>
 								<ul className="space-y-3 text-sm font-bold uppercase tracking-widest text-[#A7C4B5]">
 									<li className="flex gap-3 items-center">
-										<BadgeCheck className="w-4 h-4 text-[#FFB800]" /> WA Lic. NORBI**741CS
+										<BadgeCheck className="w-4 h-4 text-[#FFB800]" /> WA Licensed Contractor
 									</li>
 									<li className="flex gap-3 items-center">
-										<BadgeCheck className="w-4 h-4 text-[#FFB800]" /> Bonded & Insured
+										<BadgeCheck className="w-4 h-4 text-[#FFB800]" /> Liability Insurance Carried
 									</li>
 									<li className="flex gap-3 items-center">
 										<BadgeCheck className="w-4 h-4 text-[#FFB800]" /> All Permits Pulled
 									</li>
 									<li className="flex gap-3 items-center">
-										<BadgeCheck className="w-4 h-4 text-[#FFB800]" /> 1-Year Workmanship Warranty
+										<BadgeCheck className="w-4 h-4 text-[#FFB800]" /> Written Flat-Rate Estimate
 									</li>
 								</ul>
 							</div>
@@ -703,7 +695,7 @@ export default function GeneralContractorPage() {
 									<span className="text-[#FFB800]">Clark County, WA</span>
 								</h2>
 								<p className="text-[#A7C4B5] text-xl font-medium max-w-xl mx-auto">
-									One contractor from start to close-out. Written estimate, all permits, 1-year warranty. Free walkthrough for any Clark County address.
+									One contractor from start to close-out. Written estimate, all permits, clean close-out. Free walkthrough for any Clark County address.
 								</p>
 								<div className="flex flex-col sm:flex-row gap-6 justify-center pt-4">
 									<Link

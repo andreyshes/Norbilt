@@ -11,7 +11,7 @@ import Script from "next/script";
 export const metadata: Metadata = {
 	metadataBase: new URL("https://www.norbilt.com"),
 	title: "General Contractor Vancouver WA | Home Remodeling | Norbilt",
-	description: "5-star rated general contractor in Vancouver WA. Kitchen & bath remodels, finish carpentry, flooring. Free written estimates. Serving all of Clark County.",
+	description: "licensed general contractor in Vancouver WA. Kitchen & bath remodels, finish carpentry, flooring. Free written estimates. Serving all of Clark County.",
 	icons: {
 		icon: "/icon-v3.png",
 	},
@@ -63,7 +63,7 @@ export default function RootLayout({
 										"height": 512,
 									},
 									"image": "https://www.norbilt.com/og-image.jpg",
-									"description": "Norbilt is a licensed, bonded, and insured general contractor based in Vancouver WA, serving all of Clark County. Specializing in kitchen remodeling, bathroom remodeling, drywall repair, finish carpentry, flooring installation, and handyman services. WA General Contractor License NORBI**741CS. $1,000,000 liability insurance.",
+									"description": "Norbilt is a licensed and insured general contractor based in Vancouver WA, serving all of Clark County. Specializing in kitchen remodeling, bathroom remodeling, drywall repair, finish carpentry, flooring installation, and handyman services. WA General Contractor Licensed Contractor. $1,000,000 liability insurance.",
 									"telephone": "+13602169920",
 									"email": "hello@norbilt.com",
 									"address": {
@@ -92,7 +92,7 @@ export default function RootLayout({
 										"@type": "EducationalOccupationalCredential",
 										"credentialCategory": "license",
 										"name": "Washington State General Contractor License",
-										"identifier": "NORBI**741CS",
+										"identifier": "",
 										"recognizedBy": { "@type": "GovernmentOrganization", "name": "Washington State Department of Labor & Industries" },
 									},
 									"knowsAbout": [
@@ -117,7 +117,7 @@ export default function RootLayout({
 										"worksFor": { "@id": "https://www.norbilt.com/#organization" },
 									},
 									"numberOfEmployees": { "@type": "QuantitativeValue", "value": "1-10" },
-									"slogan": "5-Star Rated. Licensed, Bonded & Insured. We Show Up.",
+									"slogan": "Licensed. Licensed, Bonded & Insured. We Show Up.",
 									"sameAs": [
 										"https://www.google.com/maps/place/Norbilt/@45.6933319,-122.5403396,11z/data=!3m1!4b1!4m6!3m5!1s0x6ba3be3e3106abb:0x1cb70e756db2c95b!8m2!3d45.6933319!4d-122.5403396!16s%2Fg%2F11yzz5_myb",
 										"https://www.yelp.com/biz/norbilt-vancouver",
@@ -165,13 +165,6 @@ export default function RootLayout({
 											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Door & Window Installation", "description": "Interior and exterior door installation, window replacement, and trim work in Clark County WA.", "url": "https://www.norbilt.com/services/door-window" } },
 											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lighting & Fixture Installation", "description": "Ceiling fans, recessed lighting, vanity fixtures, and fixture replacement in Vancouver WA and Clark County.", "url": "https://www.norbilt.com/services/lighting" } },
 										],
-									},
-									"aggregateRating": {
-										"@type": "AggregateRating",
-										"ratingValue": "5",
-										"bestRating": "5",
-										"worstRating": "1",
-										"ratingCount": "13",
 									},
 								},
 								{

@@ -232,7 +232,7 @@ export default function HomeRemodelingBrushPrairieWA() {
 							and it calls for a contractor who can work at that level.
 						</p>
 						<p>
-							Norbilt is a licensed general contractor (WA Lic. <strong>NORBI**741CS</strong>) with active work throughout
+							Norbilt is a licensed general contractor (WA Lic. NORBI**741CS) with active work throughout
 							Clark County, including the northeast corner. We carry $1,000,000 liability insurance, back all remodeling
 							work with a 1-year labor warranty, and provide free written estimates with no obligation. Andrey personally
 							does all estimates — not a salesperson — and the crew that shows up is ours, not a rotating subcontract team.
@@ -403,7 +403,7 @@ export default function HomeRemodelingBrushPrairieWA() {
 							</a>
 						</div>
 						<p className="text-black/50 text-xs font-medium uppercase tracking-widest">
-							WA License NORBI**741CS · Serving All of Clark County Including Brush Prairie
+							WA Licensed Contractor · Serving All of Clark County Including Brush Prairie
 						</p>
 					</div>
 				</section>

@@ -40,7 +40,7 @@ const faqs = [
 	},
 	{
 		q: "How do I find a licensed remodeling contractor in Battle Ground WA?",
-		a: "Look for a WA-licensed general contractor (verifiable at L&I). Norbilt holds WA license #NORBI**741CS and serves all of Battle Ground and Clark County. Call (360) 216-9920 for a free estimate.",
+		a: "Look for a WA-licensed general contractor (verifiable at L&I). Norbilt holds WA contractor registration (verify at contractors.lni.wa.gov) and serves all of Battle Ground and Clark County. Call (360) 216-9920 for a free estimate.",
 	},
 	{
 		q: "How long does a kitchen or bathroom remodel take in Battle Ground?",
@@ -255,7 +255,7 @@ export default function BlogPost() {
 							))}
 						</ul>
 						<p className="text-[#2C3E3A] leading-relaxed">
-							Norbilt holds WA General Contractor License <strong>#NORBI**741CS</strong>, is bonded and insured,
+							Norbilt holds WA General Contractor License <strong></strong>, is bonded and insured,
 							and provides written flat-rate pricing before any project starts. Andrey can be reached directly
 							at <a href="tel:+13602169920" className="text-[#2D5A3D] font-bold hover:underline">(360) 216-9920</a>.
 						</p>

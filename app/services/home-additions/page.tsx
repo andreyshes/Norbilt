@@ -60,13 +60,7 @@ const schema = {
 			areaServed: "Clark County, WA",
 			description:
 				"Licensed home addition contractor in Vancouver WA and Clark County. Room additions, garage conversions, ADU and in-law suite construction. Permit management included. WA Lic. NORBI**741CS.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+
 		},
 		{
 			"@type": "FAQPage",
@@ -98,7 +92,7 @@ const cities = [
 export const metadata = {
 	title: "Home Additions Vancouver WA | Room Additions & ADUs | Norbilt",
 	description:
-		"Licensed home addition contractor in Vancouver WA. Room additions, garage conversions, in-law suites & ADUs throughout Clark County. Permit management included. Free written estimate. WA Lic. NORBI**741CS.",
+		"Licensed home addition contractor in Vancouver WA. Room additions, garage conversions, in-law suites & ADUs throughout Clark County. Permit management included. Free written estimate.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/home-additions",
 	},
@@ -222,9 +216,9 @@ export default function HomeAdditionsPage() {
 					<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
 						{[
 							{ icon: ShieldCheck, text: "WA Lic. NORBI**741CS" },
-							{ icon: BadgeCheck, text: "Licensed & Bonded" },
+							{ icon: BadgeCheck, text: "Licensed" },
 							{ icon: FileText, text: "Permit Management Included" },
-							{ icon: CheckCircle2, text: "1-Year Workmanship Warranty" },
+							{ icon: CheckCircle2, text: "Clark County WA" },
 						].map(({ icon: Icon, text }) => (
 							<div key={text} className="flex items-center gap-3">
 								<Icon className="text-[#FFB800] w-5 h-5" />

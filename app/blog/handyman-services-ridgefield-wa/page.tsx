@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "Handyman Services in Ridgefield WA: 2026 Pricing & What to Expect | Norbilt",
 	description:
-		"Looking for a handyman in Ridgefield WA? Real 2026 pricing for home repairs, drywall, fixtures, doors, and punch lists. Licensed, 5-star rated, free same-week estimates.",
+		"Looking for a handyman in Ridgefield WA? Real 2026 pricing for home repairs, drywall, fixtures, doors, and punch lists. Licensed, licensed, free same-week estimates.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/handyman-services-ridgefield-wa",
 	},
@@ -62,7 +62,7 @@ const faqs = [
 	},
 	{
 		q: "Is your handyman work in Ridgefield guaranteed?",
-		a: "Yes. All Norbilt work in Ridgefield is backed by our 1-year workmanship warranty. If anything we repaired fails due to workmanship within a year, we return and fix it at no charge.",
+		a: "Yes. All Norbilt work in Ridgefield is backed by our written flat-rate estimate. If anything we repaired fails due to workmanship within a year, we return and fix it at no charge.",
 	},
 ];
 
@@ -226,7 +226,7 @@ export default function RidgefieldHandymanPost() {
 						{[
 							{ label: "Liability Insurance", detail: "If an unlicensed handyman damages your home or is injured on your property, you may be liable. Licensed contractors carry their own policy." },
 							{ label: "Surety Bond", detail: "Washington requires licensed contractors to carry a surety bond. If work is defective or abandoned, the bond provides a financial remedy. Unlicensed handymen have no bond." },
-							{ label: "1-Year Workmanship Warranty", detail: "Norbilt backs every job with a 1-year warranty. If anything we repaired fails due to workmanship, we return and fix it at no charge." },
+							{ label: "Written Flat-Rate Estimate", detail: "Norbilt backs every job with a 1-year warranty. If anything we repaired fails due to workmanship, we return and fix it at no charge." },
 							{ label: "Permit Authority", detail: "Only licensed contractors can pull permits in Clark County. Electrical, plumbing, and structural work requires permits — an unlicensed handyman cannot legally do this work." },
 						].map((item) => (
 							<div key={item.label} className="flex gap-4">
@@ -294,7 +294,7 @@ export default function RidgefieldHandymanPost() {
 						Book a Handyman in Ridgefield WA
 					</h2>
 					<p className="text-[#A7C4B5] font-medium mb-8 max-w-lg mx-auto">
-						Norbilt is a licensed WA General Contractor serving Ridgefield and all of Clark County. 5-star rated, fully insured, 1-year workmanship warranty. Free same-week estimates.
+						Norbilt is a licensed WA General Contractor serving Ridgefield and all of Clark County. licensed, fully insured, written flat-rate estimate. Free same-week estimates.
 					</p>
 					<div className="flex flex-col sm:flex-row gap-4 justify-center">
 						<Link

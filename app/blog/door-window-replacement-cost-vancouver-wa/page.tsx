@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 const faqs = [
 	{
 		q: "Do I need a permit to replace a door or window in Vancouver WA?",
-		a: "For a like-for-like replacement — same size opening, no structural changes — a permit is generally not required in Vancouver WA or Clark County. You are swapping out the unit, not modifying the framing. However, if you are changing the size of the opening (larger or smaller window, wider door), structural work is involved and a permit is required through Clark County's Community Development department. Any work that involves cutting into load-bearing walls also requires a permit and engineer review. Norbilt holds WA General Contractor License NORBI**741CS and handles permit questions on every estimate call — we will tell you upfront if your project requires one.",
+		a: "For a like-for-like replacement — same size opening, no structural changes — a permit is generally not required in Vancouver WA or Clark County. You are swapping out the unit, not modifying the framing. However, if you are changing the size of the opening (larger or smaller window, wider door), structural work is involved and a permit is required through Clark County's Community Development department. Any work that involves cutting into load-bearing walls also requires a permit and engineer review. Norbilt holds WA General Contractor Licensed Contractor and handles permit questions on every estimate call — we will tell you upfront if your project requires one.",
 	},
 	{
 		q: "Can you install a door I already purchased?",

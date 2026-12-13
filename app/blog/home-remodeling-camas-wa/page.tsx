@@ -140,7 +140,7 @@ const faqs = [
 	},
 	{
 		q: "Are you a licensed contractor for home remodeling in Camas WA?",
-		a: "Yes. Norbilt is a licensed Washington State General Contractor, fully insured and bonded. We serve Camas and all of Clark County. All work comes with a 1-year workmanship warranty. We pull all required permits, coordinate inspections, and handle the full scope — you don't manage subcontractors.",
+		a: "Yes. Norbilt is a licensed Washington State General Contractor, fully insured and bonded. We serve Camas and all of Clark County. All work comes with a written flat-rate estimate. We pull all required permits, coordinate inspections, and handle the full scope — you don't manage subcontractors.",
 	},
 	{
 		q: "What's the most popular remodel in Camas WA right now?",

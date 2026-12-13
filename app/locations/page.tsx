@@ -224,7 +224,7 @@ export default function LocationsIndexPage() {
 					<div className="flex items-center gap-2">
 						<ShieldCheck className="w-5 h-5 text-[#FFB800]" />
 						<span className="text-white font-black text-xs uppercase tracking-widest">
-							Licensed & Bonded
+							Licensed
 						</span>
 					</div>
 					<div className="flex items-center gap-2">

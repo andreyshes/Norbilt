@@ -58,14 +58,8 @@ const schema = {
 			telephone: "+1-3602169920",
 			areaServed: "Clark County, WA",
 			description:
-				"Construction defect and water damage repair in Vancouver WA and Clark County. Dry rot, water intrusion, builder defects, post-mitigation rebuild. WA Lic. NORBI**741CS.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+				"Construction defect and water damage repair in Vancouver WA and Clark County. Dry rot, water intrusion, builder defects, post-mitigation rebuild. WA Licensed Contractor.",
+
 		},
 		{
 			"@type": "FAQPage",
@@ -163,7 +157,7 @@ export default function ConstructionDefectRepairPage() {
 						<div className="max-w-4xl space-y-6">
 							<div className="flex items-center gap-3">
 								<span className="px-4 py-1 bg-[#FFB800] text-black text-xs font-black uppercase tracking-widest rounded">
-									Vancouver WA · Clark County · WA Lic. NORBI**741CS
+									Vancouver WA · Clark County · WA Licensed Contractor
 								</span>
 							</div>
 
@@ -220,7 +214,7 @@ export default function ConstructionDefectRepairPage() {
 							{ icon: ShieldCheck, text: "WA Lic. NORBI**741CS" },
 							{ icon: Search, text: "Source Identification First" },
 							{ icon: FileText, text: "Written Scope of Repair" },
-							{ icon: CheckCircle2, text: "1-Year Workmanship Warranty" },
+							{ icon: CheckCircle2, text: "Written Flat-Rate Estimate" },
 						].map(({ icon: Icon, text }) => (
 							<div key={text} className="flex items-center gap-3">
 								<Icon className="text-[#FFB800] w-5 h-5" />

@@ -19,7 +19,7 @@ export default function AboutPageContent() {
 		{
 			icon: ShieldCheck,
 			label: "WA Licensed General Contractor",
-			sub: "License #NORBI**741CS — verify at L&I",
+			sub: "Contractor registration (verify at contractors.lni.wa.gov) — verify at L&I",
 		},
 		{
 			icon: Shield,
@@ -33,7 +33,7 @@ export default function AboutPageContent() {
 		},
 		{
 			icon: Star,
-			label: "5-Star Rated",
+			label: "Licensed",
 			sub: "13 Google reviews, all five stars",
 		},
 	];
@@ -49,7 +49,7 @@ export default function AboutPageContent() {
 			icon: Shield,
 			title: "Licensed for Every Job",
 			description:
-				"Washington State requires a contractor's license for repair work above $500. Norbilt is licensed, bonded, and insured — protecting you legally and keeping your homeowner's insurance intact.",
+				"Washington State requires a contractor's license for repair work above $500. Norbilt is licensed and insured — protecting you legally and keeping your homeowner's insurance intact.",
 		},
 		{
 			icon: Wrench,
@@ -148,7 +148,7 @@ export default function AboutPageContent() {
 						<div className="absolute -bottom-6 -right-6 bg-[#FFB800] px-8 py-6 rounded-2xl shadow-xl border-b-4 border-[#CC9900] hidden md:block">
 							<p className="text-black font-black text-center text-sm leading-tight uppercase tracking-wide">
 								WA License <br />
-								<span className="text-lg">#NORBI**741CS</span>
+								<span className="text-lg"></span>
 							</p>
 						</div>
 					</div>
@@ -191,7 +191,7 @@ export default function AboutPageContent() {
 							<div className="flex items-center gap-2 px-4 py-2 bg-[#F8F6F3] rounded-lg border border-gray-100">
 								<CheckCircle2 className="w-5 h-5 text-[#FFB800] shrink-0" />
 								<span className="font-bold text-[#1F2E2B] text-sm uppercase">
-									WA GC License #NORBI**741CS
+									WA GC Contractor registration (verify at contractors.lni.wa.gov)
 								</span>
 							</div>
 							<div className="flex items-center gap-2 px-4 py-2 bg-[#F8F6F3] rounded-lg border border-gray-100">

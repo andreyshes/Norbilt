@@ -15,7 +15,7 @@ ABOUT Norbilt:
 - Owner: Andrey — reaches back to every inquiry personally
 - Phone: (360) 216-9920
 - Services: Handyman, Home Repair, Drywall Repair, Finish Carpentry, Kitchen & Bath Remodeling, Flooring Installation, Door & Window, Lighting
-- 1-year workmanship warranty on all work
+- written flat-rate estimate on all work
 - Free estimates
 - Serving all of Clark County WA
 

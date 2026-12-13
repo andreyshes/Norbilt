@@ -102,7 +102,7 @@ const faqs = [
 	},
 	{
 		q: "Is your kitchen work warrantied?",
-		a: "Yes. All Norbilt kitchen remodeling is backed by a 1-year workmanship warranty. If tile lifts, grout cracks, a cabinet door goes out of alignment due to installation, or any installed component has a workmanship issue, we return and fix it at no charge within the warranty period. Manufacturer warranties on fixtures and appliances are separate and transfer directly to you.",
+		a: "Yes. All Norbilt kitchen remodeling is backed by a written flat-rate estimate. If tile lifts, grout cracks, a cabinet door goes out of alignment due to installation, or any installed component has a workmanship issue, we return and fix it at no charge within the warranty period. Manufacturer warranties on fixtures and appliances are separate and transfer directly to you.",
 	},
 ];
 
@@ -144,7 +144,7 @@ const schema = {
 			provider: { "@id": "https://www.norbilt.com/#business" },
 			areaServed: "Clark County, WA",
 			description:
-				"Licensed kitchen remodeling contractor serving Vancouver WA and Clark County. Full gut remodels, cabinet replacement and reface, countertop installation, backsplash, and fixture upgrades. 1-year workmanship warranty.",
+				"Licensed kitchen remodeling contractor serving Vancouver WA and Clark County. Full gut remodels, cabinet replacement and reface, countertop installation, backsplash, and fixture upgrades. written flat-rate estimate.",
 			serviceType: "Kitchen Remodeling",
 			url: "https://www.norbilt.com/services/kitchen-remodel",
 		},
@@ -160,12 +160,7 @@ const schema = {
 			"@type": "HomeAndConstructionBusiness",
 			"@id": "https://www.norbilt.com/#organization",
 			name: "Norbilt",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-			},
+			
 			review: [
 				{
 					"@type": "Review",
@@ -193,7 +188,7 @@ const schema = {
 export const metadata = {
 	title: "Kitchen Remodel Contractor Vancouver WA | Norbilt",
 	description:
-		"Licensed kitchen remodel contractor in Vancouver WA and Clark County. Full gut remodels, cabinets, countertops, backsplash & more. Free written estimates. WA Lic #NORBI**741CS.",
+		"Licensed kitchen remodel contractor in Vancouver WA and Clark County. Full gut remodels, cabinets, countertops, backsplash & more. Free written estimates. WA Licensed Contractor.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/kitchen-remodel",
 	},
@@ -260,7 +255,7 @@ export default function KitchenRemodelPage() {
 							</h1>
 
 							<p className="text-xl text-white/90 leading-relaxed max-w-2xl font-medium border-l-4 border-[#FFB800] pl-6">
-								From a single-day hardware swap to a full gut remodel — Norbilt handles every level of kitchen remodeling in Clark County. Cabinets, countertops, backsplash, fixtures, and full layout changes. Licensed WA contractor. 1-year workmanship warranty.
+								From a single-day hardware swap to a full gut remodel — Norbilt handles every level of kitchen remodeling in Clark County. Cabinets, countertops, backsplash, fixtures, and full layout changes. Licensed WA contractor. written flat-rate estimate.
 							</p>
 
 							<div className="pt-4">
@@ -310,13 +305,13 @@ export default function KitchenRemodelPage() {
 						<div className="flex items-center gap-3">
 							<ShieldCheck className="text-[#FFB800] w-5 h-5" />
 							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								Licensed WA Contractor · #NORBI**741CS
+								Licensed WA Contractor · 
 							</span>
 						</div>
 						<div className="flex items-center gap-3">
 							<BadgeCheck className="text-[#FFB800] w-5 h-5" />
 							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								1-Year Workmanship Warranty
+								Written Flat-Rate Estimate
 							</span>
 						</div>
 						<div className="flex items-center gap-3">
@@ -883,7 +878,7 @@ export default function KitchenRemodelPage() {
 										<Phone className="w-5 h-5" /> 360.216.9920
 									</Link>
 								</div>
-								<p className="text-[#A7C4B5]/60 text-sm">Free walkthrough · Written quote in 48 hrs · 1-year workmanship warranty</p>
+								<p className="text-[#A7C4B5]/60 text-sm">Free walkthrough · Written quote in 48 hrs · written flat-rate estimate</p>
 							</div>
 						</div>
 					</div>

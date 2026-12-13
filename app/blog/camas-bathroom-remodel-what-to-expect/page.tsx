@@ -78,7 +78,7 @@ const faqs = [
 	},
 	{
 		q: "What warranty does Norbilt offer on bathroom remodel work?",
-		a: "Norbilt backs all bathroom remodel work with a 1-year workmanship warranty covering tile installation, waterproofing, fixture connections, and finish carpentry. If a grout line cracks, a connection leaks, or anything we installed fails within a year of completion, we come back and fix it at no charge. This warranty is in writing and transferable if you sell the home within the year. Manufacturer warranties on fixtures, vanities, and glass enclosures are separate and typically run 1–5 years depending on the product.",
+		a: "Norbilt backs all bathroom remodel work with a written flat-rate estimate covering tile installation, waterproofing, fixture connections, and finish carpentry. If a grout line cracks, a connection leaks, or anything we installed fails within a year of completion, we come back and fix it at no charge. This warranty is in writing and transferable if you sell the home within the year. Manufacturer warranties on fixtures, vanities, and glass enclosures are separate and typically run 1–5 years depending on the product.",
 	},
 ];
 
@@ -188,7 +188,7 @@ export default function CamasBathroomRemodel() {
 						>
 							By Andrey
 						</Link>
-						<span>· WA Licensed General Contractor · Norbilt · Lic. NORBI**741CS</span>
+						<span>· WA Licensed General Contractor · Norbilt · Licensed Contractor</span>
 					</div>
 				</div>
 
@@ -464,11 +464,11 @@ export default function CamasBathroomRemodel() {
 							</div>
 							<ul className="space-y-3">
 								{[
-									"WA General Contractor License NORBI**741CS",
+									"WA Lic. NORBI**741CS",
 									"$1,000,000 liability insurance on every job",
 									"Bonded — protects you if work is incomplete",
 									"We pull all required City of Camas and Clark County permits",
-									"1-year workmanship warranty on all bathroom work, in writing",
+									"written flat-rate estimate on all bathroom work, in writing",
 									"Subcontractors (plumbing) are licensed and verified",
 								].map((item, i) => (
 									<li key={i} className="flex items-start gap-3 text-white/80 text-sm">
@@ -583,7 +583,7 @@ export default function CamasBathroomRemodel() {
 							Ready to Talk About Your Camas Bathroom?
 						</h2>
 						<p className="text-black/70 text-lg font-medium max-w-xl mx-auto">
-							Norbilt is a licensed WA general contractor (Lic. NORBI**741CS) specializing in bathroom remodels in Camas, Prune Hill, and Lacamas Shores. Free written estimates, same-week scheduling, and a job site that&apos;s clean at the end of every day.
+							Norbilt is a licensed WA general contractor (Licensed Contractor) specializing in bathroom remodels in Camas, Prune Hill, and Lacamas Shores. Free written estimates, same-week scheduling, and a job site that&apos;s clean at the end of every day.
 						</p>
 						<div className="flex flex-col sm:flex-row gap-4 justify-center">
 							<Link

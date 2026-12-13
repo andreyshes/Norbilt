@@ -124,7 +124,7 @@ const faqs = [
 	},
 	{
 		q: "Is your kitchen remodel work covered by a warranty in Camas WA?",
-		a: "Yes. All Norbilt kitchen remodel work in Camas and Clark County is backed by a 1-year workmanship warranty. If anything we installed or built has a defect within the first year, we fix it at no charge. We're a licensed Washington State General Contractor — fully insured, bonded, and local to Clark County.",
+		a: "Yes. All Norbilt kitchen remodel work in Camas and Clark County is backed by a written flat-rate estimate. If anything we installed or built has a defect within the first year, we fix it at no charge. We're a licensed Washington State General Contractor — fully insured, bonded, and local to Clark County.",
 	},
 ];
 

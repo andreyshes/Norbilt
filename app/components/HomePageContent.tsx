@@ -314,7 +314,7 @@ export default function HomePageContent() {
 						</motion.h1>
 
 						<p className="text-xl md:text-2xl text-white/90 leading-relaxed max-w-2xl font-medium drop-shadow-md border-l-8 border-[#FFB800] pl-6">
-							Licensed general contractor in Vancouver, WA specializing in kitchen & bathroom remodeling, finish carpentry, and full home renovations. 5-star rated, bonded & insured. Free written estimates — serving all of Clark County.
+							Licensed general contractor in Vancouver, WA specializing in kitchen & bathroom remodeling, finish carpentry, and full home renovations. licensed, bonded & insured. Free written estimates — serving all of Clark County.
 						</p>
 
 						<div className="pt-8 space-y-4">
@@ -412,7 +412,7 @@ export default function HomePageContent() {
 								Norbilt is a licensed general contractor in Vancouver, WA specializing in <strong>kitchen and bathroom remodeling</strong>, finish carpentry, and interior renovations. From a tile backsplash to a full gut remodel — every scope handled by the same licensed crew, with a written estimate before any work starts.
 							</p>
 							<p className="text-lg text-gray-700 leading-relaxed">
-								We also handle the smaller stuff — drywall, doors, flooring, lighting — so you have one contractor for everything. Licensed, bonded, and insured. Serving Vancouver, Camas, Ridgefield, Battle Ground, and all of Clark County.
+								We also handle the smaller stuff — drywall, doors, flooring, lighting — so you have one contractor for everything. Licensed and insured. Serving Vancouver, Camas, Ridgefield, Battle Ground, and all of Clark County.
 							</p>
 						</div>
 						<div className="bg-[#F8F6F3] p-8 rounded-3xl border-2 border-[#FFB800]/20">
@@ -609,7 +609,7 @@ export default function HomePageContent() {
 							Serving All of Clark County, WA
 						</h2>
 						<p className="max-w-2xl mx-auto text-gray-600 text-lg">
-							Norbilt is a licensed, bonded general contractor serving Vancouver and all Clark County communities. Select your city below for local rates and service info.
+							Norbilt is a licensed general contractor serving Vancouver and all Clark County communities. Select your city below for local rates and service info.
 						</p>
 					</div>
 					<div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
@@ -979,7 +979,7 @@ export default function HomePageContent() {
 			</section>
 
 			<section className="py-12 bg-[#14201D] text-center text-xs md:text-sm font-black text-[#A7C4B5] uppercase tracking-[0.4em] px-4">
-				WA General Contractor #NORBI**741CS • Serving Vancouver & Camas
+				WA Licensed General Contractor • Serving Vancouver & Camas
 			</section>
 		</div>
 	);

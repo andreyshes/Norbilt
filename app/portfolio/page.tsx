@@ -229,7 +229,7 @@ export default function PortfolioPage() {
 									Ready to Add Your Home to This List?
 								</h2>
 								<p className="text-[#A7C4B5] text-lg leading-relaxed">
-									We're a licensed, bonded general contractor serving all of
+									We're a licensed general contractor serving all of
 									Clark County. Contact us for a free estimate — we'll tell you
 									exactly what it'll cost before any work starts.
 								</p>
@@ -255,7 +255,7 @@ export default function PortfolioPage() {
 									{ value: "250+", label: "Projects Completed" },
 									{ value: "5.0", label: "Google Rating" },
 									{ value: "5+", label: "Years in Clark County" },
-									{ value: "100%", label: "Licensed & Bonded" },
+									{ value: "100%", label: "Licensed" },
 								].map((stat) => (
 									<div
 										key={stat.label}

@@ -295,7 +295,7 @@ export default function FlooringPage() {
 							},
 							{
 								q: "Is your flooring work covered by a warranty?",
-								a: "Yes. All Norbilt flooring installs are backed by a 1-year workmanship warranty. If planks lift, tiles crack at grout lines, or any installation issue arises, we return and fix it at no charge within the warranty period.",
+								a: "Yes. All Norbilt flooring installs are backed by a written flat-rate estimate. If planks lift, tiles crack at grout lines, or any installation issue arises, we return and fix it at no charge within the warranty period.",
 							},
 						].map((item, i) => (
 							<div key={i} className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
@@ -418,7 +418,7 @@ export default function FlooringPage() {
 									<Phone className="w-5 h-5" /> 360.216.9920
 								</Link>
 							</div>
-							<p className="text-[#A7C4B5]/60 text-xs font-bold uppercase tracking-widest">Free walkthrough · Written quote in 48 hrs · 1-year workmanship warranty</p>
+							<p className="text-[#A7C4B5]/60 text-xs font-bold uppercase tracking-widest">Free walkthrough · Written quote in 48 hrs · written flat-rate estimate</p>
 						</div>
 					</div>
 				</div>

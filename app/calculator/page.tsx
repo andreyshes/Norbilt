@@ -115,14 +115,7 @@ export default function CalculatorPage() {
 										addressRegion: "WA",
 										postalCode: "98686",
 										addressCountry: "US",
-									},
-									aggregateRating: {
-										"@type": "AggregateRating",
-										ratingValue: "5.0",
-										reviewCount: "13",
-										bestRating: "5",
-										worstRating: "1",
-									},
+									}
 								},
 							},
 							{

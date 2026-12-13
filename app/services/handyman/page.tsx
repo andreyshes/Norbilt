@@ -93,13 +93,7 @@ export default function HandymanPage() {
 									"postalCode": "98660",
 									"addressCountry": "US"
 								},
-								"areaServed": ["Vancouver WA", "Camas WA", "Ridgefield WA", "Battle Ground WA", "Washougal WA", "Clark County WA"],
-								"aggregateRating": {
-									"@type": "AggregateRating",
-									"ratingValue": "5.0",
-									"reviewCount": "13",
-									"bestRating": "5"
-								}
+								"areaServed": ["Vancouver WA", "Camas WA", "Ridgefield WA", "Battle Ground WA", "Washougal WA", "Clark County WA"]
 							},
 							{
 								"@type": "Service",
@@ -189,7 +183,7 @@ export default function HandymanPage() {
 						</h1>
 
 						<p className="text-xl text-white/90 leading-relaxed max-w-2xl font-medium border-l-4 border-[#FFB800] pl-6 animate-fade-in-up animate-delay-200">
-							Licensed handyman in Vancouver WA serving all of Clark County. TV mounting, drywall patches, door fixes, fixture installs, grab bars, and full punch lists — same-day or next-day. Bonded, insured, 5-star rated.
+							Licensed handyman in Vancouver WA serving all of Clark County. TV mounting, drywall patches, door fixes, fixture installs, grab bars, and full punch lists — same-day or next-day. Bonded, insured, licensed.
 						</p>
 
 						<div className="flex items-center gap-2 animate-fade-in-up animate-delay-200">

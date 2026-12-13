@@ -66,7 +66,7 @@ const faqs = [
 	},
 	{
 		q: "Is your Battle Ground handyman work guaranteed?",
-		a: "Yes. All Norbilt handyman and repair work in Battle Ground and Clark County is backed by a 1-year workmanship warranty. If anything we installed or repaired develops a defect within the first year, we fix it at no charge. We're a licensed Washington State General Contractor — fully insured, bonded, and local to Clark County.",
+		a: "Yes. All Norbilt handyman and repair work in Battle Ground and Clark County is backed by a written flat-rate estimate. If anything we installed or repaired develops a defect within the first year, we fix it at no charge. We're a licensed Washington State General Contractor — fully insured, bonded, and local to Clark County.",
 	},
 ];
 
@@ -343,8 +343,8 @@ export default function BattleGroundHandymanPage() {
 								body: "We clean up after every job. Drywall dust is vacuumed, packaging is removed, and the work area is left in better condition than we found it. For Battle Ground punch lists, we consolidate all debris in one spot for easy disposal.",
 							},
 							{
-								title: "1-Year Workmanship Warranty",
-								body: "Everything Norbilt installs, repairs, or builds in Battle Ground is backed by a 1-year workmanship warranty. If something we did develops a defect within the first year, we fix it at no charge.",
+								title: "Written Flat-Rate Estimate",
+								body: "Everything Norbilt installs, repairs, or builds in Battle Ground is backed by a written flat-rate estimate. If something we did develops a defect within the first year, we fix it at no charge.",
 							},
 						].map((item, i) => (
 							<div key={i} className="flex gap-6 items-start">

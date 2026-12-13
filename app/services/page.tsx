@@ -52,7 +52,7 @@ export default function ServicesPage() {
 			description:
 				"Tile, fixtures, and full remodel work that transforms your kitchen or bathroom.",
 			longDesc:
-				"Kitchens and bathrooms drive more home value than any other room — and they're the first places buyers look. Norbilt handles every scope in Clark County: full gut remodels, tub-to-shower conversions, vanity and tile upgrades, backsplash installs, and targeted cosmetic refreshes. Licensed WA contractor, 1-year workmanship warranty.",
+				"Kitchens and bathrooms drive more home value than any other room — and they're the first places buyers look. Norbilt handles every scope in Clark County: full gut remodels, tub-to-shower conversions, vanity and tile upgrades, backsplash installs, and targeted cosmetic refreshes. Licensed WA contractor, written flat-rate estimate.",
 			items: [
 				"Full Gut Remodels",
 				"Tub-to-Shower Conversion",
@@ -196,7 +196,7 @@ export default function ServicesPage() {
 			href: "/services/general-contractor",
 			image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&auto=format&fit=crop&q=60",
 			description: "Licensed GC for full-scope residential remodels, permits, and multi-trade coordination.",
-			longDesc: "Norbilt is a licensed Washington State general contractor (WA Lic. NORBI**741CS) handling full-scope residential projects, permit applications, kitchen and bath remodels, finish carpentry, drywall, flooring, and more. One point of contact from estimate to close-out.",
+			longDesc: "Norbilt is a licensed Washington State general contractor (WA Licensed Contractor) handling full-scope residential projects, permit applications, kitchen and bath remodels, finish carpentry, drywall, flooring, and more. One point of contact from estimate to close-out.",
 			items: [
 				"Full Residential Remodels",
 				"Permit Management",
@@ -409,7 +409,7 @@ export default function ServicesPage() {
 					<div className="flex items-center gap-3">
 						<Shield className="text-[#FFB800] w-5 h-5" />
 						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Licensed & Bonded
+							Licensed
 						</span>
 					</div>
 					<div className="flex items-center gap-3">

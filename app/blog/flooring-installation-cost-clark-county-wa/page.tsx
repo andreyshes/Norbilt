@@ -433,7 +433,7 @@ export default function FlooringCostClarkCounty() {
 							Ready to Replace Your Floors?
 						</h2>
 						<p className="text-white/70 text-lg">
-							Get a free estimate from Norbilt — licensed, bonded, and insured in Clark County WA. We handle demo, subfloor prep, and installation. Most estimates same week.
+							Get a free estimate from Norbilt — licensed and insured in Clark County WA. We handle demo, subfloor prep, and installation. Most estimates same week.
 						</p>
 						<div className="flex flex-col sm:flex-row gap-4 justify-center">
 							<Link
@@ -450,7 +450,7 @@ export default function FlooringCostClarkCounty() {
 								See Flooring Services
 							</Link>
 						</div>
-						<p className="text-white/40 text-sm">WA Lic. NORBI**741CS · $1M Liability Insurance · Bonded</p>
+						<p className="text-white/40 text-sm">WA Lic. NORBI**741CS · Liability Insurance Carried</p>
 					</div>
 				</section>
 			</div>

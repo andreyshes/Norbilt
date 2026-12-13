@@ -107,7 +107,7 @@ export default function FinishCarpentryRidgefieldPage() {
 								name: "Is Norbilt licensed to do finish carpentry in Ridgefield WA?",
 								acceptedAnswer: {
 									"@type": "Answer",
-									text: "Yes. Norbilt holds Washington State General Contractor license NORBI**741CS and serves Ridgefield WA with no travel surcharge. We provide free written estimates, flat-rate pricing, and a 1-year workmanship warranty. Call (360) 216-9920.",
+									text: "Yes. Norbilt holds Washington State General Contractor license  and serves Ridgefield WA with no travel surcharge. We provide free written estimates, flat-rate pricing, and a written flat-rate estimate. Call (360) 216-9920.",
 								},
 							},
 						],
@@ -139,7 +139,7 @@ export default function FinishCarpentryRidgefieldPage() {
 							Real 2026 prices for baseboards, crown molding, door casing, and wainscoting in Ridgefield — with breakdowns by neighborhood and housing era.
 						</p>
 						<div className="flex flex-wrap gap-6 mt-8 text-sm text-[#A7C4B5]">
-							<span>By <a href="/about" className="text-[#FFB800] font-bold hover:underline">Andrey</a> · WA Lic. NORBI**741CS</span>
+							<span>By <a href="/about" className="text-[#FFB800] font-bold hover:underline">Andrey</a> · WA Licensed Contractor</span>
 							<span>Updated October 2026</span>
 							<span>7 min read</span>
 						</div>
@@ -341,7 +341,7 @@ export default function FinishCarpentryRidgefieldPage() {
 								"Caulk all seams and fill all nail holes",
 								"Paint-ready handoff — no raw edges, no visible fasteners",
 								"Profile matching for older homes when needed",
-								"1-year workmanship warranty on all installed trim",
+								"written flat-rate estimate on all installed trim",
 								"Free written flat-rate estimate before any work starts",
 							].map((item, i) => (
 								<div key={i} className="flex items-start gap-3 bg-white rounded-xl p-4 border border-gray-100">
@@ -377,7 +377,7 @@ export default function FinishCarpentryRidgefieldPage() {
 								},
 								{
 									q: "Is Norbilt licensed to do finish carpentry in Ridgefield WA?",
-									a: "Yes. Norbilt holds Washington State General Contractor license NORBI**741CS and serves Ridgefield WA with no travel surcharge. We provide free written estimates, flat-rate pricing, and a 1-year workmanship warranty. Call (360) 216-9920.",
+									a: "Yes. Norbilt holds Washington State General Contractor license  and serves Ridgefield WA with no travel surcharge. We provide free written estimates, flat-rate pricing, and a written flat-rate estimate. Call (360) 216-9920.",
 								},
 							].map((item, i) => (
 								<div key={i} className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
@@ -435,7 +435,7 @@ export default function FinishCarpentryRidgefieldPage() {
 							</Link>
 						</div>
 						<p className="text-[#A7C4B5]/60 text-xs font-bold uppercase tracking-widest mt-6">
-							WA Lic. NORBI**741CS · Free walkthrough · Written quote in 48 hrs · 1-year warranty
+							WA Licensed Contractor · Free walkthrough · Written quote in 48 hrs · 1-year warranty
 						</p>
 					</section>
 				</div>

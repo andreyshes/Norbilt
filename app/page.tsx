@@ -12,7 +12,7 @@ export const metadata = {
 	openGraph: {
 		title: "Home Remodeling Contractor Vancouver WA | Licensed | Norbilt",
 		description:
-			"Licensed home remodeling contractor in Vancouver WA — kitchen & bath remodels, finish carpentry, flooring, and more. 5-star rated. Free same-week estimates.",
+			"Licensed home remodeling contractor in Vancouver WA — kitchen & bath remodels, finish carpentry, flooring, and more. licensed. Free same-week estimates.",
 		type: "website",
 		url: "https://www.norbilt.com",
 		images: [
@@ -44,7 +44,7 @@ const localBusinessSchema = {
 	telephone: "+13602169920",
 	email: "hello@norbilt.com",
 	description:
-		"Licensed home remodeling contractor serving Vancouver WA and Clark County. Kitchen remodels, bathroom renovations, finish carpentry, flooring, and full home renovations. 5-star rated.",
+		"Licensed home remodeling contractor serving Vancouver WA and Clark County. Kitchen remodels, bathroom renovations, finish carpentry, flooring, and full home renovations. WA Lic. NORBI**741CS.",
 	address: {
 		"@type": "PostalAddress",
 		addressLocality: "Vancouver",
@@ -64,13 +64,7 @@ const localBusinessSchema = {
 		{ "@type": "City", name: "Felida", containedInPlace: { "@type": "State", name: "Washington" } },
 		{ "@type": "AdministrativeArea", name: "Clark County", containedInPlace: { "@type": "State", name: "Washington" } },
 	],
-	hasCredential: "WA General Contractor License NORBI**741CS",
-	aggregateRating: {
-		"@type": "AggregateRating",
-		ratingValue: "5.0",
-		reviewCount: "13",
-		bestRating: "5",
-	},
+	hasCredential: "WA Lic. NORBI**741CS",
 	priceRange: "$$",
 	sameAs: [
 		"https://www.google.com/maps?cid=Norbilt",

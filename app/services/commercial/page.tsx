@@ -24,7 +24,7 @@ const faqs = [
 	},
 	{
 		q: "Do you provide a certificate of insurance for commercial work?",
-		a: "Yes. Norbilt carries $1M in liability insurance and can provide a COI naming your property management company or general contractor as additional insured on request.",
+		a: "Yes. Norbilt carries liability insurance and can provide a COI naming your property management company or general contractor as additional insured on request.",
 	},
 	{
 		q: "Do you work as a subcontractor for facility management companies?",
@@ -59,13 +59,7 @@ const schema = {
 			areaServed: "Clark County, WA",
 			description:
 				"Commercial handyman and building maintenance in Clark County WA. Tenant improvements, door repair, drywall, restroom accessories. COI available. After-hours scheduling. WA Lic. NORBI**741CS.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+
 		},
 		{
 			"@type": "FAQPage",
@@ -93,7 +87,7 @@ const cities = [
 export const metadata = {
 	title: "Commercial Handyman Vancouver WA | Facility Maintenance | Norbilt",
 	description:
-		"Licensed commercial handyman and building maintenance in Vancouver WA and Clark County. Tenant improvements, door repair, drywall, restroom accessories. COI available. After-hours scheduling. WA Lic. NORBI**741CS.",
+		"Licensed commercial handyman and building maintenance in Vancouver WA and Clark County. Tenant improvements, door repair, drywall, restroom accessories. COI available. After-hours scheduling.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/commercial",
 	},
@@ -159,7 +153,7 @@ export default function CommercialPage() {
 						<div className="max-w-4xl space-y-6">
 							<div className="flex items-center gap-3">
 								<span className="px-4 py-1 bg-[#FFB800] text-black text-xs font-black uppercase tracking-widest rounded">
-									Clark County WA · COI Available · WA Lic. NORBI**741CS
+									Clark County WA · COI Available · Licensed Contractor
 								</span>
 							</div>
 
@@ -216,7 +210,7 @@ export default function CommercialPage() {
 							{ icon: ShieldCheck, text: "WA Lic. NORBI**741CS" },
 							{ icon: FileText, text: "COI Available" },
 							{ icon: Clock, text: "After-Hours Available" },
-							{ icon: CheckCircle2, text: "Licensed & Bonded" },
+							{ icon: CheckCircle2, text: "Clark County WA" },
 						].map(({ icon: Icon, text }) => (
 							<div key={text} className="flex items-center gap-3">
 								<Icon className="text-[#FFB800] w-5 h-5" />
@@ -281,11 +275,11 @@ export default function CommercialPage() {
 							{[
 								{
 									title: "Licensed in Washington State",
-									desc: "WA Contractor License NORBI**741CS. We can legally take on commercial scopes, pull permits when required, and operate as a licensed subcontractor.",
+									desc: "Licensed Washington State general contractor. We can legally take on commercial scopes, pull permits when required, and operate as a licensed subcontractor.",
 								},
 								{
 									title: "COI Available",
-									desc: "We carry $1M in liability insurance and can provide a certificate of insurance naming your company as additional insured — a standard requirement for most commercial properties.",
+									desc: "We carry liability insurance and can provide a certificate of insurance naming your company as additional insured — a standard requirement for most commercial properties.",
 								},
 								{
 									title: "After-Hours Scheduling",

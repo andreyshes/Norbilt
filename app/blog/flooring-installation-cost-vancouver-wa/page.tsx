@@ -140,7 +140,7 @@ const faqs = [
 	},
 	{
 		q: "Is flooring installation covered by a warranty?",
-		a: "Yes. All Norbilt flooring installation work is backed by a 1-year workmanship warranty. If a plank lifts, a transition strip comes loose, or a grout line cracks within the first year due to installation, we come back and fix it at no charge. Material warranties are separate and provided by the manufacturer.",
+		a: "Yes. All Norbilt flooring installation work is backed by a written flat-rate estimate. If a plank lifts, a transition strip comes loose, or a grout line cracks within the first year due to installation, we come back and fix it at no charge. Material warranties are separate and provided by the manufacturer.",
 	},
 ];
 

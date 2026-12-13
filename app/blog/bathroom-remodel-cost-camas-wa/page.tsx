@@ -109,7 +109,7 @@ export default function BathroomRemodelCostCamasWA() {
 					<div className="max-w-3xl mx-auto px-6 lg:px-8 space-y-16">
 						<section className="space-y-5 text-gray-700 leading-relaxed text-lg">
 							<p>A bathroom remodel in Camas WA costs anywhere from <strong>$920 for a cosmetic refresh</strong> to <strong>$35,000+ for a high-end primary suite gut</strong>. Camas homeowners typically invest more in materials than other Clark County cities — and the homes here are newer, which means fewer hidden surprises and more predictable budgets.</p>
-							<p>Norbilt is a licensed general contractor (WA Lic. <strong>NORBI**741CS</strong>) serving Camas and all of Clark County. We carry $1,000,000 liability insurance and back all bathroom work with a 1-year workmanship warranty.</p>
+							<p>Norbilt is a licensed general contractor (WA Lic. NORBI**741CS) serving Camas and all of Clark County. We carry $1,000,000 liability insurance and back all bathroom work with a written flat-rate estimate.</p>
 						</section>
 						<section className="space-y-6">
 							<h2 className="text-3xl font-black text-[#1F2E2B] uppercase tracking-tighter">Bathroom Remodel Cost by Scope — Camas WA</h2>
@@ -140,7 +140,7 @@ export default function BathroomRemodelCostCamasWA() {
 						<section className="bg-[#1F2E2B] rounded-3xl p-10 space-y-5">
 							<h2 className="text-2xl font-black text-white uppercase tracking-tighter">Why Licensed Matters in Camas</h2>
 							<p className="text-[#A7C4B5] leading-relaxed">Washington State requires a licensed contractor for bathroom remodel work above $500. Unlicensed work voids homeowner&apos;s insurance and creates disclosure issues at resale — which matters even more in Camas&apos;s high-value market.</p>
-							<ul className="space-y-3">{["WA General Contractor License NORBI**741CS", "$1,000,000 liability insurance on every job", "Bonded — protects you if work is incomplete", "We pull all required permits", "1-year workmanship warranty on all bathroom work"].map((item, i) => (<li key={i} className="flex items-start gap-3 text-white/80 text-sm"><CheckCircle2 className="w-4 h-4 text-[#FFB800] mt-0.5 shrink-0" />{item}</li>))}</ul>
+							<ul className="space-y-3">{["WA Lic. NORBI**741CS", "$1,000,000 liability insurance on every job", "Bonded — protects you if work is incomplete", "We pull all required permits", "written flat-rate estimate on all bathroom work"].map((item, i) => (<li key={i} className="flex items-start gap-3 text-white/80 text-sm"><CheckCircle2 className="w-4 h-4 text-[#FFB800] mt-0.5 shrink-0" />{item}</li>))}</ul>
 						</section>
 						<section className="space-y-4">
 							<h2 className="text-2xl font-black text-[#1F2E2B] uppercase tracking-tighter">Related Guides</h2>

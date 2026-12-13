@@ -291,7 +291,7 @@ export default function LightingFixturesPage() {
 							},
 							{
 								q: "Is your lighting work covered by a warranty?",
-								a: "Yes. All Norbilt lighting and fixture installations are backed by a 1-year workmanship warranty. If a fixture loosens, a connection fails, or any installation issue arises within the warranty period, we return and fix it at no charge.",
+								a: "Yes. All Norbilt lighting and fixture installations are backed by a written flat-rate estimate. If a fixture loosens, a connection fails, or any installation issue arises within the warranty period, we return and fix it at no charge.",
 							},
 						].map((item, i) => (
 							<div key={i} className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">

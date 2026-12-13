@@ -18,7 +18,6 @@ import {
 	Clock,
 	ChevronDown,
 	BadgeCheck,
-	DollarSign,
 	Zap,
 	Building2,
 	Layers,
@@ -55,9 +54,9 @@ function getHeroIntro(city: any, cityNameShort: string, serviceSlug: string, ser
 		return matchedProject.desc + ` Norbilt handles ${serviceTitle.toLowerCase()} in ${cityNameShort} with the same licensed crew and written estimate on every job.`;
 	}
 	if (housingNote) {
-		return `${housingNote}. We tailor every ${serviceTitle.toLowerCase()} job to the specific conditions we find — from the neighborhoods of ${neighborhoods} to the rest of ${cityNameShort}. Licensed, bonded, free written estimate before any work starts.`;
+		return `${housingNote}. We tailor every ${serviceTitle.toLowerCase()} job to the specific conditions we find — from the neighborhoods of ${neighborhoods} to the rest of ${cityNameShort}. Licensed, written estimate before any work starts.`;
 	}
-	return `Norbilt handles ${serviceTitle.toLowerCase()} for homeowners in ${cityNameShort} — ${neighborhoods} and beyond. Licensed general contractor, written estimate, 1-year workmanship warranty on every job.`;
+	return `Norbilt handles ${serviceTitle.toLowerCase()} for homeowners in ${cityNameShort} — ${neighborhoods} and beyond. Licensed general contractor with a written estimate on every job.`;
 }
 
 function getTimelineFaq(serviceSlug: string, cityNameShort: string): string {
@@ -98,14 +97,26 @@ export default function ServicePageClient({
 		},
 		{
 			q: `Is Norbilt licensed to work in ${cityNameShort}, WA?`,
-			a: `Yes — Norbilt holds WA General Contractor License NORBI**741CS, is bonded, and carries $1M liability insurance. We pull all required permits for ${cityNameShort} projects and are familiar with Clark County inspection requirements.`,
+			a: `Yes — Norbilt is a licensed Washington State general contractor and carries liability insurance. We pull all required permits for ${cityNameShort} projects and are familiar with Clark County inspection requirements. You can verify any WA contractor's registration at the L&I Verify a Contractor tool at contractors.lni.wa.gov.`,
 		},
 		{
 			q: `How do I get a ${service.title.toLowerCase()} estimate in ${cityNameShort}?`,
 			a: `Call or text (360) 216-9920, or submit the online form. Andrey schedules ${cityNameShort} walkthroughs the same week and provides a written estimate before any work starts — no obligation.`,
 		},
 	];
-	const faqs = service.faqs ? [...service.faqs, ...genericFaqs] : genericFaqs;
+
+	// Merge service FAQs + generic FAQs + city-specific FAQs for maximum uniqueness
+	const cityFAQs: Array<{q: string; a: string}> = city.cityFAQs || [];
+	const faqs = [...(service.faqs || []), ...genericFaqs, ...cityFAQs];
+
+	// City-specific service intro (if present in city data)
+	const serviceIntro: string | undefined = city.serviceIntros?.[serviceSlug];
+
+	// Nearby cities for this service (respects limitToCities)
+	const nearbyCities = Object.entries(locationsData)
+		.filter(([slug]) => slug !== citySlug)
+		.filter(([slug]) => !service.limitToCities || service.limitToCities.includes(slug))
+		.slice(0, 6);
 
 	return (
 		<div className="bg-[#FDFCFB] min-h-screen">
@@ -133,34 +144,31 @@ export default function ServicePageClient({
 								})),
 							},
 							{
+								"@type": "Service",
+								name: `${service.title} in ${cityNameShort}, WA`,
+								serviceType: service.title,
+								description: service.description,
+								provider: { "@id": "https://www.norbilt.com/#business" },
+								areaServed: {
+									"@type": "City",
+									name: city.name,
+									addressRegion: "WA",
+									addressCountry: "US",
+								},
+								url: `https://www.norbilt.com/locations/${citySlug}/${serviceSlug}`,
+							},
+							{
 								"@type": "LocalBusiness",
 								name: "Norbilt",
 								url: `https://www.norbilt.com/locations/${citySlug}/${serviceSlug}`,
 								telephone: "+1-3602169920",
-								aggregateRating: {
-									"@type": "AggregateRating",
-									ratingValue: "5.0",
-									reviewCount: "13",
-									bestRating: "5",
-									worstRating: "1",
-								},
-							},
-							{
-								"@type": "ItemList",
-								name: `${service.title} Services`,
-								numberOfItems: service.features.length,
-								itemListElement: service.features.map((feature: string, index: number) => ({
-									"@type": "ListItem",
-									position: index + 1,
-									name: feature,
-								})),
 							},
 						],
 				}),
 				}}
 			/>
 
-			{/* HERO SECTION - Keyword Optimized */}
+			{/* HERO SECTION */}
 			<section className="pt-32 pb-24 bg-[#14201D] text-white relative overflow-hidden">
 				<div className="absolute inset-0 opacity-5 bg-[radial-gradient(#FFB800_1px,transparent_1px)] bg-size-[40px_40px]" />
 				<div className="max-w-7xl mx-auto px-6 relative z-10">
@@ -171,7 +179,7 @@ export default function ServicePageClient({
 						<div className="flex items-center gap-3 text-[#FFB800] mb-6">
 							<Icon className="w-6 h-6" />
 							<span className="font-black uppercase tracking-widest text-xs">
-								Expert {cityNameShort} General Contractor
+								Licensed {cityNameShort} Contractor
 							</span>
 						</div>
 
@@ -189,7 +197,7 @@ export default function ServicePageClient({
 								href="/estimate"
 								className="inline-flex items-center justify-center gap-3 bg-[#FFB800] text-black px-10 py-5 rounded-2xl font-black uppercase tracking-widest hover:scale-105 transition-all shadow-xl"
 							>
-								<Zap className="w-5 h-5" /> Get Instant Estimate
+								<Zap className="w-5 h-5" /> Get Free Estimate
 							</Link>
 							<a
 								href="tel:+13602169920"
@@ -202,31 +210,25 @@ export default function ServicePageClient({
 				</div>
 			</section>
 
-			{/* TRUST STATS */}
-			<section className="py-12 bg-white border-b border-gray-100">
-				<div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+			{/* TRUST STRIP */}
+			<section className="py-10 bg-white border-b border-gray-100">
+				<div className="max-w-7xl mx-auto px-6 grid grid-cols-3 gap-8 text-center">
 					<div>
-						<p className="text-3xl font-black">5.0</p>
+						<p className="text-2xl font-black">NORBI</p>
 						<p className="text-[10px] uppercase font-black text-gray-400">
-							Google Rating
+							WA Lic. **741CS
 						</p>
 					</div>
 					<div>
-						<p className="text-3xl font-black">100%</p>
+						<p className="text-2xl font-black">Written</p>
 						<p className="text-[10px] uppercase font-black text-gray-400">
-							Licensed & Bonded
+							Flat-Rate Estimate
 						</p>
 					</div>
 					<div>
-						<p className="text-3xl font-black">1-YR</p>
+						<p className="text-2xl font-black">LOCAL</p>
 						<p className="text-[10px] uppercase font-black text-gray-400">
-							Workmanship Warranty
-						</p>
-					</div>
-					<div>
-						<p className="text-3xl font-black">LOCAL</p>
-						<p className="text-[10px] uppercase font-black text-gray-400">
-							Family Owned
+							Clark County, WA
 						</p>
 					</div>
 				</div>
@@ -241,6 +243,13 @@ export default function ServicePageClient({
 							for {cityNameShort} Properties
 						</span>
 					</h2>
+
+					{/* City-specific intro if available */}
+					{serviceIntro && (
+						<div className="p-6 bg-[#F8F6F3] rounded-2xl border-l-4 border-[#FFB800]">
+							<p className="text-gray-700 font-medium leading-relaxed">{serviceIntro}</p>
+						</div>
+					)}
 
 					<p className="text-gray-600 font-medium text-lg leading-relaxed">
 						{service.description}
@@ -280,11 +289,10 @@ export default function ServicePageClient({
 								<Clock className="w-4 h-4 text-[#FFB800]" /> Reliable Scheduling
 							</div>
 							<div className="flex items-center gap-3">
-								<MapPin className="w-4 h-4 text-[#FFB800]" /> {cityNameShort},
-								WA
+								<MapPin className="w-4 h-4 text-[#FFB800]" /> {cityNameShort}, WA
 							</div>
 							<div className="flex items-center gap-3">
-								<BadgeCheck className="w-4 h-4 text-[#FFB800]" /> 1-Year Workmanship Warranty
+								<BadgeCheck className="w-4 h-4 text-[#FFB800]" /> Written Flat-Rate Estimate
 							</div>
 						</div>
 						<Link
@@ -297,8 +305,7 @@ export default function ServicePageClient({
 				</div>
 			</section>
 
-
-			{/* TYPES OF SERVICE */}
+			{/* TYPES OF SERVICE (no price ranges on city pages) */}
 			{service.types && service.types.length > 0 && (
 				<section className="py-24 bg-[#1F2E2B] text-white">
 					<div className="max-w-7xl mx-auto px-6">
@@ -306,29 +313,21 @@ export default function ServicePageClient({
 							Types of {service.title}
 						</h2>
 						<p className="text-white/60 font-medium mb-12 max-w-2xl">
-							Every {service.title.toLowerCase()} project is different. Here's how we scope and price the most common types we handle in {cityNameShort}.
+							Every {service.title.toLowerCase()} project is different. Here's how we scope the most common types we handle in {cityNameShort}.
 						</p>
 						<div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
 							{service.types.map((type: any, i: number) => (
 								<div key={i} className="bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-[#FFB800] transition-colors group">
-									<div className="flex items-center justify-between mb-4">
-										<h3 className="text-lg font-black uppercase tracking-tight group-hover:text-[#FFB800] transition-colors">
-											{type.name}
-										</h3>
-										<span className="flex items-center gap-1 text-[#FFB800] font-black text-sm whitespace-nowrap">
-											<DollarSign className="w-3 h-3" />{type.priceRange}
-										</span>
-									</div>
+									<h3 className="text-lg font-black uppercase tracking-tight group-hover:text-[#FFB800] transition-colors mb-4">
+										{type.name}
+									</h3>
 									<p className="text-white/60 text-sm leading-relaxed">{type.description}</p>
 								</div>
 							))}
 						</div>
-						<p className="mt-10 text-white/40 text-sm">
-							All prices are estimates for {cityNameShort}, WA based on 2026 Clark County market rates. Final pricing depends on site conditions and material selections. Free written estimate before any work begins.
-						</p>
 						<div className="mt-10 flex flex-col sm:flex-row gap-4">
 							<Link href="/contact" className="inline-flex items-center gap-3 px-8 py-4 bg-[#FFB800] text-black font-black uppercase tracking-widest rounded-xl hover:scale-105 transition-all shadow-lg text-sm">
-								Get Instant Estimate <ArrowRight className="w-4 h-4" />
+								Get Free Estimate <ArrowRight className="w-4 h-4" />
 							</Link>
 							<Link href="tel:+13602169920" className="inline-flex items-center gap-3 px-8 py-4 border-2 border-white/20 text-white font-black uppercase tracking-widest rounded-xl hover:bg-white/10 transition-all text-sm">
 								<Phone className="w-4 h-4" /> 360.216.9920
@@ -350,26 +349,32 @@ export default function ServicePageClient({
 						We serve all neighborhoods in {cityNameShort}, including{" "}
 						{city.neighborhoods.slice(0, 3).join(", ")}. Free estimates for all {cityNameShort} homeowners — no obligation.
 					</p>
+					{city.permitNotes && (
+						<p className="text-gray-500 text-sm leading-relaxed mt-4 p-4 bg-[#F8F6F3] rounded-xl border-l-4 border-[#2D5A3D]">
+							<strong className="text-[#1F2E2B]">Permits:</strong> {city.permitNotes}
+						</p>
+					)}
 				</div>
 				<div>
-					<p className="text-sm font-black text-[#2D5A3D] uppercase tracking-widest mb-4">
-						Also Serving Nearby Areas
-					</p>
-					<div className="flex flex-wrap gap-2">
-						{Object.entries(locationsData)
-							.filter(([slug]) => slug !== citySlug)
-							.slice(0, 6)
-							.map(([slug, data]) => (
-								<Link
-									key={slug}
-									href={`/locations/${slug}/${serviceSlug}`}
-									className="flex items-center gap-1 px-4 py-2 bg-[#F8F6F3] rounded-full text-sm font-bold text-gray-600 border border-gray-200 hover:border-[#2D5A3D] hover:text-[#2D5A3D] transition-colors"
-								>
-									<MapPin className="w-3 h-3" />
-									{data.name.split(",")[0]}, WA
-								</Link>
-							))}
-					</div>
+					{nearbyCities.length > 0 && (
+						<>
+							<p className="text-sm font-black text-[#2D5A3D] uppercase tracking-widest mb-4">
+								Also Serving Nearby Areas
+							</p>
+							<div className="flex flex-wrap gap-2">
+								{nearbyCities.map(([slug, data]) => (
+									<Link
+										key={slug}
+										href={`/locations/${slug}/${serviceSlug}`}
+										className="flex items-center gap-1 px-4 py-2 bg-[#F8F6F3] rounded-full text-sm font-bold text-gray-600 border border-gray-200 hover:border-[#2D5A3D] hover:text-[#2D5A3D] transition-colors"
+									>
+										<MapPin className="w-3 h-3" />
+										{(data as any).name.split(",")[0]}, WA
+									</Link>
+								))}
+							</div>
+						</>
+					)}
 				</div>
 			</div>
 		</section>
@@ -419,7 +424,7 @@ export default function ServicePageClient({
 					<div>
 						<p className="text-[#FFB800] font-black uppercase tracking-widest text-xs mb-2">Ready to Get Started?</p>
 						<h2 className="text-2xl font-black uppercase tracking-tight">
-							{service.title} in {cityNameShort} — Free Estimate, 1-Year Warranty.
+							{service.title} in {cityNameShort} — Free Written Estimate.
 						</h2>
 					</div>
 					<div className="flex flex-col sm:flex-row gap-4 shrink-0">

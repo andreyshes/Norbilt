@@ -669,7 +669,7 @@ export default function EstimatePage() {
 					<div className="max-w-3xl mx-auto px-6">
 						<div className="grid grid-cols-3 gap-6 text-center">
 							{[
-								{ label: "Licensed & Bonded", sub: "WA Lic #NORBI**741CS" },
+								{ label: "Licensed", sub: "WA Licensed Contractor" },
 								{ label: "Free On-Site Quote", sub: "No obligation, ever" },
 							].map(({ label, sub }) => (
 								<div key={label}>

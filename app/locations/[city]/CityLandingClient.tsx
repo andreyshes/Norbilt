@@ -50,7 +50,7 @@ export default function CityLandingClient({ city, citySlug }: any) {
 		},
 		{
 			q: `Are you a licensed general contractor in ${cityNameShort}, WA?`,
-			a: `Yes. Norbilt is a licensed, bonded, and insured general contractor. We provide professional repair services with integrity.`,
+			a: `Yes. Norbilt is a licensed and insured general contractor. We provide professional repair services with integrity.`,
 		},
 		{
 			q: `Which neighborhoods in ${cityNameShort} do you visit?`,
@@ -204,8 +204,8 @@ export default function CityLandingClient({ city, citySlug }: any) {
 						</p>
 					</div>
 					<div className="flex items-center gap-2 bg-[#F8F6F3] px-6 py-3 rounded-2xl border border-gray-100 font-black uppercase tracking-widest text-[10px] text-[#1F2E2B]">
-						<ShieldCheck className="text-[#2D5A3D] w-5 h-5" /> Licensed & Bonded
-						WA #NORBI**
+						<ShieldCheck className="text-[#2D5A3D] w-5 h-5" /> Licensed
+						WA #NORBI**741CS
 					</div>
 				</div>
 
@@ -477,7 +477,7 @@ export default function CityLandingClient({ city, citySlug }: any) {
 								<span className="text-[#FFB800]">Book Today.</span>
 							</h2>
 							<p className="text-[#A7C4B5] text-lg font-medium max-w-xl mx-auto">
-								Norbilt is {cityNameShort}&apos;s licensed, 5-star rated contractor. Free written estimates. 1-year workmanship warranty on every job. Spots fill fast — don&apos;t wait.
+								Norbilt is {cityNameShort}&apos;s licensed, licensed contractor. Free written estimates. written flat-rate estimate on every job. Spots fill fast — don&apos;t wait.
 							</p>
 							<div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
 								<Link

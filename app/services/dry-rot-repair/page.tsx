@@ -58,13 +58,7 @@ const schema = {
 			areaServed: "Clark County, WA",
 			description:
 				"Dry rot repair in Vancouver WA and Clark County. Source identification, full rot removal, and new material installation. WA Lic. NORBI**741CS.",
-			aggregateRating: {
-				"@type": "AggregateRating",
-				ratingValue: "5.0",
-				reviewCount: "13",
-				bestRating: "5",
-				worstRating: "1",
-			},
+
 		},
 		{
 			"@type": "FAQPage",
@@ -80,7 +74,7 @@ const schema = {
 export const metadata = {
 	title: "Dry Rot Repair Vancouver WA | Source-First Rot Repair | Norbilt",
 	description:
-		"Licensed dry rot repair in Vancouver WA and Clark County. We find the moisture source, remove all rotted wood, and install new material. Free written estimate. WA Lic. NORBI**741CS.",
+		"Licensed dry rot repair in Vancouver WA and Clark County. We find the moisture source, remove all rotted wood, and install new material. WA Lic. NORBI**741CS. Free written estimate.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/dry-rot-repair",
 	},
@@ -108,6 +102,21 @@ export default function DryRotRepairPage() {
 			<script
 				type="application/ld+json"
 				dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+			/>
+			<script
+				type="application/ld+json"
+				dangerouslySetInnerHTML={{
+					__html: JSON.stringify({
+						"@context": "https://schema.org",
+						"@type": "Service",
+						name: "Dry Rot Repair in Vancouver WA",
+						provider: { "@id": "https://www.norbilt.com/#business" },
+						areaServed: "Clark County, WA",
+						description: "Source-first dry rot repair throughout Clark County WA. We identify the moisture entry point, remove all rotted material, and install properly sealed new wood.",
+						serviceType: "Dry Rot Repair",
+						url: "https://www.norbilt.com/services/dry-rot-repair",
+					}),
+				}}
 			/>
 
 			<div className="overflow-hidden bg-[#FDFCFB]">
@@ -187,7 +196,7 @@ export default function DryRotRepairPage() {
 							{ icon: ShieldCheck, text: "WA Lic. NORBI**741CS" },
 							{ icon: Search, text: "Source Identified First" },
 							{ icon: DollarSign, text: "Written Flat-Rate Estimate" },
-							{ icon: CheckCircle2, text: "1-Year Workmanship Warranty" },
+							{ icon: CheckCircle2, text: "Clark County WA" },
 						].map(({ icon: Icon, text }) => (
 							<div key={text} className="flex items-center gap-3">
 								<Icon className="text-[#FFB800] w-5 h-5" />
@@ -206,10 +215,10 @@ export default function DryRotRepairPage() {
 									Why Clark County Homes Get Dry Rot
 								</h2>
 								<p className="text-lg text-gray-700 leading-relaxed">
-									The Pacific Northwest gets 37–40 inches of rain per year — a lot of that falling as low-grade drizzle that finds its way into joints, gaps, and improperly caulked surfaces. Builder-grade homes in Clark County often have insufficient flashing around windows and doors, exposed end grain on trim boards, and horizontal surfaces where water pools.
+									Vancouver averages roughly 40 inches of rain a year, and totals climb as you head north and east — Salmon Creek and Battle Ground see noticeably more. Much of it falls as low-grade drizzle that finds its way into joints, gaps, and improperly caulked surfaces. Builder-grade homes in Clark County often have insufficient flashing around windows and doors, exposed end grain on trim boards, and horizontal surfaces where water pools.
 								</p>
 								<p className="text-lg text-gray-700 leading-relaxed">
-									The result: dry rot shows up in exterior trim within 10–20 years on homes that weren't detailed correctly from the start. It spreads slowly until discovered — which is why a screwdriver inspection of window sills and door frames every few years is worth doing.
+									The result: dry rot can appear in exterior trim on homes that weren't detailed correctly from the start — the timeline varies depending on exposure, orientation, and how well original end grain was sealed. It spreads slowly until discovered — which is why a screwdriver inspection of window sills and door frames every few years is worth doing.
 								</p>
 								<p className="text-lg text-gray-700 leading-relaxed">
 									The mistake most contractors make is replacing the rotted wood without correcting the moisture entry point. That's why we start by identifying where water is getting in before we touch anything else.

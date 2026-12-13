@@ -84,7 +84,7 @@ const afterPromises = [
 		num: "11",
 		icon: Star,
 		title: "We stand behind it.",
-		body: "Every job is covered by our 1-year workmanship warranty.",
+		body: "Every job is covered by our written flat-rate estimate.",
 	},
 ];
 
@@ -217,7 +217,7 @@ export default function RemodelPromisePage() {
 								"Floor protection, dust containment, and daily cleanup",
 								"New plumbing pressure-tested before walls and tile close",
 								"Final walkthrough and signed punch list before final payment",
-								"1-year workmanship warranty",
+								"written flat-rate estimate",
 							].map((item) => (
 								<li key={item} className="flex items-start gap-3">
 									<CheckCircle2 className="w-5 h-5 text-[#FFB800] shrink-0 mt-0.5" />
@@ -256,13 +256,13 @@ export default function RemodelPromisePage() {
 						</a>
 					</div>
 					<p className="text-gray-400 text-xs pt-2">
-						Licensed, bonded and insured in Washington · WA Lic. NORBI**741CS
+						Licensed, bonded and insured in Washington · WA Licensed Contractor
 					</p>
 				</div>
 			</section>
 
 			<section className="py-6 bg-[#14201D] text-center text-xs font-black text-[#A7C4B5] uppercase tracking-[0.4em] px-4">
-				WA General Contractor #NORBI**741CS · Serving Vancouver &amp; Clark County
+				WA Licensed General Contractor · Serving Vancouver &amp; Clark County
 			</section>
 		</div>
 	);

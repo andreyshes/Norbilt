@@ -139,7 +139,7 @@ const steps = [
 				body: "The 30% final installment is due at completion — after the walkthrough and after the punch list is resolved. You're not paying in full and then hoping we come back. The payment schedule is structured so we're both motivated to get it right.",
 			},
 			{
-				heading: "1-Year Workmanship Warranty",
+				heading: "Written Flat-Rate Estimate",
 				body: "Every project carries a one-year workmanship warranty. If tile comes loose, grout cracks, trim pulls away, or any installation issue shows up in the first year, we come back and fix it. Warranty doesn't cover damage from plumbing failures unrelated to our work, or normal wear on materials. It covers our installation and labor, which is where defects actually show up.",
 			},
 			{

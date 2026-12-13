@@ -15,7 +15,7 @@ const stats: Stat[] = [
 	{ end: 250, suffix: "+", label: "Projects Completed" },
 	{ end: 5, suffix: ".0", label: "Star Rating", isDecimal: true },
 	{ end: 13, suffix: "", label: "Cities Served" },
-	{ end: 100, suffix: "%", label: "Licensed & Bonded" },
+	{ end: 100, suffix: "%", label: "Licensed" },
 ];
 
 function CountUp({ end, suffix, prefix = "", isDecimal, inView }: Stat & { inView: boolean }) {

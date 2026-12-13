@@ -232,7 +232,7 @@ export default function DrywallRepairCostHazelDellWA() {
 							finish in older homes, orange peel in the 1970s–80s builds — makes every repair a texture-matching job.
 						</p>
 						<p>
-							Norbilt is a licensed general contractor (WA Lic. <strong>NORBI**741CS</strong>) with a significant volume of
+							Norbilt is a licensed general contractor (WA Lic. NORBI**741CS) with a significant volume of
 							active work in Hazel Dell and the adjacent Orchards neighborhood. We give free written estimates, carry
 							$1,000,000 liability insurance, and back all drywall work with a 1-year labor warranty. If you have a list
 							of repairs — holes, cracks, water stains, popcorn patches — we do them all in one visit and price them
@@ -402,7 +402,7 @@ export default function DrywallRepairCostHazelDellWA() {
 							</a>
 						</div>
 						<p className="text-black/50 text-xs font-medium uppercase tracking-widest">
-							WA License NORBI**741CS · Serving All of Clark County
+							WA Licensed Contractor · Serving All of Clark County
 						</p>
 					</div>
 				</section>

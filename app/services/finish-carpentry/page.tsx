@@ -311,7 +311,7 @@ export default function FinishCarpentryPage() {
 							},
 							{
 								q: "Is your carpentry work covered by a warranty?",
-								a: "Yes. All Norbilt finish carpentry is backed by a 1-year workmanship warranty. If joints open, caulk fails at seams, or any installed trim shifts within the warranty period, we return and fix it at no charge.",
+								a: "Yes. All Norbilt finish carpentry is backed by a written flat-rate estimate. If joints open, caulk fails at seams, or any installed trim shifts within the warranty period, we return and fix it at no charge.",
 							},
 						].map((item, i) => (
 							<div key={i} className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
@@ -434,7 +434,7 @@ export default function FinishCarpentryPage() {
 									<Phone className="w-5 h-5" /> 360.216.9920
 								</Link>
 							</div>
-							<p className="text-[#A7C4B5]/60 text-xs font-bold uppercase tracking-widest">Free walkthrough · Written quote in 48 hrs · 1-year workmanship warranty</p>
+							<p className="text-[#A7C4B5]/60 text-xs font-bold uppercase tracking-widest">Free walkthrough · Written quote in 48 hrs · written flat-rate estimate</p>
 						</div>
 					</div>
 				</div>
