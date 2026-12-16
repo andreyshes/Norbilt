@@ -2,8 +2,8 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRef, useEffect, useState } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
+import { motion } from "framer-motion";
 import {
 	Wrench,
 	Hammer,
@@ -26,67 +26,12 @@ import SectionHeader from "@/app/components/SectionHeader";
 import HomeFaqSection from "@/app/components/HomeFaqSection";
 import StatsBar from "@/app/components/StatsBar";
 import BeforeAfterSlider from "@/app/components/BeforeAfterSlider";
+import LeadForm from "@/app/components/LeadForm";
+import { REPLY_PROMISE, HOURS_SHORT } from "@/lib/site";
+import { scrollToVisibleLeadForm } from "@/lib/scrollToLeadForm";
 
 export default function HomePageContent() {
-	const { scrollY } = useScroll();
 	const heroRef = useRef<HTMLElement>(null);
-	const heroEndRef = useRef(800);
-
-	const DEADLINE = new Date("2026-12-15T23:59:59");
-	const [timeLeft, setTimeLeft] = useState(() => {
-		const diff = DEADLINE.getTime() - Date.now();
-		if (diff <= 0) return { days: 0, hours: 0, minutes: 0, seconds: 0 };
-		return {
-			days: Math.floor(diff / 86400000),
-			hours: Math.floor((diff % 86400000) / 3600000),
-			minutes: Math.floor((diff % 3600000) / 60000),
-			seconds: Math.floor((diff % 60000) / 1000),
-		};
-	});
-
-	useEffect(() => {
-		const tick = setInterval(() => {
-			const diff = DEADLINE.getTime() - Date.now();
-			if (diff <= 0) { clearInterval(tick); return; }
-			setTimeLeft({
-				days: Math.floor(diff / 86400000),
-				hours: Math.floor((diff % 86400000) / 3600000),
-				minutes: Math.floor((diff % 3600000) / 60000),
-				seconds: Math.floor((diff % 60000) / 1000),
-			});
-		}, 1000);
-		return () => clearInterval(tick);
-	// eslint-disable-next-line react-hooks/exhaustive-deps
-	}, []);
-
-	useEffect(() => {
-		const updateHeroEnd = () => {
-			if (heroRef.current) {
-				heroEndRef.current = heroRef.current.offsetHeight;
-			}
-		};
-		updateHeroEnd();
-		window.addEventListener("resize", updateHeroEnd);
-		return () => window.removeEventListener("resize", updateHeroEnd);
-	}, []);
-
-	const buttonOpacity = useTransform(scrollY, (value) => {
-		const h = heroEndRef.current;
-		if (value < h) return 0;
-		if (value > h + 200) return 1;
-		return (value - h) / 200;
-	});
-
-	const buttonScale = useTransform(scrollY, (value) => {
-		const h = heroEndRef.current;
-		if (value < h) return 0.8;
-		if (value > h + 200) return 1;
-		return 0.8 + 0.2 * ((value - h) / 200);
-	});
-
-	const pointerEvents = useTransform(scrollY, (value) =>
-		value > heroEndRef.current ? "auto" : "none",
-	);
 
 	const services = [
 		{
@@ -111,7 +56,7 @@ export default function HomePageContent() {
 			href: "/services/flooring",
 			cta: "Upgrade My Floors",
 			description:
-				"LVP, tile, and hardwood installation and repair. We also handle subfloor fixes and wood rot — the work other contractors skip.",
+				"LVP, laminate, tile and hardwood installation, with subfloor prep and leveling included when the job needs it.",
 		},
 		{
 			icon: Home,
@@ -249,27 +194,6 @@ export default function HomePageContent() {
 
 	return (
 		<div className="overflow-hidden bg-[#FDFCFB]">
-			{/* Mobile Fixed CTA */}
-			<motion.div
-				initial={{ opacity: 0 }}
-				style={{
-					opacity: buttonOpacity,
-					scale: buttonScale,
-					pointerEvents: pointerEvents as any,
-					left: "50%",
-					x: "-50%",
-				}}
-				className="fixed bottom-6 z-50 w-[90%] md:hidden"
-			>
-				<a
-					href="tel:+13602169920"
-					className="flex items-center justify-center gap-3 bg-[#FFB800] text-black font-black py-4 rounded-full shadow-2xl border-2 border-white uppercase text-sm tracking-widest"
-				>
-					<Phone className="w-4 h-4" />
-					Call For Free Estimate
-				</a>
-			</motion.div>
-
 			{/* HERO SECTION */}
 			<section
 				ref={heroRef}
@@ -287,115 +211,61 @@ export default function HomePageContent() {
 					<div className="absolute inset-0 bg-linear-to-r from-black/60 via-black/30 to-transparent" />
 				</div>
 
-				<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-20 pb-64 md:pb-40">
-					<div className="max-w-4xl space-y-6">
-						<motion.div
-							initial={{ opacity: 0, y: 20 }}
-							animate={{ opacity: 1, y: 0 }}
-							className="flex flex-wrap items-center gap-4"
-						>
-							<span className="inline-flex items-center px-4 py-1.5 rounded-md bg-[#FFB800] text-black text-xs font-black uppercase tracking-widest shadow-lg">
-								Licensed Contractor
-							</span>
-							<span className="inline-flex items-center gap-2 text-white font-bold text-sm drop-shadow-md">
-								<MapPin className="w-5 h-5 text-[#FFB800]" />
-								VANCOUVER, WASHINGTON
-							</span>
-						</motion.div>
-
-						<motion.h1
-							initial={{ opacity: 0, x: -30 }}
-							animate={{ opacity: 1, x: 0 }}
-							className="text-5xl md:text-7xl lg:text-8xl font-black text-white leading-[0.95] tracking-tighter uppercase drop-shadow-2xl"
-						>
-							General <br />
-							<span className="text-[#FFB800]">Contractor</span> <br />
-							Vancouver, WA
-						</motion.h1>
-
-						<p className="text-xl md:text-2xl text-white/90 leading-relaxed max-w-2xl font-medium drop-shadow-md border-l-8 border-[#FFB800] pl-6">
-							Licensed general contractor in Vancouver, WA specializing in kitchen & bathroom remodeling, finish carpentry, and full home renovations. licensed, bonded & insured. Free written estimates — serving all of Clark County.
-						</p>
-
-						<div className="pt-8 space-y-4">
-							<Link
-								href="/contact"
-								className="group inline-flex items-center justify-center gap-3 px-10 py-6 bg-linear-to-b from-[#FFD700] to-[#CC9900] text-[#1F2E2B] rounded-xl font-black uppercase tracking-widest shadow-2xl hover:scale-105 transition-all"
+				<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-20 pb-24 md:pb-16 lg:py-20 w-full">
+					<div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+						<div className="max-w-2xl space-y-6">
+							<motion.div
+								initial={{ opacity: 0, y: 20 }}
+								animate={{ opacity: 1, y: 0 }}
+								className="flex flex-wrap items-center gap-4"
 							>
-								Book Free Walkthrough
-								<ArrowRight className="w-6 h-6 transition-transform group-hover:translate-x-2" />
-							</Link>
-							<p className="text-white/50 text-sm font-medium">
-								Or call <a href="tel:+13602169920" className="text-white/70 hover:text-white transition-colors">(360) 216-9920</a> — free estimates, no obligation
-							</p>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			{/* HOLIDAY SPECIAL */}
-			<section className="relative bg-[#1F2E2B] overflow-hidden">
-				{/* subtle diagonal lines texture */}
-				<div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: "repeating-linear-gradient(45deg, #fff 0, #fff 1px, transparent 0, transparent 50%)", backgroundSize: "12px 12px" }} />
-				<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-14 md:py-16">
-					<div className="flex flex-col lg:flex-row lg:items-center gap-10 lg:gap-16">
-
-						{/* Left — copy */}
-						<div className="flex-1 space-y-5">
-							<div className="flex flex-wrap items-center gap-3">
-								<span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFB800] text-black text-[10px] font-black uppercase tracking-widest">
-									Holiday Special
+								<span className="inline-flex items-center px-4 py-1.5 rounded-md bg-[#FFB800] text-black text-xs font-black uppercase tracking-widest shadow-lg">
+									Licensed Contractor
 								</span>
-								<span className="text-[#A7C4B5] text-sm font-bold">Limited spots left before the new year</span>
-							</div>
-							<h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-white uppercase tracking-tighter leading-tight">
-								Book Before the Holidays.<br />
-								<span className="text-[#FFB800]">Lock In 2026 Pricing.</span>
-							</h2>
-							<p className="text-[#A7C4B5] text-lg leading-relaxed max-w-xl">
-								We&apos;re filling our December and January calendar now. Book your free walkthrough before <strong className="text-white">December 15</strong> and we&apos;ll hold your spot, lock in current pricing, and have your written estimate ready before the holidays hit.
-							</p>
-							<div className="flex flex-wrap gap-3 pt-1">
-								{["Written estimate included", "No deposit to hold your slot", "Start date flexible into January"].map((item) => (
-									<span key={item} className="flex items-center gap-1.5 text-sm text-[#A7C4B5] font-medium">
-										<CheckCircle2 className="w-4 h-4 text-[#FFB800] shrink-0" />
-										{item}
-									</span>
-								))}
-							</div>
-						</div>
+								<span className="inline-flex items-center gap-2 text-white font-bold text-sm drop-shadow-md">
+									<MapPin className="w-5 h-5 text-[#FFB800]" />
+									VANCOUVER, WASHINGTON
+								</span>
+							</motion.div>
 
-						{/* Right — countdown + CTA */}
-						<div className="lg:w-80 space-y-5">
-							{/* Countdown */}
-							<div className="bg-black/30 border border-white/10 rounded-2xl p-5 space-y-3">
-								<p className="text-[10px] font-black uppercase tracking-widest text-[#FFB800]">Offer expires Dec 15</p>
-								<div className="grid grid-cols-4 gap-2 text-center">
-									{[
-										{ val: timeLeft.days, label: "Days" },
-										{ val: timeLeft.hours, label: "Hrs" },
-										{ val: timeLeft.minutes, label: "Min" },
-										{ val: timeLeft.seconds, label: "Sec" },
-									].map(({ val, label }) => (
-										<div key={label} className="bg-white/5 rounded-xl py-3 px-1">
-											<div className="text-2xl font-black text-white tabular-nums leading-none">
-												{String(val).padStart(2, "0")}
-											</div>
-											<div className="text-[10px] text-white/40 font-bold uppercase mt-1">{label}</div>
-										</div>
-									))}
-								</div>
-							</div>
-							<Link
-								href="/contact"
-								className="group flex items-center justify-center gap-3 w-full px-8 py-5 bg-[#FFB800] text-black font-black uppercase tracking-widest rounded-xl hover:scale-105 transition-all shadow-xl text-sm"
+							<motion.h1
+								initial={{ opacity: 0, x: -30 }}
+								animate={{ opacity: 1, x: 0 }}
+								className="text-5xl md:text-7xl lg:text-7xl font-black text-white leading-[0.95] tracking-tighter uppercase drop-shadow-2xl"
 							>
-								Claim My Spot
-								<ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-							</Link>
-							<p className="text-center text-[#A7C4B5]/60 text-xs font-medium">Free walkthrough · No obligation · Slots limited</p>
+								General <br />
+								<span className="text-[#FFB800]">Contractor</span> <br />
+								Vancouver, WA
+							</motion.h1>
+
+							<p className="text-xl md:text-2xl text-white/90 leading-relaxed max-w-2xl font-medium drop-shadow-md border-l-8 border-[#FFB800] pl-6">
+								Licensed, bonded and insured general contractor in Vancouver, WA, specializing in kitchen and bathroom remodels, flooring installation and finish carpentry. Free written estimates across Clark County.
+							</p>
+
+							<div className="pt-8 space-y-4">
+								<button
+									type="button"
+									onClick={() => {
+										if (!scrollToVisibleLeadForm()) {
+											window.location.href = "/contact";
+										}
+									}}
+									className="group inline-flex items-center justify-center gap-3 px-10 py-6 bg-linear-to-b from-[#FFD700] to-[#CC9900] text-[#1F2E2B] rounded-xl font-black uppercase tracking-widest shadow-2xl hover:scale-105 transition-all w-full sm:w-auto"
+								>
+									Get My Free Estimate
+									<ArrowRight className="w-6 h-6 transition-transform group-hover:translate-x-2" />
+								</button>
+								<p className="text-white/50 text-sm font-medium">
+									Or call <a href="tel:+13602169920" className="text-white/70 hover:text-white transition-colors">(360) 216-9920</a> or{" "}
+									<a href="sms:+13602169920" className="text-white/70 hover:text-white transition-colors">text us</a> — free estimates, no obligation
+								</p>
+							</div>
 						</div>
 
+						{/* Desktop-only lead form card — mobile gets its own section further down the page */}
+						<div className="hidden lg:block lg:pl-6">
+							<LeadForm id="lead-form-desktop" />
+						</div>
 					</div>
 				</div>
 			</section>
@@ -436,6 +306,13 @@ export default function HomePageContent() {
 							</ul>
 						</div>
 					</div>
+				</div>
+			</section>
+
+			{/* MOBILE-ONLY LEAD FORM — desktop gets the form in the hero instead */}
+			<section className="lg:hidden py-16 bg-[#F8F6F3]">
+				<div className="max-w-xl mx-auto px-6">
+					<LeadForm id="lead-form-mobile" />
 				</div>
 			</section>
 
@@ -512,30 +389,29 @@ export default function HomePageContent() {
 						</h3>
 						<div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
 							{[
-								"Drywall Patching",
-								"TV Mounting",
-								"Caulking & Sealing",
-								"Furniture Assembly",
+								"Tile & Grout",
+								"Backsplash Install",
+								"Vanity Replacement",
+								"LVP / Hardwood Install",
 								"Crown Molding",
 								"Wainscoting",
 								"Window Trim",
 								"Door Casing",
-								"Tile & Grout",
-								"Backsplash Install",
-								"Vanity Replacement",
 								"Faucet & Sink Install",
 								"Cabinet Hardware",
 								"Ceiling Fan Install",
 								"Recessed Lighting",
 								"Under-Cabinet Lighting",
+								"Drywall Patching",
+								"Caulking & Sealing",
 								"Fence Staining",
 								"Soffit & Fascia Repair",
 								"Wood Rot Repair",
 								"Deck Repair",
-								"LVP / Hardwood Install",
-								"Subfloor Repair",
 								"Weatherstripping",
 								"Property Punch Lists",
+								"Furniture Assembly",
+								"TV Mounting",
 							].map((service) => (
 								<div
 									key={service}
@@ -822,6 +698,30 @@ export default function HomePageContent() {
 				</div>
 			</section>
 
+			{/* WHO YOU'LL WORK WITH */}
+			<section className="py-20 bg-white border-t border-gray-100">
+				<div className="max-w-4xl mx-auto px-6 lg:px-8">
+					<div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
+						{/* TODO(andrey): add owner photo later — using the logo mark as a placeholder visual for now */}
+						<div className="relative w-16 h-16 shrink-0 bg-[#1F2E2B] rounded-2xl flex items-center justify-center">
+							<Image src="/NORBILT.png" alt="" fill sizes="64px" className="object-contain p-3 brightness-0 invert" />
+						</div>
+						<div>
+							<p className="text-[#FFB800] font-black uppercase tracking-[0.2em] text-xs mb-2">
+								Who You&apos;ll Work With
+							</p>
+							<p className="text-lg text-gray-700 leading-relaxed">
+								Every Norbilt job is run by <strong>Andrey Shestopal</strong>, the owner — he walks your
+								project himself, start to finish, instead of handing it off to a rotating crew.{" "}
+								<Link href="/about" className="text-[#2D5A3D] font-bold hover:text-[#FFB800] underline underline-offset-2">
+									Learn more about Andrey →
+								</Link>
+							</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
 			{/* TESTIMONIALS */}
 			<section className="py-32 bg-[#1F2E2B] overflow-hidden">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8 mb-16">
@@ -874,7 +774,9 @@ export default function HomePageContent() {
 			{/* CTA STRIP — after Testimonials */}
 			<section className="py-16 bg-white border-y border-gray-100">
 				<div className="max-w-4xl mx-auto px-6 text-center space-y-6">
-					<p className="text-[#2D5A3D] font-black uppercase tracking-widest text-xs">27 Five-Star Reviews · Clark County, WA</p>
+					<Link href="/reviews" className="inline-block text-[#2D5A3D] font-black uppercase tracking-widest text-xs hover:text-[#FFB800] transition-colors">
+						Read Customer Reviews · Clark County, WA →
+					</Link>
 					<h2 className="text-3xl font-black text-[#1F2E2B] uppercase tracking-tighter">
 						Ready to Join Them?
 					</h2>
@@ -891,7 +793,7 @@ export default function HomePageContent() {
 					</div>
 					<p className="text-gray-400 text-sm flex items-center justify-center gap-2">
 						<span className="w-2 h-2 rounded-full bg-green-400 inline-block"></span>
-						Usually responds within 2 hours · Mon–Sat 8am–6pm
+						{REPLY_PROMISE} · {HOURS_SHORT}
 					</p>
 				</div>
 			</section>

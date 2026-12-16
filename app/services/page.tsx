@@ -107,21 +107,21 @@ export default function ServicesPage() {
 		{
 			id: "flooring",
 			icon: Square,
-			title: "LVP & Tile Floor Repairs",
-			cta: "Fix My Floors",
+			title: "LVP & Tile Flooring Installation",
+			cta: "Get My Flooring Estimate",
 			href: "/services/flooring",
 			image:
 				"https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?q=80&w=2000",
 			description:
-				"Floor repair and installation for LVP, tile, and hardwood — protecting your floors for the long term.",
+				"Flooring installation for LVP, tile, laminate, and hardwood — built to last throughout Clark County.",
 			longDesc:
-				"Floor damage doesn't always mean replacing the whole floor. We repair individual planks, fix squeaks, replace damaged tile, and install new flooring throughout Clark County. We also handle subfloor repair and wood rot — the work other contractors often skip.",
+				"We install LVP, laminate, tile, and hardwood flooring throughout Clark County, with subfloor prep and leveling included as part of the job when it's needed. Standalone subfloor repair without a flooring install isn't a service we offer.",
 			items: [
-				"Plank Replacement",
-				"Floor Squeak Repair",
-				"Threshold Install",
-				"Grout & Caulk Repair",
-				"LVP Floor Setup",
+				"LVP & Laminate Install",
+				"Tile & Grout Install",
+				"Hardwood Install",
+				"Threshold & Transition Install",
+				"Subfloor Prep & Leveling",
 				"New Baseboard Trim",
 			],
 		},
@@ -523,7 +523,7 @@ export default function ServicesPage() {
 						{[
 							{
 								q: "What home repair services does Norbilt offer?",
-								a: "We offer finish carpentry, drywall repair, kitchen and bath updates, flooring repair, door and window services, lighting and fixture installation, and general handyman services. All work is performed by a licensed Washington State general contractor.",
+								a: "We offer finish carpentry, drywall repair, kitchen and bath updates, flooring installation, door and window services, lighting and fixture installation, and general handyman services. All work is performed by a licensed Washington State general contractor.",
 							},
 							{
 								q: "Do you serve areas outside Vancouver, WA?",

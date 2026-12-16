@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { servicesData } from "../data";
 import Link from "next/link";
+import LeadFormSection from "@/app/components/LeadFormSection";
 import {
 	MapPin,
 	ArrowRight,
@@ -504,6 +505,8 @@ export default function CityLandingClient({ city, citySlug }: any) {
 					</div>
 				</div>
 			</section>
+
+			<LeadFormSection city={city.name} />
 		</div>
 	);
 }

@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 export const metadata = {
 	title: "Handyman Services Vancouver WA | Norbilt",
@@ -702,6 +703,8 @@ export default function HandymanPage() {
 					<span>WASHOUGAL</span>
 				</div>
 			</section>
+
+			<LeadFormSection service="Handyman Service" />
 		</div>
 		</>
 	);

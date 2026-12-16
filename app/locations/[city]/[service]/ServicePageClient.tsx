@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { locationsData } from "../../data";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 const iconMap: Record<string, any> = {
 	"handyman": HardHat,
@@ -437,6 +438,8 @@ export default function ServicePageClient({
 					</div>
 				</div>
 			</section>
+
+			<LeadFormSection service={service.title} city={city.name} />
 		</div>
 	);
 }

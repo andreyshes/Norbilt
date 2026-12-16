@@ -1,7 +1,6 @@
 "use client";
 
-import { useState, useRef } from "react";
-import { useRouter } from "next/navigation";
+import { useState } from "react";
 import { motion } from "framer-motion";
 import {
 	Phone,
@@ -10,12 +9,17 @@ import {
 	Clock,
 	CheckCircle2,
 	Shield,
-	ArrowRight,
 	Star,
 	CalendarCheck,
 	Calendar,
+	Facebook,
+	House,
+	Users,
+	MessageSquare,
 } from "lucide-react";
 import dynamic from "next/dynamic";
+import LeadForm from "@/app/components/LeadForm";
+import { REPLY_PROMISE, REPLY_PROMISE_SHORT, HOURS_FULL, HOURS_CLOSED, SOCIAL_LINKS } from "@/lib/site";
 
 const CalendlyEmbed = dynamic(() => import("@/app/components/CalendlyEmbed"), {
 	ssr: false,
@@ -25,28 +29,6 @@ const CalendlyEmbed = dynamic(() => import("@/app/components/CalendlyEmbed"), {
 		</div>
 	),
 });
-
-import { Input } from "@/app/components/ui/input";
-import { Textarea } from "@/app/components/ui/textarea";
-import { Button } from "@/app/components/ui/button";
-import { Label } from "@/app/components/ui/label";
-import {
-	Select,
-	SelectContent,
-	SelectItem,
-	SelectTrigger,
-	SelectValue,
-} from "@/app/components/ui/select";
-
-type FormData = {
-	name: string;
-	email: string;
-	phone: string;
-	projectType: string;
-	city: string;
-	details: string;
-	honeypot: string;
-};
 
 const contactItems = [
 	{
@@ -69,74 +51,20 @@ const contactItems = [
 	{
 		icon: Clock,
 		label: "Average Response",
-		value: "Within 24 business hours",
+		value: REPLY_PROMISE_SHORT,
 	},
 ];
 
+const socialIconLinks = [
+	{ name: "Facebook", href: SOCIAL_LINKS.facebook, icon: Facebook },
+	{ name: "Houzz", href: SOCIAL_LINKS.houzz, icon: House },
+	{ name: "Nextdoor", href: SOCIAL_LINKS.nextdoor, icon: Users },
+	{ name: "Yelp", href: SOCIAL_LINKS.yelp, icon: MessageSquare },
+	{ name: "Google Reviews", href: SOCIAL_LINKS.googleReviews, icon: Star },
+];
+
 export default function ContactPage() {
-	const router = useRouter();
 	const [activeTab, setActiveTab] = useState<"form" | "calendly">("form");
-	const loadedAt = useRef<number>(Date.now());
-
-	const [formData, setFormData] = useState<FormData>({
-		name: "",
-		email: "",
-		phone: "",
-		projectType: "",
-		city: "",
-		details: "",
-		honeypot: "",
-	});
-
-	const [isSubmitting, setIsSubmitting] = useState(false);
-
-	const handleSubmit = async (e: React.FormEvent) => {
-		e.preventDefault();
-		setIsSubmitting(true);
-		try {
-			const res = await fetch("/api/contact", {
-				method: "POST",
-				headers: { "Content-Type": "application/json" },
-				body: JSON.stringify({ ...formData, loadedAt: loadedAt.current }),
-			});
-			if (res.ok) {
-				// Fire GA4 lead event immediately before redirect
-				if (typeof window !== "undefined" && (window as any).gtag) {
-					(window as any).gtag("event", "generate_lead", {
-						event_category: "contact",
-						event_label: formData.projectType || "general",
-						value: 1,
-					});
-					(window as any).gtag("event", "conversion", {
-						send_to: "AW-17966936255/ZWrACLjd3PwbEL_hpvdC",
-					});
-				}
-				router.push("/thank-you");
-			} else {
-				alert("Something went wrong. Please try again.");
-			}
-		} catch {
-			alert("Network error. Please try again.");
-		} finally {
-			setIsSubmitting(false);
-		}
-	};
-
-	const projectTypes = [
-		"Finish Carpentry & Trim",
-		"Drywall & Wall Repairs",
-		"Kitchen Remodel",
-		"Bathroom Remodel",
-		"Kitchen/Bath Refresh",
-		"Interior Door Install",
-		"Exterior Door / Window",
-		"Flooring Install or Repair",
-		"Fixture & Lighting Upgrades",
-		"Handyman / General Repairs",
-		"Exterior Repairs",
-		"Full Punch List",
-		"Other",
-	];
 
 	return (
 		<div className="overflow-hidden bg-[#FDFCFB]">
@@ -168,7 +96,7 @@ export default function ContactPage() {
 						</p>
 						<p className="text-[#A7C4B5] text-sm font-medium flex items-center gap-2">
 							<span className="w-2 h-2 rounded-full bg-green-400 inline-block"></span>
-							Usually responds within 2 hours · Mon–Sat 8am–6pm
+							{REPLY_PROMISE} · {HOURS_FULL} · {HOURS_CLOSED}
 						</p>
 					</div>
 				</div>
@@ -243,24 +171,21 @@ export default function ContactPage() {
 							</div>
 						</div>
 
-						{/* TESTIMONIAL SNIPPET */}
-						<div className="p-8 bg-[#F8F6F3] rounded-3xl border-l-8 border-[#FFB800]">
-							<div className="flex gap-1 mb-4">
-								{[...Array(5)].map((_, i) => (
-									<Star
-										key={i}
-										className="w-4 h-4 fill-[#FFB800] text-[#FFB800]"
-									/>
-								))}
+						{/* REVIEWS LINK */}
+						<a
+							href={SOCIAL_LINKS.googleReviews}
+							target="_blank"
+							rel="noopener noreferrer"
+							className="flex items-center gap-4 p-8 bg-[#F8F6F3] rounded-3xl border-l-8 border-[#FFB800] hover:bg-[#F0ECE5] transition-colors group"
+						>
+							<Star className="w-8 h-8 text-[#FFB800] shrink-0" />
+							<div>
+								<p className="text-[#1F2E2B] font-black">Read our reviews on Google</p>
+								<p className="text-xs font-bold text-gray-400 group-hover:text-[#2D5A3D] transition-colors">
+									See what Clark County homeowners say →
+								</p>
 							</div>
-							<p className="text-[#1F2E2B] font-bold italic mb-4">
-								"Norbilt was professional, on time, and the finish work on our
-								trim exceeded our expectations."
-							</p>
-							<p className="text-xs font-black uppercase tracking-widest text-gray-400">
-								— Sarah J., Camas WA
-							</p>
-						</div>
+						</a>
 
 						<div className="bg-[#1F2E2B] rounded-3xl p-8 text-white border-b-8 border-[#FFB800]">
 							<div className="flex items-center gap-3 mb-6">
@@ -284,6 +209,27 @@ export default function ContactPage() {
 									</li>
 								))}
 							</ul>
+						</div>
+
+						{/* HOURS + SOCIAL */}
+						<div>
+							<p className="text-xs font-black uppercase tracking-widest text-gray-400 mb-2">Hours</p>
+							<p className="text-[#1F2E2B] font-bold">{HOURS_FULL}</p>
+							<p className="text-gray-400 text-sm font-medium">{HOURS_CLOSED}</p>
+							<div className="flex items-center gap-3 mt-5">
+								{socialIconLinks.map(({ name, href, icon: Icon }) => (
+									<a
+										key={name}
+										href={href}
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label={`Norbilt on ${name}`}
+										className="w-10 h-10 flex items-center justify-center bg-[#F8F6F3] rounded-lg text-gray-500 hover:bg-[#FFB800]/15 hover:text-[#1F2E2B] transition-colors"
+									>
+										<Icon className="w-4 h-4" />
+									</a>
+								))}
+							</div>
 						</div>
 					</div>
 
@@ -316,143 +262,7 @@ export default function ContactPage() {
 							{activeTab === "calendly" ? (
 								<CalendlyEmbed />
 							) : (
-								<form onSubmit={handleSubmit} className="space-y-8">
-									{/* Row 1: Name + Email */}
-									<div className="grid md:grid-cols-2 gap-8">
-										<div className="space-y-3">
-											<Label className="text-xs font-black uppercase tracking-widest text-gray-500">
-												Full Name *
-											</Label>
-											<Input
-												required
-												className="h-14 rounded-xl"
-												value={formData.name}
-												onChange={(e) =>
-													setFormData({ ...formData, name: e.target.value })
-												}
-											/>
-										</div>
-										<div className="space-y-3">
-											<Label className="text-xs font-black uppercase tracking-widest text-gray-500">
-												Email Address *
-											</Label>
-											<Input
-												required
-												type="email"
-												placeholder="you@example.com"
-												className="h-14 rounded-xl"
-												value={formData.email}
-												onChange={(e) =>
-													setFormData({ ...formData, email: e.target.value })
-												}
-											/>
-										</div>
-									</div>
-
-									{/* Row 2: Phone + City */}
-									<div className="grid md:grid-cols-2 gap-8">
-										<div className="space-y-3">
-											<Label className="text-xs font-black uppercase tracking-widest text-gray-500">
-												Phone Number *
-											</Label>
-											<Input
-												required
-												placeholder="(360) 000-0000"
-												className="h-14 rounded-xl"
-												value={formData.phone}
-												onChange={(e) =>
-													setFormData({ ...formData, phone: e.target.value })
-												}
-											/>
-										</div>
-										<div className="space-y-3">
-											<Label className="text-xs font-black uppercase tracking-widest text-gray-500">
-												Project Location (City) *
-											</Label>
-											<Input
-												required
-												placeholder="e.g. Vancouver"
-												className="h-14 rounded-xl"
-												value={formData.city}
-												onChange={(e) =>
-													setFormData({ ...formData, city: e.target.value })
-												}
-											/>
-										</div>
-									</div>
-
-									{/* Row 3: Project Type */}
-									<div className="space-y-3">
-										<Label className="text-xs font-black uppercase tracking-widest text-gray-500">
-											Project Type *
-										</Label>
-										<Select
-											value={formData.projectType}
-											onValueChange={(v) =>
-												setFormData({ ...formData, projectType: v })
-											}
-										>
-											<SelectTrigger className="h-14 rounded-xl">
-												<SelectValue placeholder="Select service" />
-											</SelectTrigger>
-											<SelectContent className="bg-white">
-												{projectTypes.map((t) => (
-													<SelectItem
-														key={t}
-														value={t}
-														className="font-bold py-3 uppercase text-[10px] tracking-widest"
-													>
-														{t}
-													</SelectItem>
-												))}
-											</SelectContent>
-										</Select>
-									</div>
-
-									{/* Row 4: Details */}
-									<div className="space-y-3">
-										<Label className="text-xs font-black uppercase tracking-widest text-gray-500">
-											Project Details *
-										</Label>
-										<Textarea
-											required
-											placeholder="Describe what you need fixed or built..."
-											className="min-h-48 rounded-2xl"
-											value={formData.details}
-											onChange={(e) =>
-												setFormData({ ...formData, details: e.target.value })
-											}
-										/>
-									</div>
-
-									{/* Honeypot — hidden from real users, bots fill it */}
-									<div style={{ position: "absolute", left: "-9999px", opacity: 0, height: 0, overflow: "hidden" }} aria-hidden="true">
-										<label htmlFor="website_url">Website</label>
-										<input
-											id="website_url"
-											type="text"
-											name="website_url"
-											value={formData.honeypot}
-											onChange={(e) => setFormData({ ...formData, honeypot: e.target.value })}
-											tabIndex={-1}
-											autoComplete="off"
-										/>
-									</div>
-
-									<Button
-										type="submit"
-										disabled={isSubmitting}
-										className="w-full h-16 bg-[#1F2E2B] hover:bg-[#2D5A3D] text-[#FFB800] font-black uppercase tracking-widest rounded-2xl shadow-xl flex items-center justify-center gap-3 transition-all"
-									>
-										{isSubmitting ? (
-											"Processing..."
-										) : (
-											<>
-												Send Request <ArrowRight className="w-5 h-5" />
-											</>
-										)}
-									</Button>
-								</form>
+								<LeadForm variant="plain" pageContext="Contact Page" />
 							)}
 						</motion.div>
 					</div>

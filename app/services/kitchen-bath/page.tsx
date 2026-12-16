@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 const serviceTypes = [
 	{
@@ -609,6 +610,8 @@ export default function KitchenBathPage() {
 					</div>
 				</div>
 			</section>
+
+			<LeadFormSection service="Kitchen & Bath Remodel" />
 		</div>
 		</>
 	);

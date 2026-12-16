@@ -9,11 +9,13 @@ interface Stat {
 	prefix?: string;
 	label: string;
 	isDecimal?: boolean;
+	/** Renders a static value instead of counting up — for non-numeric stats like "1-Year". */
+	staticValue?: string;
 }
 
 const stats: Stat[] = [
 	{ end: 250, suffix: "+", label: "Projects Completed" },
-	{ end: 5, suffix: ".0", label: "Star Rating", isDecimal: true },
+	{ end: 1, suffix: "", label: "Warranty", staticValue: "1-Year" },
 	{ end: 13, suffix: "", label: "Cities Served" },
 	{ end: 100, suffix: "%", label: "Licensed" },
 ];
@@ -60,7 +62,7 @@ export default function StatsBar() {
 					{stats.map((stat) => (
 						<div key={stat.label} className="text-center space-y-2 px-4">
 							<p className="text-5xl md:text-6xl font-black text-[#FFB800] tabular-nums">
-								<CountUp {...stat} inView={inView} />
+								{stat.staticValue ? stat.staticValue : <CountUp {...stat} inView={inView} />}
 							</p>
 							<p className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
 								{stat.label}

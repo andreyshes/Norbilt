@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 const scopeRows = [
 	{
@@ -31,7 +32,7 @@ const scopeRows = [
 	},
 	{
 		scope: "Flooring",
-		description: "LVP, engineered hardwood, and tile installation; subfloor repair and transitions",
+		description: "LVP, engineered hardwood, and tile installation; subfloor prep and transitions",
 		examples: "LVP install, hardwood, tile floors, baseboard renail",
 	},
 	{
@@ -715,6 +716,8 @@ export default function GeneralContractorPage() {
 						</div>
 					</div>
 				</section>
+
+				<LeadFormSection service="General Contractor Project" />
 			</div>
 		</>
 	);

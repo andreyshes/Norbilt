@@ -11,6 +11,7 @@ import {
 	FileText,
 	ShieldCheck,
 } from "lucide-react";
+import { REPLY_PROMISE } from "@/lib/site";
 
 export default function ThankYouPage() {
 	useEffect(() => {
@@ -29,7 +30,7 @@ export default function ThankYouPage() {
 		{
 			icon: Phone,
 			title: "Initial Outreach",
-			desc: "We will contact you via phone or email within 1 business day to discuss the scope.",
+			desc: `${REPLY_PROMISE} to discuss the scope.`,
 		},
 		{
 			icon: FileText,

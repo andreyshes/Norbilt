@@ -18,6 +18,7 @@ import {
 
 import SectionHeader from "@/app/components/SectionHeader";
 import { Metadata } from "next";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 export const metadata: Metadata = {
 	title: "Finish Carpentry Vancouver WA | Norbilt",
@@ -450,6 +451,8 @@ export default function FinishCarpentryPage() {
 					<span>FELIDA</span>
 				</div>
 			</section>
+
+			<LeadFormSection service="Finish Carpentry" />
 		</div>
 		</>
 	);

@@ -128,7 +128,7 @@ export default function ChatWidget() {
 		<>
 			{/* CHAT PANEL */}
 			{open && (
-				<div className="fixed bottom-24 right-4 sm:right-6 z-50 w-[calc(100vw-2rem)] sm:w-[400px] max-h-[600px] flex flex-col rounded-2xl shadow-2xl overflow-hidden border border-[#E8E4DE]">
+				<div className="fixed bottom-40 sm:bottom-24 right-4 sm:right-6 z-50 w-[calc(100vw-2rem)] sm:w-[400px] max-h-[600px] flex flex-col rounded-2xl shadow-2xl overflow-hidden border border-[#E8E4DE]">
 					{/* Header */}
 					<div className="bg-[#1F2E2B] px-5 py-4 flex items-center justify-between shrink-0">
 						<div className="flex items-center gap-3">
@@ -214,7 +214,8 @@ export default function ChatWidget() {
 			{/* FAB */}
 			<button
 				onClick={() => setOpen((v) => !v)}
-				className="fixed bottom-6 right-4 sm:right-6 z-50 w-14 h-14 rounded-full bg-[#1F2E2B] shadow-2xl flex items-center justify-center hover:scale-110 transition-transform border-2 border-[#FFB800]"
+				// bottom-24 on mobile clears the sticky Call/Text bar (StickyMobileCTA); desktop has no sticky bar so it sits lower.
+				className="fixed bottom-24 sm:bottom-6 right-4 sm:right-6 z-50 w-14 h-14 rounded-full bg-[#1F2E2B] shadow-2xl flex items-center justify-center hover:scale-110 transition-transform border-2 border-[#FFB800]"
 				aria-label="Chat with Norbilt"
 			>
 				{open ? (

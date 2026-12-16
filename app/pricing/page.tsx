@@ -88,7 +88,7 @@ const services = [
 		icon: Construction,
 		name: "Flooring",
 		href: "/services/flooring",
-		description: "LVP, hardwood, tile, and subfloor repairs.",
+		description: "LVP, hardwood, tile installation, and subfloor prep.",
 		items: [
 			{ task: "Subfloor patch / repair", range: "$300 – $800" },
 			{ task: "LVP / hardwood install (per sq ft)", range: "$4 – $8 installed" },

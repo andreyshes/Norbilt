@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 export default function LightingFixturesPage() {
 	const commonRequests = [
@@ -359,6 +360,8 @@ export default function LightingFixturesPage() {
 					<span>FELIDA</span>
 				</div>
 			</section>
+
+			<LeadFormSection service="Lighting & Fixture Installation" />
 		</div>
 		</>
 	);

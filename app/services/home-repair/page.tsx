@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 export const metadata = {
 	title: "Home Repair Vancouver WA | Licensed | Norbilt",
@@ -584,6 +585,8 @@ export default function HomeRepairPage() {
 					<span>HAZEL DELL</span>
 				</div>
 			</section>
+
+			<LeadFormSection service="Home Repair" />
 		</div>
 		</>
 	);

@@ -12,13 +12,14 @@ import {
 	Home,
 	Star,
 } from "lucide-react";
+import { REPLY_PROMISE } from "@/lib/site";
 
 const beforePromises = [
 	{
 		num: "1",
 		icon: Phone,
 		title: "We answer.",
-		body: "You'll hear back within one business day of reaching out, by phone or text. If we're ever running late to an appointment, you'll get a text before the start time, not after.",
+		body: `${REPLY_PROMISE}, by phone or text. If we're ever running late to an appointment, you'll get a text before the start time, not after.`,
 	},
 	{
 		num: "2",

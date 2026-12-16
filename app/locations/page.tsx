@@ -124,7 +124,7 @@ export default function LocationsIndexPage() {
 					name: "Mill Plain, WA",
 					href: "/locations/mill-plain",
 					description:
-						"General contractor for Mill Plain homes. We do custom trim, flooring repair, and interior updates for every room.",
+						"General contractor for Mill Plain homes. We do custom trim, flooring installation, and interior updates for every room.",
 					tags: ["Local Service"],
 					primary: false,
 				},

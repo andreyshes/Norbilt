@@ -1,6 +1,15 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Mail, MapPin, MessageSquare } from "lucide-react";
+import { Phone, Mail, MapPin, MessageSquare, Facebook, House, Users, Star } from "lucide-react";
+import { COMPANY_DESCRIPTION, HOURS_FOOTER, SOCIAL_LINKS } from "@/lib/site";
+
+const socialIconLinks = [
+	{ name: "Facebook", href: SOCIAL_LINKS.facebook, icon: Facebook },
+	{ name: "Houzz", href: SOCIAL_LINKS.houzz, icon: House },
+	{ name: "Nextdoor", href: SOCIAL_LINKS.nextdoor, icon: Users },
+	{ name: "Yelp", href: SOCIAL_LINKS.yelp, icon: MessageSquare },
+	{ name: "Google Reviews", href: SOCIAL_LINKS.googleReviews, icon: Star },
+];
 
 export default function Footer() {
 	const currentYear = new Date().getFullYear();
@@ -25,8 +34,7 @@ export default function Footer() {
 						</div>
 
 						<p className="text-[#F8F6F3]/70 text-sm leading-relaxed mb-6">
-							Expert home repairs and quality service for local owners. We treat
-							your house with care and respect.
+							{COMPANY_DESCRIPTION}
 						</p>
 
 						<div className="flex items-center gap-2 text-sm flex-wrap">
@@ -43,6 +51,22 @@ export default function Footer() {
 						<div className="mt-4 space-y-1">
 							<p className="text-[#F8F6F3]/50 text-[11px]">WA Lic. <span className="text-[#F8F6F3]/80 font-bold">NORBI**741CS</span></p>
 							<p className="text-[#F8F6F3]/50 text-[11px]">$1,000,000 Liability Insurance</p>
+							<p className="text-[#F8F6F3]/50 text-[11px]">{HOURS_FOOTER}</p>
+						</div>
+
+						<div className="flex items-center gap-3 mt-5">
+							{socialIconLinks.map(({ name, href, icon: Icon }) => (
+								<a
+									key={name}
+									href={href}
+									target="_blank"
+									rel="noopener noreferrer"
+									aria-label={`Norbilt on ${name}`}
+									className="w-9 h-9 flex items-center justify-center bg-[#4A7C59]/20 rounded-lg text-[#A7C4B5] hover:bg-[#FFB800]/20 hover:text-[#FFB800] transition-colors"
+								>
+									<Icon className="w-4 h-4" />
+								</a>
+							))}
 						</div>
 					</div>
 
@@ -59,6 +83,7 @@ export default function Footer() {
 								{ name: "Locations", href: "/locations" },
 								{ name: "Reviews", href: "/reviews" },
 								{ name: "Remodel Promise", href: "/remodel-promise" },
+								{ name: "Warranty", href: "/warranty" },
 								{ name: "Blog", href: "/blog" },
 								{ name: "FAQ", href: "/faq" },
 								{ name: "Pricing", href: "/pricing" },

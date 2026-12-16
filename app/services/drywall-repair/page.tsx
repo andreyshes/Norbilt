@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 const serviceTypes = [
 	{
@@ -574,6 +575,8 @@ export default function DrywallRepairPage() {
 					</div>
 				</div>
 			</section>
+
+			<LeadFormSection service="Drywall Repair" />
 		</div>
 		</>
 	);

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import LeadFormSection from "@/app/components/LeadFormSection";
 import {
 	ArrowRight,
 	Phone,
@@ -279,7 +280,7 @@ export default function HomeRenovationPage() {
 							{[
 								{
 									title: "Flooring",
-									desc: "LVP, engineered hardwood, tile, and carpet replacement throughout the home — with subfloor repair, transitions, and baseboard reinstall included.",
+									desc: "LVP, engineered hardwood, tile, and carpet replacement throughout the home — with subfloor prep, transitions, and baseboard reinstall included.",
 									link: "/services/flooring",
 								},
 								{
@@ -461,6 +462,8 @@ export default function HomeRenovationPage() {
 					</div>
 				</section>
 
+
+				<LeadFormSection service="Home Renovation" />
 			</div>
 		</>
 	);

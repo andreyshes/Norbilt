@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 export default function DoorWindowPage() {
 	const services = [
@@ -371,6 +372,8 @@ export default function DoorWindowPage() {
 					<span>WASHOUGAL</span>
 				</div>
 			</section>
+
+			<LeadFormSection service="Door & Window Installation" />
 		</div>
 		</>
 	);

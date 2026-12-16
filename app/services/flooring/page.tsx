@@ -15,11 +15,12 @@ import {
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 const faqs = [
 	{
 		q: "How much does flooring installation cost in Vancouver WA?",
-		a: "Based on 2026 Clark County rates: LVP installation runs $4.75–$7 per sq ft installed, engineered hardwood $7–$10, tile $9.25–$14, laminate $3.50–$6, and subfloor repair $230–$800+ depending on damage area. We provide a free written estimate before any work starts.",
+		a: "Based on 2026 Clark County rates: LVP installation runs $4.75–$7 per sq ft installed, engineered hardwood $7–$10, tile $9.25–$14, laminate $3.50–$6, and subfloor prep or leveling runs $300–$800 when the job needs it. We provide a free written estimate before any work starts.",
 	},
 	{
 		q: "Do you prep or level the subfloor before installing?",
@@ -54,13 +55,13 @@ const faqs = [
 export default function FlooringPage() {
 	const services = [
 		{
-			title: "Plank & Tile Restoration",
-			desc: "Replacing individual damaged LVP, laminate, or hardwood planks and securing loose flooring to restore a seamless surface.",
+			title: "LVP, Laminate & Hardwood Install",
+			desc: "Precise plank and tile installation with tight, consistent seams for a clean, seamless surface.",
 			icon: Hammer,
 		},
 		{
-			title: "Tile & Grout Specialist",
-			desc: "Repairing cracked tiles and refreshing compromised grout lines for a durable, water-tight finish.",
+			title: "Tile & Grout Install",
+			desc: "Full tile installation with clean, consistent grout lines for a durable, water-tight finish.",
 			icon: Zap,
 		},
 		{
@@ -69,18 +70,18 @@ export default function FlooringPage() {
 			icon: Ruler,
 		},
 		{
-			title: "Subfloor & Squeak Repair",
-			desc: "Eliminating floor noise at the source by securing subfloors and addressing joist movement.",
+			title: "Subfloor Prep & Leveling",
+			desc: "Leveling and securing the subfloor as part of the installation so the new floor sits flat and quiet.",
 			icon: Home,
 		},
 		{
-			title: "Moisture Mitigation",
-			desc: "Identifying and repairing areas affected by minor leaks before they compromise your entire floor system.",
+			title: "Moisture Testing & Mitigation",
+			desc: "Moisture-testing concrete slabs and applying a mitigation product before installation when readings are out of spec.",
 			icon: Droplets,
 		},
 		{
 			title: "Trim & Baseboard Finish",
-			desc: "Completing every floor repair with new baseboards or shoe moulding for a cohesive, professional look.",
+			desc: "Finishing every install with new baseboards or shoe moulding for a cohesive, professional look.",
 			icon: Shield,
 		},
 	];
@@ -113,7 +114,7 @@ export default function FlooringPage() {
 								"name": "Flooring Installation in Vancouver WA",
 								"provider": { "@id": "https://www.norbilt.com/#business" },
 								"areaServed": "Clark County, WA",
-								"description": "LVP, hardwood, and tile flooring installation, transitions, baseboard renail, and minor repairs throughout Clark County WA. Single-room updates to full main-floor installs.",
+								"description": "LVP, hardwood, and tile flooring installation, transitions, baseboard renail, and subfloor prep throughout Clark County WA. Single-room updates to full main-floor installs.",
 								"serviceType": "Flooring Installation",
 								"url": "https://www.norbilt.com/services/flooring",
 							},
@@ -135,7 +136,7 @@ export default function FlooringPage() {
 				<div className="absolute inset-0 z-0">
 					<Image
 						src="https://images.unsplash.com/photo-1624574470112-46944be68409?w=1600&q=80"
-						alt="Professional flooring repair and installation in Vancouver WA"
+						alt="Professional flooring installation in Vancouver WA"
 						fill
 						priority
 						sizes="100vw"
@@ -148,19 +149,19 @@ export default function FlooringPage() {
 					<div className="max-w-4xl space-y-6">
 						<div className="flex items-center gap-3 animate-fade-in-up">
 							<span className="px-4 py-1 bg-[#FFB800] text-black text-xs font-black uppercase tracking-widest rounded">
-								Flooring Restoration
+								Flooring Installation
 							</span>
 						</div>
 
 						<h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-white leading-[0.95] tracking-tighter uppercase animate-fade-in-left animate-delay-100">
-							Repair Your <br />
-							<span className="text-[#FFB800]">Existing Floors</span>
+							New Floors, <br />
+							<span className="text-[#FFB800]">Installed Right</span>
 						</h1>
 
 						<p className="text-xl text-white/90 leading-relaxed max-w-2xl font-medium border-l-4 border-[#FFB800] pl-6 animate-fade-in-up animate-delay-200">
-							Don’t replace an entire floor because of one damaged area. We
-							specialize in precise repairs and custom transitions for hardwood,
-							LVP, and tile throughout Clark County.
+							LVP, laminate, tile, and hardwood installation with clean
+							transitions and subfloor prep included when the job needs it —
+							throughout Clark County.
 						</p>
 
 						<div className="pt-4 animate-fade-in-up animate-delay-300">
@@ -168,12 +169,12 @@ export default function FlooringPage() {
 								href="/contact"
 								className="inline-flex items-center gap-3 px-10 py-5 bg-[#FFB800] text-black font-black uppercase tracking-widest rounded-xl hover:scale-105 transition-all shadow-2xl"
 							>
-								Fix My Floors
+								Get My Flooring Estimate
 								<ArrowRight className="w-5 h-5" />
 							</Link>
 						</div>
 						<p className="text-white/60 text-sm font-bold mt-3">
-							Need it fixed this week? Call {" "}<a href="tel:+13602169920" className="text-[#FFB800] font-bold hover:underline">(360) 216-9920</a>
+							Need an estimate this week? Call {" "}<a href="tel:+13602169920" className="text-[#FFB800] font-bold hover:underline">(360) 216-9920</a>
 						</p>
 					</div>
 				</div>
@@ -207,7 +208,7 @@ export default function FlooringPage() {
 					<div className="flex items-center gap-3">
 						<ShieldCheck className="text-[#FFB800] w-5 h-5" />
 						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Precision Seamless Patching
+							Precision Installation
 						</span>
 					</div>
 				</div>
@@ -224,18 +225,18 @@ export default function FlooringPage() {
 							</h2>
 
 							<p className="text-gray-600 text-lg font-medium leading-relaxed">
-								Damaged flooring is more than cosmetic—it’s a safety hazard and
-								an entry point for moisture. We focus on targeted repairs that
-								blend perfectly with your existing floor, solving the issue
-								correctly without the high cost of unnecessary replacement.
+								A new floor is only as good as what's underneath it. We check
+								the subfloor for dips, soft spots, and squeaks at the estimate,
+								and include leveling or prep in the install when the job needs
+								it — we never lay flooring over a problem.
 							</p>
 
 							<div className="grid sm:grid-cols-2 gap-4">
 								{[
-									"Gapped Plank Correction",
-									"Squeak & Subfloor Repair",
+									"Precision Plank Fit",
+									"Subfloor Prep & Leveling",
 									"Transition Installation",
-									"Tile/Grout Refresh",
+									"Tile & Grout Install",
 								].map((item) => (
 									<div key={item} className="flex items-center gap-2">
 										<CheckCircle2 className="text-[#FFB800] w-5 h-5" />
@@ -268,8 +269,8 @@ export default function FlooringPage() {
 											Visual Continuity
 										</span>
 										<p className="text-[#A7C4B5] text-sm font-medium">
-											Expert board-matching and trim integration to make your
-											repairs virtually invisible.
+											Expert board-matching and trim integration for a clean,
+											continuous look across every room.
 										</p>
 									</div>
 								</div>
@@ -316,7 +317,7 @@ export default function FlooringPage() {
 					<div className="text-center mb-16">
 						<span className="text-xs font-black uppercase tracking-widest text-[#2D5A3D]">FAQ</span>
 						<h2 className="text-4xl md:text-5xl font-black text-[#1F2E2B] uppercase tracking-tighter mt-2">Flooring FAQ</h2>
-						<p className="text-gray-500 mt-4">Common questions about flooring repair and installation in Vancouver WA.</p>
+						<p className="text-gray-500 mt-4">Common questions about flooring installation in Vancouver WA.</p>
 					</div>
 					<div className="space-y-6">
 						{faqs.map((item, i) => (
@@ -456,6 +457,8 @@ export default function FlooringPage() {
 					<span>FELIDA</span>
 				</div>
 			</section>
+
+			<LeadFormSection service="Flooring Installation" />
 		</div>
 		</>
 	);

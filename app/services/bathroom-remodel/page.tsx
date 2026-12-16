@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
+import LeadFormSection from "@/app/components/LeadFormSection";
 
 const costRows = [
 	{
@@ -795,6 +796,8 @@ export default function BathroomRemodelPage() {
 						</div>
 					</div>
 				</section>
+
+				<LeadFormSection service="Bathroom Remodel" />
 			</div>
 		</>
 	);

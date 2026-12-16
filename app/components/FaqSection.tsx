@@ -29,7 +29,7 @@ const faqs = [
 	{
 		question: "What types of projects do you specialize in?",
 		answer:
-			"We specialize in interior work including finish carpentry, drywall repair, kitchen and bathroom updates, door and window installation, flooring repairs, and general handyman services.",
+			"We specialize in interior work including finish carpentry, drywall repair, kitchen and bathroom updates, door and window installation, flooring installation, and general handyman services.",
 	},
 	{
 		question: "Do you clean up after the project?",

@@ -54,6 +54,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 			changeFrequency: "monthly",
 			priority: 0.8,
 		},
+		{
+			url: `${baseUrl}/warranty`,
+			lastModified: new Date("2026-12-16"),
+			changeFrequency: "monthly",
+			priority: 0.7,
+		},
 	];
 
 	// 2. Add Dynamic Location Landing Pages + all city+service combos

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import LeadFormSection from "@/app/components/LeadFormSection";
 import {
 	ArrowRight,
 	Phone,
@@ -316,6 +317,8 @@ export default function FenceRepairPage() {
 					</div>
 				</section>
 
+
+				<LeadFormSection service="Fence Repair" />
 			</div>
 		</>
 	);

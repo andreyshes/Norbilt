@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import LeadFormSection from "@/app/components/LeadFormSection";
 import {
 	ArrowRight,
 	Phone,
@@ -317,6 +318,8 @@ export default function GrabBarInstallationPage() {
 					</div>
 				</section>
 
+
+				<LeadFormSection service="Grab Bar Installation" />
 			</div>
 		</>
 	);

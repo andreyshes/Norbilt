@@ -109,8 +109,7 @@ export default function RootLayout({
 										"commercial building maintenance",
 									],
 									"openingHoursSpecification": [
-										{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
-										{ "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "16:00" },
+										{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "17:00" },
 									],
 									"priceRange": "$$",
 									"paymentAccepted": "Cash, Check, Credit Card, Venmo, Zelle",

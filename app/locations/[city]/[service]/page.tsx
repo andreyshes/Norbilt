@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: any): Promise<Metadata> {
 		"drywall-repair": `Expert drywall repair in ${cityName}, WA. Hole patching, texture matching & water damage repair. Free written estimate.`,
 		"finish-carpentry": `Licensed finish carpentry in ${cityName}, WA. Baseboards, crown molding, wainscoting & trim. Free written estimate.`,
 		"kitchen-bath": `Licensed kitchen & bathroom remodeling in ${cityName}, WA. Full remodels, tub-to-shower conversions, tile & vanity. Free written estimate.`,
-		"flooring": `Flooring repair & installation in ${cityName}, WA. LVP, tile, hardwood & subfloor repair. Licensed contractor. Free estimate.`,
+		"flooring": `Flooring installation in ${cityName}, WA. LVP, tile, hardwood & laminate, with subfloor prep included. Licensed contractor. Free estimate.`,
 		"door-window": `Door & window repair in ${cityName}, WA. Installs, weatherstripping, sticking doors & hardware. Licensed. Free estimate.`,
 		"bathroom-remodel": `Licensed bathroom remodeling in ${cityName}, WA. Full gut remodels, tub-to-shower conversions, vanity & tile. Free written estimate.`,
 		"kitchen-remodel": `Licensed kitchen remodeling in ${cityName}, WA. Full remodels, cabinet replacement, countertops & backsplash. Free written estimate.`,
