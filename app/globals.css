@@ -36,6 +36,21 @@
 
 		--muted: 210 16% 93%;
 		--muted-foreground: 210 10% 45%;
+
+		/*
+		 * Real fixed-header height (utility bar + main bar), kept in sync by
+		 * Navigation.tsx via ResizeObserver. These are first-paint fallbacks
+		 * (before JS measures) so nothing can render under the header even on
+		 * the very first frame: mobile/tablet never show the utility bar
+		 * (main bar only), desktop unscrolled shows both.
+		 */
+		--header-h: 96px;
+	}
+
+	@media (min-width: 1024px) {
+		:root {
+			--header-h: 128px;
+		}
 	}
 
 	body {

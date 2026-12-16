@@ -13,9 +13,8 @@ import {
 	Wrench,
 	Building2,
 	MapPin,
-	Facebook,
-	Star,
 } from "lucide-react";
+import { siFacebook, siHouzz, siNextdoor, siYelp } from "simple-icons";
 import { motion, AnimatePresence } from "framer-motion";
 import {
 	PHONE_DISPLAY,
@@ -26,6 +25,14 @@ import {
 	SOCIAL_LINKS,
 } from "@/lib/site";
 import { scrollToVisibleLeadForm } from "@/lib/scrollToLeadForm";
+import BrandIcon from "@/app/components/BrandIcon";
+
+const SOCIAL_ICON_LINKS = [
+	{ name: "Facebook", href: SOCIAL_LINKS.facebook, icon: siFacebook },
+	{ name: "Houzz", href: SOCIAL_LINKS.houzz, icon: siHouzz },
+	{ name: "Nextdoor", href: SOCIAL_LINKS.nextdoor, icon: siNextdoor },
+	{ name: "Yelp", href: SOCIAL_LINKS.yelp, icon: siYelp },
+];
 
 type DropdownKey = "services" | "areas" | "about" | null;
 type MobileSection = "services" | "areas" | "about" | null;
@@ -120,12 +127,28 @@ export default function Navigation() {
 	const [openDropdown, setOpenDropdown] = useState<DropdownKey>(null);
 	const [mobileExpanded, setMobileExpanded] = useState<MobileSection>(null);
 	const navRef = useRef<HTMLDivElement>(null);
+	const headerContainerRef = useRef<HTMLDivElement>(null);
 
 	useEffect(() => {
 		const handleScroll = () => setIsScrolled(window.scrollY > 40);
 		handleScroll();
 		window.addEventListener("scroll", handleScroll);
 		return () => window.removeEventListener("scroll", handleScroll);
+	}, []);
+
+	// Keep --header-h in sync with the real rendered header height (utility
+	// bar + main bar) so any page can reliably offset content below it,
+	// including mid-animation as the utility bar collapses on scroll.
+	useEffect(() => {
+		const el = headerContainerRef.current;
+		if (!el || typeof ResizeObserver === "undefined") return;
+		const setVar = () => {
+			document.documentElement.style.setProperty("--header-h", `${el.offsetHeight}px`);
+		};
+		setVar();
+		const observer = new ResizeObserver(setVar);
+		observer.observe(el);
+		return () => observer.disconnect();
 	}, []);
 
 	// Close dropdown on outside click / Escape
@@ -170,7 +193,7 @@ export default function Navigation() {
 
 	return (
 		<>
-			<div className="fixed top-0 left-0 right-0 z-50">
+			<div ref={headerContainerRef} className="fixed top-0 left-0 right-0 z-50">
 				{/* Utility bar — desktop only */}
 				<AnimatePresence>
 					{!isScrolled && (
@@ -191,12 +214,18 @@ export default function Navigation() {
 										Call or text {PHONE_DISPLAY}
 									</a>
 									<span className="flex items-center gap-2.5">
-										<a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" aria-label="Norbilt on Facebook" className="hover:text-[#FFB800] transition-colors">
-											<Facebook className="w-3 h-3" />
-										</a>
-										<a href={SOCIAL_LINKS.googleReviews} target="_blank" rel="noopener noreferrer" aria-label="Norbilt Google reviews" className="hover:text-[#FFB800] transition-colors">
-											<Star className="w-3 h-3" />
-										</a>
+										{SOCIAL_ICON_LINKS.map(({ name, href, icon }) => (
+											<a
+												key={name}
+												href={href}
+												target="_blank"
+												rel="noopener noreferrer"
+												aria-label={`Norbilt on ${name}`}
+												className="hover:text-[#FFB800] transition-colors"
+											>
+												<BrandIcon icon={icon} className="w-3 h-3" />
+											</a>
+										))}
 									</span>
 								</div>
 							</div>
@@ -692,12 +721,18 @@ export default function Navigation() {
 								</div>
 								<p className="text-center text-xs font-bold text-gray-400">{HOURS_SHORT}</p>
 								<div className="flex items-center justify-center gap-4 pt-1">
-									<a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" aria-label="Norbilt on Facebook" className="text-gray-400 hover:text-[#2D5A3D]">
-										<Facebook className="w-4 h-4" />
-									</a>
-									<a href={SOCIAL_LINKS.googleReviews} target="_blank" rel="noopener noreferrer" aria-label="Norbilt Google reviews" className="text-gray-400 hover:text-[#2D5A3D]">
-										<Star className="w-4 h-4" />
-									</a>
+									{SOCIAL_ICON_LINKS.map(({ name, href, icon }) => (
+										<a
+											key={name}
+											href={href}
+											target="_blank"
+											rel="noopener noreferrer"
+											aria-label={`Norbilt on ${name}`}
+											className="text-gray-400 hover:text-[#2D5A3D]"
+										>
+											<BrandIcon icon={icon} className="w-4 h-4" />
+										</a>
+									))}
 								</div>
 							</div>
 						</motion.div>

@@ -60,6 +60,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 			changeFrequency: "monthly",
 			priority: 0.7,
 		},
+		{
+			url: `${baseUrl}/privacy`,
+			lastModified: new Date("2026-12-16"),
+			changeFrequency: "yearly",
+			priority: 0.3,
+		},
 	];
 
 	// 2. Add Dynamic Location Landing Pages + all city+service combos

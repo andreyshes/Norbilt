@@ -1,14 +1,16 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Mail, MapPin, MessageSquare, Facebook, House, Users, Star } from "lucide-react";
+import { Phone, Mail, MapPin, MessageSquare } from "lucide-react";
+import { siFacebook, siHouzz, siNextdoor, siYelp, siGoogle } from "simple-icons";
 import { COMPANY_DESCRIPTION, HOURS_FOOTER, SOCIAL_LINKS } from "@/lib/site";
+import BrandIcon from "@/app/components/BrandIcon";
 
 const socialIconLinks = [
-	{ name: "Facebook", href: SOCIAL_LINKS.facebook, icon: Facebook },
-	{ name: "Houzz", href: SOCIAL_LINKS.houzz, icon: House },
-	{ name: "Nextdoor", href: SOCIAL_LINKS.nextdoor, icon: Users },
-	{ name: "Yelp", href: SOCIAL_LINKS.yelp, icon: MessageSquare },
-	{ name: "Google Reviews", href: SOCIAL_LINKS.googleReviews, icon: Star },
+	{ name: "Facebook", href: SOCIAL_LINKS.facebook, icon: siFacebook },
+	{ name: "Houzz", href: SOCIAL_LINKS.houzz, icon: siHouzz },
+	{ name: "Nextdoor", href: SOCIAL_LINKS.nextdoor, icon: siNextdoor },
+	{ name: "Yelp", href: SOCIAL_LINKS.yelp, icon: siYelp },
+	{ name: "Google Reviews", href: SOCIAL_LINKS.googleReviews, icon: siGoogle },
 ];
 
 export default function Footer() {
@@ -55,7 +57,7 @@ export default function Footer() {
 						</div>
 
 						<div className="flex items-center gap-3 mt-5">
-							{socialIconLinks.map(({ name, href, icon: Icon }) => (
+							{socialIconLinks.map(({ name, href, icon }) => (
 								<a
 									key={name}
 									href={href}
@@ -64,7 +66,7 @@ export default function Footer() {
 									aria-label={`Norbilt on ${name}`}
 									className="w-9 h-9 flex items-center justify-center bg-[#4A7C59]/20 rounded-lg text-[#A7C4B5] hover:bg-[#FFB800]/20 hover:text-[#FFB800] transition-colors"
 								>
-									<Icon className="w-4 h-4" />
+									<BrandIcon icon={icon} className="w-4 h-4" />
 								</a>
 							))}
 						</div>
@@ -84,6 +86,7 @@ export default function Footer() {
 								{ name: "Reviews", href: "/reviews" },
 								{ name: "Remodel Promise", href: "/remodel-promise" },
 								{ name: "Warranty", href: "/warranty" },
+								{ name: "Privacy Policy", href: "/privacy" },
 								{ name: "Blog", href: "/blog" },
 								{ name: "FAQ", href: "/faq" },
 								{ name: "Pricing", href: "/pricing" },

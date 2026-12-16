@@ -195,9 +195,16 @@ export default function HomePageContent() {
 	return (
 		<div className="overflow-hidden bg-[#FDFCFB]">
 			{/* HERO SECTION */}
+			{/*
+				paddingTop reserves the real fixed-header height (+24px) so the
+				flex-centered content below can never render under the header,
+				even when the form card makes this section taller than the
+				viewport. See --header-h in globals.css / Navigation.tsx.
+			*/}
 			<section
 				ref={heroRef}
 				className="relative min-h-screen flex items-center overflow-hidden"
+				style={{ paddingTop: "calc(var(--header-h) + 24px)", paddingBottom: "2rem" }}
 			>
 				<div className="absolute inset-0">
 					<Image
@@ -208,10 +215,10 @@ export default function HomePageContent() {
 						priority
 						className="object-cover object-center"
 					/>
-					<div className="absolute inset-0 bg-linear-to-r from-black/60 via-black/30 to-transparent" />
+					<div className="absolute inset-0 bg-linear-to-r from-black/70 via-black/40 to-transparent" />
 				</div>
 
-				<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-20 pb-24 md:pb-16 lg:py-20 w-full">
+				<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full">
 					<div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
 						<div className="max-w-2xl space-y-6">
 							<motion.div
@@ -243,6 +250,7 @@ export default function HomePageContent() {
 							</p>
 
 							<div className="pt-8 space-y-4">
+								{/* Mobile/tablet: the form isn't in the hero, so this scrolls to it further down the page */}
 								<button
 									type="button"
 									onClick={() => {
@@ -250,14 +258,22 @@ export default function HomePageContent() {
 											window.location.href = "/contact";
 										}
 									}}
-									className="group inline-flex items-center justify-center gap-3 px-10 py-6 bg-linear-to-b from-[#FFD700] to-[#CC9900] text-[#1F2E2B] rounded-xl font-black uppercase tracking-widest shadow-2xl hover:scale-105 transition-all w-full sm:w-auto"
+									className="lg:hidden group inline-flex items-center justify-center gap-3 px-10 py-6 bg-linear-to-b from-[#FFD700] to-[#CC9900] text-[#1F2E2B] rounded-xl font-black uppercase tracking-widest shadow-2xl hover:scale-105 transition-all w-full sm:w-auto"
 								>
 									Get My Free Estimate
 									<ArrowRight className="w-6 h-6 transition-transform group-hover:translate-x-2" />
 								</button>
-								<p className="text-white/50 text-sm font-medium">
-									Or call <a href="tel:+13602169920" className="text-white/70 hover:text-white transition-colors">(360) 216-9920</a> or{" "}
-									<a href="sms:+13602169920" className="text-white/70 hover:text-white transition-colors">text us</a> — free estimates, no obligation
+								{/* Desktop: the form card sits right beside this copy, so this is a secondary CTA instead of a duplicate */}
+								<Link
+									href="/portfolio"
+									className="hidden lg:inline-flex items-center justify-center gap-3 px-10 py-6 border-2 border-white/40 text-white rounded-xl font-black uppercase tracking-widest hover:bg-white/10 hover:border-white transition-all"
+								>
+									See Our Work
+									<ArrowRight className="w-5 h-5" />
+								</Link>
+								<p className="text-white/90 text-sm font-medium">
+									Or call <a href="tel:+13602169920" className="text-white font-bold underline underline-offset-2 hover:text-[#FFB800] transition-colors">(360) 216-9920</a> or{" "}
+									<a href="sms:+13602169920" className="text-white font-bold underline underline-offset-2 hover:text-[#FFB800] transition-colors">text us</a> — free estimates, no obligation
 								</p>
 							</div>
 						</div>

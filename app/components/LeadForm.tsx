@@ -11,7 +11,7 @@ import {
 	Tag,
 	Loader2,
 	Bath,
-	UtensilsCrossed,
+	CookingPot,
 	Layers,
 	Hammer,
 	Wrench,
@@ -37,7 +37,7 @@ import { compressImage, UnsupportedImageError } from "@/lib/compressImage";
 
 const PROJECT_ICONS: Record<string, React.ElementType> = {
 	bathroom: Bath,
-	kitchen: UtensilsCrossed,
+	kitchen: CookingPot,
 	flooring: Layers,
 	carpentry: Hammer,
 	repairs: Wrench,
@@ -212,12 +212,12 @@ export default function LeadForm({
 	}
 
 	const inputBase =
-		"h-12 w-full rounded-lg border border-gray-200 bg-white px-4 text-[15px] text-[#1F2E2B] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#FFB800] focus:border-[#FFB800] transition-colors";
+		"h-12 w-full rounded-lg border border-gray-200 bg-white px-4 text-base text-[#1F2E2B] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#FFB800] focus:border-[#FFB800] transition-colors";
 	const labelBase = "block text-xs font-black uppercase tracking-widest text-gray-500 mb-2";
 
 	const outerClass =
 		variant === "card"
-			? "relative bg-white rounded-2xl shadow-[0_20px_60px_-15px_rgba(31,46,43,0.25)] border-t-4 border-[#FFB800] p-6 sm:p-8"
+			? "relative bg-white rounded-2xl shadow-[0_20px_60px_-15px_rgba(31,46,43,0.25)] border-t-4 border-[#FFB800] p-5 sm:p-6"
 			: "";
 
 	if (success) {
@@ -252,20 +252,17 @@ export default function LeadForm({
 
 	return (
 		<div id={id} data-lead-form className={`${outerClass} ${className}`}>
-			<div className="mb-5">
-				<p className="text-[11px] font-black uppercase tracking-[0.2em] text-[#FFB800] mb-1.5">
+			<div className="mb-3">
+				<p className="text-[11px] font-black uppercase tracking-[0.2em] text-[#FFB800] mb-1">
 					Free Written Estimate
 				</p>
-				<h3 className="text-2xl font-black text-[#1F2E2B] leading-tight">
+				<h3 className="text-xl font-black text-[#1F2E2B] leading-tight">
 					Tell us about your project
 				</h3>
-				<p className="flex items-center gap-1.5 text-sm text-gray-500 mt-1.5">
-					<Clock className="w-3.5 h-3.5 text-[#FFB800] shrink-0" />
-					{REPLY_PROMISE} — by text or call, your choice.
-				</p>
+				<p className="text-sm text-gray-500 mt-1">Text or call, your choice.</p>
 			</div>
 
-			<div className="flex flex-wrap items-center gap-x-5 gap-y-1.5 mb-6 pb-5 border-b border-gray-100">
+			<div className="flex flex-wrap items-center gap-x-4 gap-y-1 mb-3 pb-3 border-b border-gray-100">
 				{[
 					{ icon: ShieldCheck, label: "Licensed & insured" },
 					{ icon: Clock, label: "Replies within an hour" },
@@ -278,7 +275,7 @@ export default function LeadForm({
 				))}
 			</div>
 
-			<form onSubmit={handleSubmit} noValidate className="space-y-5">
+			<form onSubmit={handleSubmit} noValidate className="space-y-4">
 				<div className="grid sm:grid-cols-2 gap-4">
 					<div>
 						<label htmlFor={`${formId}-name`} className={labelBase}>
@@ -322,49 +319,50 @@ export default function LeadForm({
 					</div>
 				</div>
 
-				{/* Contact method toggle */}
-				<div>
-					<label className={labelBase}>Best way to reach you</label>
-					<div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label="Best way to reach you">
-						{(["Text", "Call", "Either"] as ContactMethod[]).map((method) => (
-							<button
-								key={method}
-								type="button"
-								role="radio"
-								aria-checked={contactMethod === method}
-								onClick={() => setContactMethod(method)}
-								className={`h-11 rounded-lg text-sm font-black uppercase tracking-wide transition-all border ${
-									contactMethod === method
-										? "bg-[#FFB800]/15 border-[#FFB800] text-[#1F2E2B]"
-										: "bg-white border-gray-200 text-gray-400 hover:border-gray-300"
-								}`}
-							>
-								{method}
-							</button>
-						))}
+				{/* Row 2: ZIP + contact method, side by side on wider screens */}
+				<div className="grid grid-cols-1 sm:grid-cols-[35%_1fr] gap-4">
+					<div>
+						<label htmlFor={`${formId}-zip`} className={labelBase}>
+							ZIP Code
+						</label>
+						<input
+							id={`${formId}-zip`}
+							inputMode="numeric"
+							maxLength={5}
+							className={inputBase}
+							value={zip}
+							onChange={(e) => setZip(e.target.value.replace(/\D/g, "").slice(0, 5))}
+							placeholder="Your ZIP"
+							aria-invalid={!!errors.zip}
+							aria-describedby={errors.zip ? `${formId}-zip-err` : undefined}
+						/>
+						{errors.zip && (
+							<p id={`${formId}-zip-err`} className="text-xs text-red-600 font-bold mt-1.5">
+								{errors.zip}
+							</p>
+						)}
 					</div>
-				</div>
-
-				<div className="sm:w-1/2">
-					<label htmlFor={`${formId}-zip`} className={labelBase}>
-						ZIP Code
-					</label>
-					<input
-						id={`${formId}-zip`}
-						inputMode="numeric"
-						maxLength={5}
-						className={inputBase}
-						value={zip}
-						onChange={(e) => setZip(e.target.value.replace(/\D/g, "").slice(0, 5))}
-						placeholder="98686"
-						aria-invalid={!!errors.zip}
-						aria-describedby={errors.zip ? `${formId}-zip-err` : undefined}
-					/>
-					{errors.zip && (
-						<p id={`${formId}-zip-err`} className="text-xs text-red-600 font-bold mt-1.5">
-							{errors.zip}
-						</p>
-					)}
+					<div>
+						<label className={labelBase}>Best way to reach you</label>
+						<div className="grid grid-cols-3 gap-1.5 h-12" role="radiogroup" aria-label="Best way to reach you">
+							{(["Text", "Call", "Either"] as ContactMethod[]).map((method) => (
+								<button
+									key={method}
+									type="button"
+									role="radio"
+									aria-checked={contactMethod === method}
+									onClick={() => setContactMethod(method)}
+									className={`rounded-lg text-xs font-black uppercase tracking-wide transition-all border ${
+										contactMethod === method
+											? "bg-[#FFB800]/15 border-[#FFB800] text-[#1F2E2B]"
+											: "bg-white border-gray-200 text-gray-400 hover:border-gray-300"
+									}`}
+								>
+									{method}
+								</button>
+							))}
+						</div>
+					</div>
 				</div>
 
 				{/* Project type chips */}
@@ -380,16 +378,16 @@ export default function LeadForm({
 									type="button"
 									aria-pressed={selected}
 									onClick={() => toggleType(pt.id)}
-									className={`inline-flex items-center gap-1.5 pl-3 pr-3.5 py-2 rounded-full text-sm font-bold border transition-all ${
+									className={`inline-flex items-center gap-1.5 h-9 pl-2.5 pr-3 rounded-full text-xs font-bold border transition-all ${
 										selected
 											? "bg-[#FFB800]/15 border-[#FFB800] text-[#1F2E2B]"
 											: "bg-white border-gray-200 text-gray-500 hover:border-gray-300"
 									}`}
 								>
 									{selected ? (
-										<CheckCircle2 className="w-4 h-4 text-[#FFB800]" />
+										<CheckCircle2 className="w-3.5 h-3.5 text-[#FFB800] shrink-0" />
 									) : (
-										<Icon className="w-4 h-4 text-gray-400" />
+										<Icon className="w-3.5 h-3.5 text-gray-400 shrink-0" />
 									)}
 									{pt.label}
 								</button>
@@ -398,9 +396,8 @@ export default function LeadForm({
 					</div>
 				</div>
 
-				{/* Photo dropzone */}
+				{/* Photos — slim trigger button; thumbnails only appear once picked */}
 				<div>
-					<label className={labelBase}>Add photos of the space (optional, up to {MAX_PHOTOS})</label>
 					<input
 						ref={fileInputRef}
 						type="file"
@@ -412,15 +409,15 @@ export default function LeadForm({
 					/>
 					<label
 						htmlFor={`${formId}-photos`}
-						className="flex items-center justify-center gap-2 h-20 rounded-lg border-2 border-dashed border-gray-300 text-gray-400 font-bold text-sm cursor-pointer hover:border-[#FFB800] hover:text-[#1F2E2B] transition-colors"
+						className="inline-flex items-center justify-center gap-2 h-9 px-4 rounded-full border border-gray-200 text-gray-500 font-bold text-xs cursor-pointer hover:border-[#FFB800] hover:text-[#1F2E2B] transition-colors"
 					>
 						{compressing ? (
 							<>
-								<Loader2 className="w-4 h-4 animate-spin" /> Processing…
+								<Loader2 className="w-3.5 h-3.5 animate-spin" /> Processing…
 							</>
 						) : (
 							<>
-								<Camera className="w-5 h-5" /> Add photos
+								<Camera className="w-3.5 h-3.5" /> Add photos (optional)
 							</>
 						)}
 					</label>
@@ -451,7 +448,7 @@ export default function LeadForm({
 						<button
 							type="button"
 							onClick={() => setDetailsOpen(true)}
-							className="text-sm font-black text-[#2D5A3D] hover:text-[#FFB800] transition-colors"
+							className="text-sm font-black text-[#1F2E2B] hover:text-[#FFB800] transition-colors"
 						>
 							+ Add details (optional)
 						</button>
@@ -498,13 +495,13 @@ export default function LeadForm({
 					</p>
 				)}
 
-				{/* TODO(andrey): privacy policy page — no /privacy page exists yet, so
-				    "Privacy" below is plain text instead of a link. Once you add one,
-				    wrap it in <Link href="/privacy">. */}
 				<p className="text-[11px] leading-relaxed text-gray-400">
 					By submitting, you agree Norbilt may call or text you at this number about your
 					project. Msg &amp; data rates may apply. Reply STOP to opt out. We never sell your
-					info. Privacy
+					info.{" "}
+					<Link href="/privacy" className="underline hover:text-gray-600">
+						Privacy
+					</Link>
 				</p>
 
 				{serverError && (

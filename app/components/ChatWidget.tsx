@@ -20,8 +20,24 @@ export default function ChatWidget() {
 	const [unread, setUnread] = useState(false);
 	const [hasOpened, setHasOpened] = useState(false);
 	const [leadCaptured, setLeadCaptured] = useState(false);
+	const [formInView, setFormInView] = useState(false);
 	const bottomRef = useRef<HTMLDivElement>(null);
 	const inputRef = useRef<HTMLTextAreaElement>(null);
+
+	// A lead form always sits on the right side of its layout (hero, or the
+	// dark band on service/city pages). Move the bubble to the left while one
+	// is in view instead of guessing a vertical offset around its height.
+	useEffect(() => {
+		if (typeof IntersectionObserver === "undefined") return;
+		const els = Array.from(document.querySelectorAll<HTMLElement>("[data-lead-form]"));
+		if (els.length === 0) return;
+		const observer = new IntersectionObserver(
+			(entries) => setFormInView(entries.some((entry) => entry.isIntersecting)),
+			{ threshold: 0.1 },
+		);
+		els.forEach((el) => observer.observe(el));
+		return () => observer.disconnect();
+	}, []);
 
 	// Nudge after 30s if they haven't opened it
 	useEffect(() => {
@@ -128,7 +144,11 @@ export default function ChatWidget() {
 		<>
 			{/* CHAT PANEL */}
 			{open && (
-				<div className="fixed bottom-40 sm:bottom-24 right-4 sm:right-6 z-50 w-[calc(100vw-2rem)] sm:w-[400px] max-h-[600px] flex flex-col rounded-2xl shadow-2xl overflow-hidden border border-[#E8E4DE]">
+				<div
+					className={`fixed bottom-40 sm:bottom-24 z-50 w-[calc(100vw-2rem)] sm:w-[400px] max-h-[600px] flex flex-col rounded-2xl shadow-2xl overflow-hidden border border-[#E8E4DE] ${
+						formInView ? "left-4 sm:left-6" : "right-4 sm:right-6"
+					}`}
+				>
 					{/* Header */}
 					<div className="bg-[#1F2E2B] px-5 py-4 flex items-center justify-between shrink-0">
 						<div className="flex items-center gap-3">
@@ -215,7 +235,10 @@ export default function ChatWidget() {
 			<button
 				onClick={() => setOpen((v) => !v)}
 				// bottom-24 on mobile clears the sticky Call/Text bar (StickyMobileCTA); desktop has no sticky bar so it sits lower.
-				className="fixed bottom-24 sm:bottom-6 right-4 sm:right-6 z-50 w-14 h-14 rounded-full bg-[#1F2E2B] shadow-2xl flex items-center justify-center hover:scale-110 transition-transform border-2 border-[#FFB800]"
+				// Switches to the left side while a lead form is in view so it never overlaps the form card (always on the right of its layout).
+				className={`fixed bottom-24 sm:bottom-6 z-50 w-14 h-14 rounded-full bg-[#1F2E2B] shadow-2xl flex items-center justify-center hover:scale-110 transition-transform border-2 border-[#FFB800] ${
+					formInView ? "left-4 sm:left-6" : "right-4 sm:right-6"
+				}`}
 				aria-label="Chat with Norbilt"
 			>
 				{open ? (
