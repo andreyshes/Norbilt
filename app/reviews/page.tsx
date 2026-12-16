@@ -151,32 +151,11 @@ const serviceAreas = [
 
 const reviewSchema = {
 	"@context": "https://schema.org",
-	"@type": "ItemList",
-	"name": "Customer Reviews — Norbilt Home Repairs & Remodeling",
+	"@type": "CollectionPage",
+	"@id": "https://www.norbilt.com/reviews",
 	"url": "https://www.norbilt.com/reviews",
-	"numberOfItems": reviews.length,
-	"itemListElement": reviews.map((r, i) => ({
-		"@type": "ListItem",
-		"position": i + 1,
-		"item": {
-			"@type": "Review",
-			"reviewBody": r.quote,
-			"datePublished": "2025-01-01",
-			"author": {
-				"@type": "Person",
-				"name": r.name,
-			},
-			"reviewRating": {
-				"@type": "Rating",
-				"ratingValue": r.rating,
-				"bestRating": 5,
-				"worstRating": 1,
-			},
-			"itemReviewed": {
-				"@id": "https://www.norbilt.com/#business",
-			},
-		},
-	})),
+	"name": "Customer Reviews — Norbilt Home Repairs & Remodeling",
+	"about": { "@id": "https://www.norbilt.com/#business" },
 };
 
 export default function ReviewsPage() {

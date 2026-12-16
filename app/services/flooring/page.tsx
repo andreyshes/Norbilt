@@ -22,12 +22,8 @@ const faqs = [
 		a: "Based on 2026 Clark County rates: LVP installation runs $4.75–$7 per sq ft installed, engineered hardwood $7–$10, tile $9.25–$14, laminate $3.50–$6, and subfloor repair $230–$800+ depending on damage area. We provide a free written estimate before any work starts.",
 	},
 	{
-		q: "Can you repair a section of flooring without replacing the whole floor?",
-		a: "Yes — for most LVP, laminate, and hardwood floors we can replace damaged planks or sections. The key factor is whether matching material is still available. We advise on the best approach during the free estimate.",
-	},
-	{
-		q: "Do you handle subfloor repairs?",
-		a: "Yes. Soft spots, squeaks, and water-damaged subfloor are common in Clark County homes. We assess and repair before installing new flooring — skipping this step leads to floor failure, so we always check.",
+		q: "Do you prep or level the subfloor before installing?",
+		a: "Yes. Subfloor prep and leveling are included as part of an installation when needed — we don't start laying flooring over a problem. We assess for soft spots, squeaks, and levelness during the estimate. Standalone subfloor repair without a flooring install is not a service we offer.",
 	},
 	{
 		q: "What's the most popular flooring for Clark County homes?",

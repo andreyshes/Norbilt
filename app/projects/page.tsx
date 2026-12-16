@@ -3,31 +3,35 @@ import Link from "next/link";
 import { ArrowRight, MapPin, Clock } from "lucide-react";
 import { projects } from "@/content/projects";
 
-export const metadata: Metadata = {
-	title: "Project Write-Ups | Norbilt — Clark County WA",
-	description:
-		"Real project write-ups from Norbilt — licensed general contractor in Vancouver, WA. Bathroom remodels, kitchen renovations, flooring, and more across Clark County.",
-	alternates: {
-		canonical: "https://www.norbilt.com/projects",
-	},
-	openGraph: {
-		title: "Project Write-Ups | Norbilt Clark County WA",
+export async function generateMetadata(): Promise<Metadata> {
+	const hasProjects = projects.length > 0;
+	return {
+		title: "Project Write-Ups | Norbilt — Clark County WA",
 		description:
-			"Real project write-ups from Norbilt — licensed general contractor in Vancouver, WA serving Clark County.",
-		url: "https://www.norbilt.com/projects",
-		siteName: "Norbilt",
-		locale: "en_US",
-		type: "website",
-		images: [
-			{
-				url: "https://www.norbilt.com/og-image.jpg",
-				width: 1200,
-				height: 630,
-				alt: "Norbilt Project Write-Ups — Clark County WA",
-			},
-		],
-	},
-};
+			"Real project write-ups from Norbilt — licensed general contractor in Vancouver, WA. Bathroom remodels, kitchen renovations, flooring, and more across Clark County.",
+		alternates: {
+			canonical: "https://www.norbilt.com/projects",
+		},
+		...(hasProjects ? {} : { robots: { index: false, follow: true } }),
+		openGraph: {
+			title: "Project Write-Ups | Norbilt Clark County WA",
+			description:
+				"Real project write-ups from Norbilt — licensed general contractor in Vancouver, WA serving Clark County.",
+			url: "https://www.norbilt.com/projects",
+			siteName: "Norbilt",
+			locale: "en_US",
+			type: "website",
+			images: [
+				{
+					url: "https://www.norbilt.com/og-image.jpg",
+					width: 1200,
+					height: 630,
+					alt: "Norbilt Project Write-Ups — Clark County WA",
+				},
+			],
+		},
+	};
+}
 
 export default function ProjectsPage() {
 	return (

@@ -209,6 +209,17 @@ export default function AboutPageContent() {
 									Verify license at WA L&I →
 								</span>
 							</a>
+							<a
+								href="https://www.google.com/maps/place/Norbilt/@45.6933319,-122.5403396,11z/data=!3m1!4b1!4m6!3m5!1s0x6ba3be3e3106abb:0x1cb70e756db2c95b!8m2!3d45.6933319!4d-122.5403396!16s%2Fg%2F11yzz5_myb"
+								target="_blank"
+								rel="noopener noreferrer"
+								className="flex items-center gap-2 px-4 py-2 bg-[#FFB800]/10 rounded-lg border border-[#FFB800]/30 hover:bg-[#FFB800]/20 transition-colors"
+							>
+								<Star className="w-5 h-5 text-[#FFB800] shrink-0" />
+								<span className="font-bold text-[#1F2E2B] text-sm">
+									Read our reviews on Google →
+								</span>
+							</a>
 						</div>
 					</div>
 				</div>
