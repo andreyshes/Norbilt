@@ -104,6 +104,14 @@ const faqs = [
 		q: "Is your kitchen work warrantied?",
 		a: "Yes. All Norbilt kitchen remodeling is backed by a written flat-rate estimate. If tile lifts, grout cracks, a cabinet door goes out of alignment due to installation, or any installed component has a workmanship issue, we return and fix it at no charge within the warranty period. Manufacturer warranties on fixtures and appliances are separate and transfer directly to you.",
 	},
+	{
+		q: "Can you remove a wall during a kitchen remodel?",
+		a: "Norbilt can remove non-load-bearing walls as part of a kitchen remodel in Clark County. Load-bearing walls require a structural engineer's assessment and a permit — we coordinate both. At the estimate walkthrough we determine whether the wall is load-bearing and what that adds to scope and cost. Most kitchen wall removals in Clark County require a permit from either the City of Vancouver or Clark County Community Development.",
+	},
+	{
+		q: "Do you handle cabinets and countertops?",
+		a: "Yes. Norbilt handles cabinet supply and installation, cabinet reface, and countertop replacement as part of kitchen remodel scopes in Vancouver, WA and Clark County. We work with stock, semi-custom, and custom cabinet lines. Countertops include laminate, quartz, and stone — templating and fabrication are coordinated as part of the project. Free written estimate covers both labor and materials.",
+	},
 ];
 
 const cities = [
@@ -156,32 +164,7 @@ const schema = {
 				acceptedAnswer: { "@type": "Answer", text: f.a },
 			})),
 		},
-		{
-			"@type": "HomeAndConstructionBusiness",
-			"@id": "https://www.norbilt.com/#organization",
-			name: "Norbilt",
-			
-			review: [
-				{
-					"@type": "Review",
-					reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-					author: { "@type": "Person", name: "Taylor K." },
-					reviewBody: "I had a great experience working with Norbilt on my remodeling project. From start to finish, their team was professional, detail-oriented, and easy to communicate with. The quality of work really shows, and the final result turned out even better than I imagined.",
-				},
-				{
-					"@type": "Review",
-					reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-					author: { "@type": "Person", name: "David B." },
-					reviewBody: "NorBilt did a great job on my flooring and baseboards in Battle Ground, WA. The work was clean, precise, and finished on time. Everything looks solid and professionally done. Definitely recommend them for quality remodeling work.",
-				},
-				{
-					"@type": "Review",
-					reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-					author: { "@type": "Person", name: "M. Taylor" },
-					reviewBody: "I worked with Andrey, who was courteous, professional, efficient, and delivered high-quality work in a timely manner. It's hard to find reliable help these days, and I truly appreciated his attention to detail and expertise.",
-				},
-			],
-		},
+		// Reviews removed per schema policy — no self-serving review markup on individual pages
 	],
 };
 

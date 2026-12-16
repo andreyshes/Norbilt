@@ -18,7 +18,7 @@ import SectionHeader from "@/app/components/SectionHeader";
 
 export const metadata = {
 	title: "Home Repair Vancouver WA | Licensed | Norbilt",
-	description: "Licensed home repair contractor near you in Vancouver WA & Clark County. Drywall, fixtures, doors, weatherization & more. Bonded & insured. Free written estimates.",
+	description: "Licensed home repair contractor in Vancouver WA & Clark County. Drywall, fixtures, doors, weatherization & more. Bonded & insured. Free written estimates.",
 	alternates: { canonical: "https://www.norbilt.com/services/home-repair" },
 	openGraph: {
 		title: "Home Repairs Near Me Vancouver WA | Norbilt",
@@ -78,19 +78,7 @@ export default function HomeRepairPage() {
 								],
 							},
 							{
-								"@type": "LocalBusiness",
 								"@id": "https://www.norbilt.com/#business",
-								"name": "Norbilt",
-								"url": "https://www.norbilt.com",
-								"telephone": "+13602169920",
-								"address": {
-									"@type": "PostalAddress",
-									"addressLocality": "Vancouver",
-									"addressRegion": "WA",
-									"postalCode": "98660",
-									"addressCountry": "US"
-								},
-								"areaServed": ["Vancouver WA", "Camas WA", "Ridgefield WA", "Battle Ground WA", "Washougal WA", "Clark County WA"]
 							},
 							{
 								"@type": "Service",

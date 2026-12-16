@@ -303,7 +303,7 @@ export default function RemodelingPage() {
 									{ label: "Flat-Rate Pricing", sub: "Written price before we touch anything" },
 									{ label: "1-Year Warranty", sub: "Workmanship guarantee on every project" },
 									{ label: "Clark County Only", sub: "Local crew, faster scheduling, local suppliers" },
-									{ label: "Licensed", sub: "13 Google reviews, all five stars" },
+									{ label: "Free Estimates", sub: "Written flat-rate price before we start" },
 									{ label: "Free Estimates", sub: "On-site walkthrough, no obligation" },
 								].map(({ label, sub }) => (
 									<div key={label} className="bg-white/5 rounded-xl p-5 border border-white/10">

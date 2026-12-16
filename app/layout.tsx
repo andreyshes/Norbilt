@@ -43,108 +43,71 @@ export default function RootLayout({
 						gtag('config', 'AW-17966936255/sOZuCLX5i70dEL_hpvdC', { 'phone_conversion_number': '(360) 216-9920' });
 					`}
 				</Script>
-				{/* Site-wide Structured Data — Organization + GeneralContractor + WebSite */}
+				{/* Site-wide Structured Data — canonical GeneralContractor entity + WebSite */}
 				<script
 					type="application/ld+json"
 					dangerouslySetInnerHTML={{
 						__html: JSON.stringify({
 							"@context": "https://schema.org",
 							"@graph": [
-								{
-									"@type": "Organization",
-									"@id": "https://www.norbilt.com/#organization",
-									"name": "Norbilt",
-									"alternateName": "Norbilt General Contracting",
-									"url": "https://www.norbilt.com",
-									"logo": {
-										"@type": "ImageObject",
-										"url": "https://www.norbilt.com/icon-v3.png",
-										"width": 512,
-										"height": 512,
-									},
-									"image": "https://www.norbilt.com/og-image.jpg",
-									"description": "Norbilt is a licensed and insured general contractor based in Vancouver WA, serving all of Clark County. Specializing in kitchen remodeling, bathroom remodeling, drywall repair, finish carpentry, flooring installation, and handyman services. WA General Contractor Licensed Contractor. $1,000,000 liability insurance.",
-									"telephone": "+13602169920",
-									"email": "hello@norbilt.com",
-									"address": {
-										"@type": "PostalAddress",
-										"addressLocality": "Vancouver",
-										"addressRegion": "WA",
-										"addressCountry": "US",
-										"postalCode": "98660",
-									},
-									"areaServed": [
-										{ "@type": "City", "name": "Vancouver", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Camas", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Ridgefield", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Battle Ground", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Washougal", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Salmon Creek", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Hazel Dell", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Brush Prairie", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Orchards", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Felida", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Mill Plain", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Lake Shore", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-										{ "@type": "City", "name": "Five Corners", "containedInPlace": { "@type": "AdministrativeArea", "name": "Clark County, WA" } },
-									],
-									"hasCredential": {
-										"@type": "EducationalOccupationalCredential",
-										"credentialCategory": "license",
-										"name": "Washington State General Contractor License",
-										"identifier": "",
-										"recognizedBy": { "@type": "GovernmentOrganization", "name": "Washington State Department of Labor & Industries" },
-									},
-									"knowsAbout": [
-										"Kitchen Remodeling",
-										"Bathroom Remodeling",
-										"Drywall Repair",
-										"Finish Carpentry",
-										"Flooring Installation",
-										"Handyman Services",
-										"Home Repair",
-										"Tub to Shower Conversion",
-										"Lighting Installation",
-										"Door and Window Installation",
-										"General Contracting",
-										"Home Renovation",
-									],
-									"founder": {
-										"@type": "Person",
-										"@id": "https://www.norbilt.com/#founder",
-										"name": "Andrey",
-										"jobTitle": "Owner & Licensed General Contractor",
-										"worksFor": { "@id": "https://www.norbilt.com/#organization" },
-									},
-									"numberOfEmployees": { "@type": "QuantitativeValue", "value": "1-10" },
-									"slogan": "Licensed. Licensed, Bonded & Insured. We Show Up.",
-									"sameAs": [
-										"https://www.google.com/maps/place/Norbilt/@45.6933319,-122.5403396,11z/data=!3m1!4b1!4m6!3m5!1s0x6ba3be3e3106abb:0x1cb70e756db2c95b!8m2!3d45.6933319!4d-122.5403396!16s%2Fg%2F11yzz5_myb",
-										"https://www.yelp.com/biz/norbilt-vancouver",
-										"https://www.bbb.org/us/wa/vancouver/profile/general-contractor/norbilt-1296-1000195425",
-									],
-								},
+								// Canonical business entity — all other pages reference {"@id": "https://www.norbilt.com/#business"}
 								{
 									"@type": "GeneralContractor",
 									"@id": "https://www.norbilt.com/#business",
 									"name": "Norbilt",
+									"legalName": "Andrey Shestopal DBA Norbilt",
+									"description": "Norbilt is a licensed general contractor in Vancouver, WA (WA Lic. NORBI**741CS). Owner Andrey Shestopal runs every job: bathroom and kitchen remodels, flooring installation and commercial repairs across Clark County.",
 									"url": "https://www.norbilt.com",
 									"telephone": "+13602169920",
 									"email": "hello@norbilt.com",
+									"logo": { "@type": "ImageObject", "url": "https://www.norbilt.com/NORBILT.png" },
 									"image": "https://www.norbilt.com/og-image.jpg",
-									"description": "Licensed general contractor in Vancouver WA specializing in kitchen remodeling, bathroom remodeling, handyman services, drywall repair, finish carpentry, and flooring installation across Clark County WA.",
 									"address": {
 										"@type": "PostalAddress",
 										"addressLocality": "Vancouver",
 										"addressRegion": "WA",
+										"postalCode": "98686",
 										"addressCountry": "US",
-										"postalCode": "98660",
 									},
 									"geo": {
 										"@type": "GeoCoordinates",
 										"latitude": 45.6387,
 										"longitude": -122.6615,
 									},
+									"areaServed": [
+										{ "@type": "City", "name": "Vancouver, WA" },
+										{ "@type": "City", "name": "Camas, WA" },
+										{ "@type": "City", "name": "Ridgefield, WA" },
+										{ "@type": "City", "name": "Battle Ground, WA" },
+										{ "@type": "City", "name": "Washougal, WA" },
+										{ "@type": "City", "name": "Brush Prairie, WA" },
+										{ "@type": "City", "name": "Hazel Dell, WA" },
+										{ "@type": "City", "name": "Salmon Creek, WA" },
+										{ "@type": "City", "name": "Felida, WA" },
+										{ "@type": "City", "name": "Orchards, WA" },
+									],
+									"founder": {
+										"@type": "Person",
+										"@id": "https://www.norbilt.com/#founder",
+										"name": "Andrey Shestopal",
+									},
+									"hasCredential": {
+										"@type": "EducationalOccupationalCredential",
+										"credentialCategory": "Contractor Registration",
+										"name": "WA Contractor Registration NORBI**741CS",
+										"recognizedBy": {
+											"@type": "Organization",
+											"name": "Washington State Department of Labor & Industries",
+										},
+									},
+									"knowsAbout": [
+										"bathroom remodeling",
+										"kitchen remodeling",
+										"LVP flooring installation",
+										"tile shower installation",
+										"finish carpentry",
+										"commercial building maintenance",
+									],
 									"openingHoursSpecification": [
 										{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
 										{ "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "16:00" },
@@ -156,16 +119,33 @@ export default function RootLayout({
 										"@type": "OfferCatalog",
 										"name": "Home Remodeling & Repair Services — Clark County WA",
 										"itemListElement": [
-											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kitchen Remodeling", "description": "Full kitchen remodels, cabinet replacement, countertop installation, backsplash, and fixture upgrades in Vancouver WA and Clark County.", "url": "https://www.norbilt.com/services/kitchen-remodel" } },
-											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bathroom Remodeling", "description": "Full gut remodels, tub-to-shower conversions, vanity replacement, and tile work in Vancouver WA and Clark County.", "url": "https://www.norbilt.com/services/bathroom-remodel" } },
-											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Handyman Services", "description": "Small repairs, fixture replacement, drywall patches, door repairs, and punch lists across Clark County WA.", "url": "https://www.norbilt.com/services/handyman" } },
-											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drywall Repair", "description": "Patching, texture matching, and water damage repair for drywall in Vancouver WA and Clark County.", "url": "https://www.norbilt.com/services/drywall-repair" } },
-											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Finish Carpentry", "description": "Baseboards, crown molding, door casing, wainscoting, and built-ins in Vancouver WA and Clark County.", "url": "https://www.norbilt.com/services/finish-carpentry" } },
-											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooring Installation", "description": "LVP, engineered hardwood, tile, and laminate flooring installation across Clark County WA.", "url": "https://www.norbilt.com/services/flooring" } },
-											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Door & Window Installation", "description": "Interior and exterior door installation, window replacement, and trim work in Clark County WA.", "url": "https://www.norbilt.com/services/door-window" } },
-											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lighting & Fixture Installation", "description": "Ceiling fans, recessed lighting, vanity fixtures, and fixture replacement in Vancouver WA and Clark County.", "url": "https://www.norbilt.com/services/lighting" } },
+											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kitchen Remodeling", "url": "https://www.norbilt.com/services/kitchen-remodel" } },
+											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bathroom Remodeling", "url": "https://www.norbilt.com/services/bathroom-remodel" } },
+											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Handyman Services", "url": "https://www.norbilt.com/services/handyman" } },
+											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drywall Repair", "url": "https://www.norbilt.com/services/drywall-repair" } },
+											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Finish Carpentry", "url": "https://www.norbilt.com/services/finish-carpentry" } },
+											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooring Installation", "url": "https://www.norbilt.com/services/flooring" } },
+											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Door & Window Installation", "url": "https://www.norbilt.com/services/door-window" } },
+											{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lighting & Fixture Installation", "url": "https://www.norbilt.com/services/lighting" } },
 										],
 									},
+									"sameAs": [
+										"https://www.google.com/maps/place/Norbilt/@45.6933319,-122.5403396,11z/data=!3m1!4b1!4m6!3m5!1s0x6ba3be3e3106abb:0x1cb70e756db2c95b!8m2!3d45.6933319!4d-122.5403396!16s%2Fg%2F11yzz5_myb",
+										"https://www.yelp.com/biz/norbilt-vancouver",
+										"https://www.bbb.org/us/wa/vancouver/profile/general-contractor/norbilt-1296-1000195425",
+										"https://www.facebook.com/profile.php?id=61587581890088",
+										"https://www.houzz.com/pro/andrey_shestopal41",
+										"https://nextdoor.com/page/norbilt-vancouver-wa",
+										"https://www.alignable.com/vancouver-wa/norbilt",
+										"https://www.buildzoom.com/contractor/norbilt",
+										"https://www.hotfrog.com/company/AaJzH4qVcWmqvTQgOiJZKA/norbilt/vancouver/home-improvement",
+									],
+									// TODO(andrey): add when available
+									// Thumbtack profile URL
+									// Manta profile URL
+									// EZlocal listing URL (after activating the listing)
+									// Apple Maps / Apple Business Connect URL (after approval)
+									// The Blue Book profile URL (after approval)
 								},
 								{
 									"@type": "WebSite",
@@ -173,7 +153,7 @@ export default function RootLayout({
 									"url": "https://www.norbilt.com",
 									"name": "Norbilt — Licensed General Contractor in Vancouver WA",
 									"description": "Norbilt provides kitchen remodeling, bathroom remodeling, handyman services, drywall repair, finish carpentry, and flooring installation across Vancouver WA and Clark County.",
-									"publisher": { "@id": "https://www.norbilt.com/#organization" },
+									"publisher": { "@id": "https://www.norbilt.com/#business" },
 									"inLanguage": "en-US",
 									"potentialAction": {
 										"@type": "SearchAction",

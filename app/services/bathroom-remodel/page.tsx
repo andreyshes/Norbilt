@@ -81,6 +81,18 @@ const faqs = [
 		q: "Is your bathroom work warrantied?",
 		a: "Yes. All Norbilt bathroom remodeling is backed by a written flat-rate estimate. If caulk fails, tile lifts, grout cracks, or any installed component has a workmanship issue, we return and fix it at no charge within the warranty period. Manufacturer warranties on fixtures (faucets, toilets, exhaust fans) are separate and transfer directly to you.",
 	},
+	{
+		q: "Who does bathroom remodels in Vancouver, WA?",
+		a: "Norbilt handles bathroom remodels throughout Vancouver, WA and Clark County. Owner Andrey Shestopal is on every job — no subcontracted crew showing up without a licensed principal on site. Norbilt is registered with Washington L&I (WA Lic. NORBI**741CS), bonded, and insured. Free written estimate before any work begins.",
+	},
+	{
+		q: "How do you waterproof a tile shower?",
+		a: "Norbilt uses a Schluter Kerdi or similar sheet-membrane waterproofing system installed over cement board — not just RedGard alone. The membrane covers the floor pan, walls to at least 6 inches above the finished floor or full height on shower walls, and laps into the drain flange. All corners get prefabricated corner pieces, not just extra membrane folds. Grout and tile are the finish layer, not the waterproofing layer.",
+	},
+	{
+		q: "Do you pull permits for bathroom remodels?",
+		a: "Yes, when a permit is required. Norbilt pulls all required Clark County permits before work begins. Cosmetic work — new fixtures in the same location, tile over existing substrate, paint — does not require a permit. Moving a drain, adding an electrical circuit, or relocating plumbing does. We determine what's required at the estimate walkthrough and handle the application.",
+	},
 ];
 
 const cities = [
@@ -140,32 +152,7 @@ const schema = {
 				acceptedAnswer: { "@type": "Answer", text: f.a },
 			})),
 		},
-		{
-			"@type": "HomeAndConstructionBusiness",
-			"@id": "https://www.norbilt.com/#organization",
-			name: "Norbilt",
-			
-			review: [
-				{
-					"@type": "Review",
-					reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-					author: { "@type": "Person", name: "Ruvim C." },
-					reviewBody: "Norbilt has built me my dream bathroom. Andrey was quick to respond whenever I had any questions and was very respectful and pleasant to work with. Couldn't have been more happy with the experience!",
-				},
-				{
-					"@type": "Review",
-					reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-					author: { "@type": "Person", name: "David" },
-					reviewBody: "Norbilt was awesome to work with. They transformed my outdated bathroom to something modern and I love it! Great company to work with and I am in love with my bathroom once again.",
-				},
-				{
-					"@type": "Review",
-					reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-					author: { "@type": "Person", name: "Moses" },
-					reviewBody: "Did really great job for my tiles in my bathroom — came there, did a quick and quality job. Highly recommend.",
-				},
-			],
-		},
+		// Reviews removed per schema policy — no self-serving review markup on individual pages
 	],
 };
 

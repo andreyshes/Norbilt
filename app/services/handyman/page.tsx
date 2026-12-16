@@ -81,19 +81,7 @@ export default function HandymanPage() {
 								],
 							},
 							{
-								"@type": "LocalBusiness",
 								"@id": "https://www.norbilt.com/#business",
-								"name": "Norbilt",
-								"url": "https://www.norbilt.com",
-								"telephone": "+13602169920",
-								"address": {
-									"@type": "PostalAddress",
-									"addressLocality": "Vancouver",
-									"addressRegion": "WA",
-									"postalCode": "98660",
-									"addressCountry": "US"
-								},
-								"areaServed": ["Vancouver WA", "Camas WA", "Ridgefield WA", "Battle Ground WA", "Washougal WA", "Clark County WA"]
 							},
 							{
 								"@type": "Service",
@@ -146,6 +134,30 @@ export default function HandymanPage() {
 											"@type": "Answer",
 											"text": "Yes. We regularly help seniors with grab bar installation, non-slip modifications, door adjustments, smart lock installation, and general home maintenance. We are patient, communicative, and keep job sites clean and safe."
 										}
+									},
+									{
+										"@type": "Question",
+										"name": "Do you do commercial repairs for offices and retail?",
+										"acceptedAnswer": {
+											"@type": "Answer",
+											"text": "Yes. Norbilt does commercial repairs for offices and retail spaces in Clark County. Common scopes include drywall and ceiling tile repair, door and hardware replacement, restroom accessory installs, and facility punch lists. Certificate of insurance available for property management companies and national facility networks."
+										}
+									},
+									{
+										"@type": "Question",
+										"name": "Can you work after hours or on weekends?",
+										"acceptedAnswer": {
+											"@type": "Answer",
+											"text": "Yes. After-hours and weekend scheduling is available for occupied commercial spaces in Clark County where daytime work would disrupt operations. Call (360) 216-9920 to discuss scheduling."
+										}
+									},
+									{
+										"@type": "Question",
+										"name": "Do you invoice property managers or work with facility networks?",
+										"acceptedAnswer": {
+											"@type": "Answer",
+											"text": "Yes. Norbilt works with landlords, property managers, and facility management companies in Clark County on a recurring basis. We can invoice property management companies directly and are set up to work with facility networks. Certificate of insurance available on request."
+										}
 									}
 								]
 							}
@@ -187,11 +199,7 @@ export default function HandymanPage() {
 						</p>
 
 						<div className="flex items-center gap-2 animate-fade-in-up animate-delay-200">
-							{[...Array(5)].map((_, i) => (
-								<Star key={i} className="w-5 h-5 fill-[#FFB800] text-[#FFB800]" />
-							))}
-							<span className="text-white font-black text-sm ml-1">5.0</span>
-							<span className="text-white/60 text-sm">&middot; Google Rated</span>
+							<span className="text-white font-black text-sm">Licensed · Bonded · Insured</span>
 						</div>
 
 						<div className="flex flex-col sm:flex-row gap-4 pt-4 animate-fade-in-up animate-delay-300">
@@ -531,6 +539,18 @@ export default function HandymanPage() {
 								q: "Do you offer senior-friendly handyman services?",
 								a: "Yes. We regularly help seniors with grab bar installation, slip-resistant thresholds, door adjustments, smart lock installation, and general home maintenance. We are licensed, insured, and take extra care to leave every job site clean and safe.",
 							},
+							{
+								q: "Do you do commercial repairs for offices and retail?",
+								a: "Yes. Norbilt does commercial repairs for offices and retail spaces in Clark County. Common scopes include drywall and ceiling tile repair, door and hardware replacement, restroom accessory installs, and facility punch lists. Certificate of insurance available for property management companies and national facility networks.",
+							},
+							{
+								q: "Can you work after hours or on weekends?",
+								a: "Yes. After-hours and weekend scheduling is available for occupied commercial spaces in Clark County where daytime work would disrupt operations. Call (360) 216-9920 to discuss scheduling.",
+							},
+							{
+								q: "Do you invoice property managers or work with facility networks?",
+								a: "Yes. Norbilt works with landlords, property managers, and facility management companies in Clark County on a recurring basis. We can invoice property management companies directly and are set up to work with facility networks. Certificate of insurance available on request.",
+							},
 						].map((item, i) => (
 							<div
 								key={i}
@@ -562,7 +582,7 @@ export default function HandymanPage() {
 							{[...Array(5)].map((_, i) => (
 								<Star key={i} className="w-5 h-5 fill-[#FFB800] text-[#FFB800]" />
 							))}
-							<span className="text-[#1F2E2B] font-black text-sm ml-2">5.0 on Google</span>
+							<span className="text-[#1F2E2B] font-black text-sm ml-2">Clark County</span>
 						</div>
 					</div>
 					<div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

@@ -253,7 +253,7 @@ export default function PortfolioPage() {
 							<div className="grid grid-cols-2 gap-4">
 								{[
 									{ value: "250+", label: "Projects Completed" },
-									{ value: "5.0", label: "Google Rating" },
+									{ value: "Free", label: "Written Estimates" },
 									{ value: "5+", label: "Years in Clark County" },
 									{ value: "100%", label: "Licensed" },
 								].map((stat) => (

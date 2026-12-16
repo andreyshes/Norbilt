@@ -663,18 +663,16 @@ export default function HomePageContent() {
 							/>
 						</div>
 						<div className="absolute -bottom-8 -right-8 bg-[#1F2E2B] p-10 rounded-2xl shadow-2xl border-b-8 border-[#FFB800]">
-							<p className="text-[#FFB800] font-black text-6xl">5.0</p>
-							<div className="flex gap-1 mb-2">
-								{[...Array(5)].map((_, i) => (
-									<Star
-										key={i}
-										className="w-5 h-5 fill-[#FFB800] text-[#FFB800]"
-									/>
-								))}
-							</div>
-							<p className="text-white/60 text-[10px] uppercase font-black italic">
-								Clark County Rated
-							</p>
+							<a
+								href="https://www.google.com/maps/place/Norbilt/@45.6933319,-122.5403396,11z/data=!3m1!4b1!4m6!3m5!1s0x6ba3be3e3106abb:0x1cb70e756db2c95b!8m2!3d45.6933319!4d-122.5403396!16s%2Fg%2F11yzz5_myb"
+								target="_blank"
+								rel="noopener noreferrer"
+								className="block hover:opacity-90 transition-opacity"
+							>
+								<p className="text-[#FFB800] font-black text-sm uppercase tracking-widest">Read our</p>
+								<p className="text-white font-black text-sm mt-1 uppercase tracking-widest">reviews on</p>
+								<p className="text-[#FFB800]/80 text-[10px] uppercase font-black italic">Google →</p>
+							</a>
 						</div>
 					</div>
 					<div>

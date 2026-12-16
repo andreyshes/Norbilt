@@ -16,6 +16,45 @@ import {
 
 import SectionHeader from "@/app/components/SectionHeader";
 
+const faqs = [
+	{
+		q: "How much does flooring installation cost in Vancouver WA?",
+		a: "Based on 2026 Clark County rates: LVP installation runs $4.75–$7 per sq ft installed, engineered hardwood $7–$10, tile $9.25–$14, laminate $3.50–$6, and subfloor repair $230–$800+ depending on damage area. We provide a free written estimate before any work starts.",
+	},
+	{
+		q: "Can you repair a section of flooring without replacing the whole floor?",
+		a: "Yes — for most LVP, laminate, and hardwood floors we can replace damaged planks or sections. The key factor is whether matching material is still available. We advise on the best approach during the free estimate.",
+	},
+	{
+		q: "Do you handle subfloor repairs?",
+		a: "Yes. Soft spots, squeaks, and water-damaged subfloor are common in Clark County homes. We assess and repair before installing new flooring — skipping this step leads to floor failure, so we always check.",
+	},
+	{
+		q: "What's the most popular flooring for Clark County homes?",
+		a: "LVP (luxury vinyl plank) is the most requested — it handles Clark County humidity well, is waterproof, and installs over most existing subfloors. For kitchens and baths we often recommend tile. We'll walk through the best option for your specific room and budget.",
+	},
+	{
+		q: "How long does flooring installation take?",
+		a: "A single room takes 1 day. A full main floor takes 2–3 days. Large multi-room projects or those with subfloor work take 3–5 days. We confirm the exact timeline during your free estimate.",
+	},
+	{
+		q: "Is your flooring work covered by a warranty?",
+		a: "Yes. All Norbilt flooring installs are backed by a written flat-rate estimate. If planks lift, tiles crack at grout lines, or any installation issue arises, we return and fix it at no charge within the warranty period.",
+	},
+	{
+		q: "Who installs LVP flooring in Vancouver, WA?",
+		a: "Norbilt installs LVP flooring throughout Vancouver, WA and Clark County. Owner Andrey Shestopal handles flooring installs as a licensed Washington contractor (WA Lic. NORBI**741CS). We install floating LVP, glue-down LVP, and can coordinate subfloor prep before any install. Free written estimate for all Vancouver and Clark County flooring projects.",
+	},
+	{
+		q: "Do you install flooring I already bought?",
+		a: "Yes. Norbilt installs owner-supplied flooring throughout Clark County. Bring your own LVP, hardwood, or tile and we provide labor and prep. We do ask to review the material before scheduling to confirm it's the right product for your subfloor type — some floating products aren't appropriate for concrete slabs, and we'll flag that at the estimate.",
+	},
+	{
+		q: "Do you moisture-test concrete before installing LVP?",
+		a: "Yes. For any LVP installation over a concrete slab, Norbilt performs a moisture assessment before install. High slab moisture causes adhesive failure on glue-down products and can trap moisture under floating floors, leading to mold and planks that cup or buckle. We use a calcium chloride or pin-type moisture meter and disclose the reading in the estimate. If moisture is above spec, we recommend a mitigation product before we lay flooring.",
+	},
+];
+
 export default function FlooringPage() {
 	const services = [
 		{
@@ -72,13 +111,25 @@ export default function FlooringPage() {
 				dangerouslySetInnerHTML={{
 					__html: JSON.stringify({
 						"@context": "https://schema.org",
-						"@type": "Service",
-						"name": "Flooring Installation in Vancouver WA",
-						"provider": { "@id": "https://www.norbilt.com/#business" },
-						"areaServed": "Clark County, WA",
-						"description": "LVP, hardwood, and tile flooring installation, transitions, baseboard renail, and minor repairs throughout Clark County WA. Single-room updates to full main-floor installs.",
-						"serviceType": "Flooring Installation",
-						"url": "https://www.norbilt.com/services/flooring"
+						"@graph": [
+							{
+								"@type": "Service",
+								"name": "Flooring Installation in Vancouver WA",
+								"provider": { "@id": "https://www.norbilt.com/#business" },
+								"areaServed": "Clark County, WA",
+								"description": "LVP, hardwood, and tile flooring installation, transitions, baseboard renail, and minor repairs throughout Clark County WA. Single-room updates to full main-floor installs.",
+								"serviceType": "Flooring Installation",
+								"url": "https://www.norbilt.com/services/flooring",
+							},
+							{
+								"@type": "FAQPage",
+								mainEntity: faqs.map((f) => ({
+									"@type": "Question",
+									name: f.q,
+									acceptedAnswer: { "@type": "Answer", text: f.a },
+								})),
+							},
+						],
 					}),
 					}}
 				/>
@@ -272,32 +323,7 @@ export default function FlooringPage() {
 						<p className="text-gray-500 mt-4">Common questions about flooring repair and installation in Vancouver WA.</p>
 					</div>
 					<div className="space-y-6">
-						{[
-							{
-								q: "How much does flooring installation cost in Vancouver WA?",
-								a: "Based on 2026 Clark County rates: LVP installation runs $4.75–$7 per sq ft installed, engineered hardwood $7–$10, tile $9.25–$14, laminate $3.50–$6, and subfloor repair $230–$800+ depending on damage area. We provide a free written estimate before any work starts.",
-							},
-							{
-								q: "Can you repair a section of flooring without replacing the whole floor?",
-								a: "Yes — for most LVP, laminate, and hardwood floors we can replace damaged planks or sections. The key factor is whether matching material is still available. We advise on the best approach during the free estimate.",
-							},
-							{
-								q: "Do you handle subfloor repairs?",
-								a: "Yes. Soft spots, squeaks, and water-damaged subfloor are common in Clark County homes. We assess and repair before installing new flooring — skipping this step leads to floor failure, so we always check.",
-							},
-							{
-								q: "What's the most popular flooring for Clark County homes?",
-								a: "LVP (luxury vinyl plank) is the most requested — it handles Clark County humidity well, is waterproof, and installs over most existing subfloors. For kitchens and baths we often recommend tile. We'll walk through the best option for your specific room and budget.",
-							},
-							{
-								q: "How long does flooring installation take?",
-								a: "A single room takes 1 day. A full main floor takes 2–3 days. Large multi-room projects or those with subfloor work take 3–5 days. We confirm the exact timeline during your free estimate.",
-							},
-							{
-								q: "Is your flooring work covered by a warranty?",
-								a: "Yes. All Norbilt flooring installs are backed by a written flat-rate estimate. If planks lift, tiles crack at grout lines, or any installation issue arises, we return and fix it at no charge within the warranty period.",
-							},
-						].map((item, i) => (
+						{faqs.map((item, i) => (
 							<div key={i} className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
 								<h3 className="text-lg font-black text-[#1F2E2B] mb-3">{item.q}</h3>
 								<p className="text-gray-600 leading-relaxed">{item.a}</p>

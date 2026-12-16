@@ -101,6 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		"finish-carpentry",
 		"bathroom-remodel",
 		"kitchen-remodel",
+		"kitchen-bath",
 		"flooring",
 		"door-window",
 		"lighting",

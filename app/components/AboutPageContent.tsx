@@ -33,8 +33,8 @@ export default function AboutPageContent() {
 		},
 		{
 			icon: Star,
-			label: "Licensed",
-			sub: "13 Google reviews, all five stars",
+			label: "Free Written Estimates",
+			sub: "Written flat-rate price before we touch anything",
 		},
 	];
 
@@ -49,7 +49,7 @@ export default function AboutPageContent() {
 			icon: Shield,
 			title: "Licensed for Every Job",
 			description:
-				"Washington State requires a contractor's license for repair work above $500. Norbilt is licensed and insured — protecting you legally and keeping your homeowner's insurance intact.",
+				"Washington requires contractors who do this kind of work for pay to be registered with L&I. Norbilt is registered, bonded and insured — verify it on the L&I lookup.",
 		},
 		{
 			icon: Wrench,
@@ -59,9 +59,9 @@ export default function AboutPageContent() {
 		},
 		{
 			icon: MapPin,
-			title: "Clark County Only",
+			title: "Clark County First",
 			description:
-				"We don't chase volume across the metro. Staying in Clark County means faster scheduling, local material sourcing, and a crew that knows your neighborhood's construction.",
+				"Clark County first. Remodels and flooring are Clark County only; small handyman jobs are also available in Portland.",
 		},
 	];
 
@@ -117,7 +117,7 @@ export default function AboutPageContent() {
 						{[
 							{ value: "5+", label: "Years in the Trade" },
 							{ value: "250+", label: "Clark County Projects" },
-							{ value: "5.0 ★", label: "Google Rating" },
+							{ value: "Free", label: "Written Estimates" },
 							{ value: "$0", label: "Cost for Your Estimate" },
 						].map((stat) => (
 							<div key={stat.label}>
@@ -173,8 +173,7 @@ export default function AboutPageContent() {
 								between — licensed, insured, and priced fairly.
 							</p>
 							<p>
-								I've spent <strong>5+ years doing this work</strong> in Clark County,
-								across every type of home — 1950s ranches in Hazel Dell, new builds
+								I've spent <strong>5+ years in the trade before founding Norbilt</strong>, working across Clark County homes — 1950s ranches in Hazel Dell, new builds
 								in Ridgefield, older colonials in Camas, and everything in between.
 								That repetition means I know what's likely behind your walls before
 								we open them, and I know how to price a job honestly the first time.

@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "Crown Molding Cost Vancouver WA | 2026 | Norbilt",
 	description:
-		"Crown molding installation in Vancouver WA runs $8–$20/LF installed. A typical room: $500–$1,500. Profile types, what drives cost, and coped vs. mitered corners explained.",
+		"Crown molding installation in Vancouver WA costs $8–$20/LF installed. Typical room: $500–$1,500. Profile types, cost factors, and coped corners explained.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/crown-molding-installation-cost-vancouver-wa",
 	},

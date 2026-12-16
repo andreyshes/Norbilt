@@ -68,7 +68,7 @@ export default function AboutPage() {
 								url: "https://www.norbilt.com/about",
 								name: "About Norbilt — Licensed General Contractor Vancouver WA",
 								description:
-									"Learn about Andrey, the licensed general contractor behind Norbilt. 5+ years in the trade, 250+ Clark County projects, WA contractor registration (verify at contractors.lni.wa.gov).",
+									"Learn about Andrey Shestopal, the licensed general contractor behind Norbilt. 5+ years in the trade before founding Norbilt. WA contractor registration NORBI**741CS (verify at contractors.lni.wa.gov).",
 								mainEntity: { "@id": "https://www.norbilt.com/about#founder" },
 							},
 						],

@@ -132,10 +132,10 @@ const reviews = [
 ];
 
 const stats = [
-	{ value: "5.0", label: "Average Rating" },
+	{ value: "5+", label: "Years in the Trade" },
 	{ value: "50+", label: "Projects Completed" },
-	{ value: "5+", label: "Years Serving Clark County" },
-	{ value: "100%", label: "Licensed" },
+	{ value: "Free", label: "Written Estimates" },
+	{ value: "100%", label: "Licensed & Insured" },
 ];
 
 const serviceAreas = [
@@ -203,6 +203,14 @@ export default function ReviewsPage() {
 								Real feedback from real customers across Vancouver, Battle
 								Ground, Camas, Felida, and all of Clark County, WA.
 							</p>
+							<a
+								href="https://www.google.com/maps/place/Norbilt/@45.6933319,-122.5403396,11z/data=!3m1!4b1!4m6!3m5!1s0x6ba3be3e3106abb:0x1cb70e756db2c95b!8m2!3d45.6933319!4d-122.5403396!16s%2Fg%2F11yzz5_myb"
+								target="_blank"
+								rel="noopener noreferrer"
+								className="inline-flex items-center gap-2 text-[#FFB800] font-black text-sm uppercase tracking-widest hover:text-white transition-colors"
+							>
+								Read our reviews on Google →
+							</a>
 						</div>
 					</div>
 				</section>

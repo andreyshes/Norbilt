@@ -112,16 +112,7 @@ const schema = {
 				{ "@type": "ListItem", position: 3, name: "Kitchen & Bath Remodeling", item: "https://www.norbilt.com/services/kitchen-bath" },
 			],
 		},
-		{
-			"@type": "LocalBusiness",
-			name: "Norbilt",
-			url: "https://www.norbilt.com/services/kitchen-bath",
-			telephone: "+1-3602169920",
-			areaServed: "Clark County, WA",
-			description:
-				"Licensed kitchen and bathroom update contractor serving Vancouver WA and Clark County. Cabinet hardware, faucets, tile, tub-to-shower conversions, full remodels.",
-
-		},
+		{ "@id": "https://www.norbilt.com/#business" },
 		{
 			"@type": "FAQPage",
 			mainEntity: faqs.map((f) => ({
@@ -219,7 +210,7 @@ export default function KitchenBathPage() {
 						</h1>
 
 						<p className="text-xl text-white/90 leading-relaxed max-w-2xl font-medium border-l-4 border-[#FFB800] pl-6">
-							From a Full gut remodels, tub-to-shower conversions, vanity and tile replacements, kitchen updates, and cosmetic refreshes — Norbilt handles every level of kitchen and bathroom remodeling in Clark County. Licensed WA contractor, backed by a written flat-rate estimate.
+							From full gut remodels, tub-to-shower conversions, vanity and tile replacements, kitchen updates, and cosmetic refreshes — Norbilt handles every level of kitchen and bathroom remodeling in Clark County. Licensed WA contractor, backed by a written flat-rate estimate.
 						</p>
 
 						<div className="pt-4">
@@ -240,12 +231,25 @@ export default function KitchenBathPage() {
 
 			{/* BREADCRUMB */}
 			<div className="bg-[#FDFCFB] border-b border-gray-100">
-				<div className="max-w-7xl mx-auto px-6 lg:px-8 py-3">
+				<div className="max-w-7xl mx-auto px-6 lg:px-8 py-3 flex flex-wrap items-center gap-x-6 gap-y-2">
 					<Link
 						href="/services"
 						className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#2D5A3D] hover:text-[#FFB800] transition-colors"
 					>
 						← All Services
+					</Link>
+					<span className="text-gray-200 hidden sm:inline">|</span>
+					<Link
+						href="/services/kitchen-remodel"
+						className="text-xs font-black uppercase tracking-widest text-gray-400 hover:text-[#FFB800] transition-colors"
+					>
+						Planning just a kitchen? See kitchen remodeling →
+					</Link>
+					<Link
+						href="/services/bathroom-remodel"
+						className="text-xs font-black uppercase tracking-widest text-gray-400 hover:text-[#FFB800] transition-colors"
+					>
+						Just a bathroom? See bathroom remodeling →
 					</Link>
 				</div>
 			</div>

@@ -28,7 +28,8 @@ const faqs = [
 			},
 			{
 				q: "Do you give a price upfront or charge by the hour?",
-				a: "We price by the job, not the hour. You get a flat written quote before work begins. We've completed 250+ projects across Clark County this way — no open-ended invoices, no surprises at the end.",
+				// TODO(andrey): confirm "250+" project count is accurate before publishing
+				a: "We price by the job, not the hour. You get a flat written quote before work begins — no open-ended invoices, no surprises at the end.",
 			},
 		],
 	},
@@ -44,11 +45,11 @@ const faqs = [
 			},
 			{
 				q: "Why does licensing matter for home repair in WA?",
-				a: "Washington State requires a contractor's license for repair work above $500. An unlicensed person doing electrical-adjacent, plumbing-adjacent, or structural work puts your home insurance at risk — if something goes wrong, your insurer can deny the claim. Norbilt is licensed for every job we take.",
+				a: "Washington requires contractors who do this kind of work for pay to be registered with L&I. An unregistered person doing electrical-adjacent, plumbing-adjacent, or structural work puts your home insurance at risk — if something goes wrong, your insurer can deny the claim. Norbilt is registered, bonded and insured — verify it on the L&I lookup at contractors.lni.wa.gov.",
 			},
 			{
 				q: "What's the difference between a handyman and a licensed general contractor?",
-				a: "In Washington, an unlicensed handyman is legally limited to jobs under $500. A licensed general contractor like Norbilt can legally handle larger repairs, remodels, and any work that requires permits. We do jobs that unlicensed handymen legally can't.",
+				a: "A registered contractor like Norbilt can legally handle remodels and any work that requires permits. We do jobs that unregistered handymen legally can't, and we carry insurance that protects your home if something goes wrong.",
 			},
 			{
 				q: "Are you insured if something gets damaged during the job?",
