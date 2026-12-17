@@ -50,7 +50,7 @@ const materialComparison = [
 ];
 
 const neighborhoods = [
-	{ area: "Daybreak", note: "2000s–2010s subdivision. Builder-grade carpet is nearing the end of its lifespan in many homes here. LVP replacement throughout the main level is the #1 project we see — open layouts average 800–1,400 sq ft of main-floor flooring." },
+	{ area: "Daybreak", note: "2000s–2010s subdivision. Builder-grade carpet is nearing the end of its lifespan in many homes here. LVP replacement throughout the main level is the most common flooring upgrade here — open layouts average 800–1,400 sq ft of main-floor flooring." },
 	{ area: "Cherry Grove", note: "1970s–1990s ranch homes with a mix of old carpet, vinyl, and occasionally original hardwood under carpet. Subfloor repairs are more common here — budget an extra $500–$1,500 for leveling." },
 	{ area: "Lewisville / Rural Battle Ground", note: "Larger homes on acreage. Engineered hardwood and solid hardwood installs are more common — homeowners here invest in the $10,000–$25,000+ range for whole-home flooring." },
 	{ area: "South Battle Ground (119th St corridor)", note: "Entry-level and move-up homes. LVP for main living areas and carpet for bedrooms is the most common combination — projects typically run $5,000–$9,000 total." },
@@ -60,7 +60,7 @@ const drivers = [
 	{ title: "PNW Moisture Makes LVP the Default", body: "Battle Ground gets significant rainfall and many homes have concrete slabs in the lower level. LVP is 100% waterproof, dimensionally stable, and installs directly over concrete — which is why it has become the dominant choice in north Clark County for main living areas and below-grade spaces." },
 	{ title: "1980s–2000s Homes Need Subfloor Work", body: "Many Cherry Grove and Daybreak-era homes have subfloor seams that have shifted over decades, especially near load-bearing walls and transitions. On any project, we assess the subfloor condition before quoting — a flat, solid subfloor is what separates a flooring job that lasts 20 years from one that creaks in 3." },
 	{ title: "Open Floor Plans = Larger Projects", body: "Ranch and split-level homes in Battle Ground often have 800–1,500 sq ft of continuous open living space. That's actually a pricing advantage — fewer transitions, less waste, and less labor per square foot than a room-by-room install." },
-	{ title: "Fewer Licensed Contractors Serve North Clark County", body: "Most flooring contractors are based in Vancouver or Camas. Norbilt is one of the most active licensed contractors specifically in the Battle Ground area, which means faster scheduling, no outsourcing, and someone who actually knows the north county housing stock." },
+	{ title: "Fewer Licensed Contractors Serve North Clark County", body: "Most flooring contractors are based in Vancouver or Camas. Norbilt has completed projects in the Battle Ground area — faster scheduling, no outsourcing, and someone who actually knows the north county housing stock." },
 	{ title: "Asbestos Is Still a Factor in Pre-1985 Homes", body: "Some original sheet vinyl and floor adhesive in homes built before 1985 contains asbestos. Disturbing it without testing is illegal in Washington. We recommend testing on any Cherry Grove home built before 1985 before any flooring removal begins ($150–$400 for certified testing)." },
 ];
 

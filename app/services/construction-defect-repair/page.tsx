@@ -33,7 +33,7 @@ const faqs = [
 	},
 	{
 		q: "Do you repair window and door leaks?",
-		a: "Yes. Window and door leak repair is one of the most common calls in Clark County's wet climate. We identify the entry point — often failed flashing, caulk, or improper installation — fix the source, and restore any interior damage to drywall, trim, or flooring.",
+		a: "Yes. Window and door leak repair is a common issue in Clark County's wet climate. We identify the entry point — often failed flashing, caulk, or improper installation — fix the source, and restore any interior damage to drywall, trim, or flooring.",
 	},
 	{
 		q: "What if the damage is from a previous contractor's poor work?",

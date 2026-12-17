@@ -131,7 +131,7 @@ export default function BathroomRemodel() {
 								{
 									number: "02",
 									title: "You Smell Musty Even After Cleaning",
-									body: "A persistent musty smell in a clean bathroom almost always means mold is growing somewhere you can't see — behind the shower surround, under the subfloor, or inside the wall cavity. This is one of the most common things we find in Clark County homes built in the 1980s–2000s with original tile work.",
+									body: "A persistent musty smell in a clean bathroom almost always means mold is growing somewhere you can't see — behind the shower surround, under the subfloor, or inside the wall cavity. This is common in Clark County homes built in the 1980s–2000s with original tile work.",
 								},
 								{
 									number: "03",

@@ -185,7 +185,7 @@ export default function KitchenBathPage() {
 						"name": "Kitchen & Bathroom Remodeling in Vancouver WA",
 						"provider": { "@id": "https://www.norbilt.com/#business" },
 						"areaServed": "Clark County, WA",
-						"description": "Full gut remodels, tub-to-shower conversions, vanity and tile replacements, backsplash installs, and cosmetic refreshes by a licensed WA contractor throughout Clark County. written flat-rate estimate.",
+						"description": "Full gut remodels, tub-to-shower conversions, vanity and tile replacements, backsplash installs, and cosmetic refreshes by a licensed WA contractor throughout Clark County. Written flat-rate estimate.",
 						"serviceType": "Kitchen & Bathroom Remodeling",
 						"url": "https://www.norbilt.com/services/kitchen-bath"
 					}),
@@ -194,7 +194,11 @@ export default function KitchenBathPage() {
 				<div className="overflow-hidden bg-[#FDFCFB]">
 
 			{/* HERO */}
-			<section className="relative min-h-[80vh] flex items-center overflow-hidden">
+			{/* paddingTop reserves the real fixed-header height (+24px) so the badge/H1 never render under the header — see --header-h in globals.css / Navigation.tsx */}
+			<section
+				className="relative min-h-[80vh] flex items-center overflow-hidden"
+				style={{ paddingTop: "calc(var(--header-h) + 24px)", paddingBottom: "8rem" }}
+			>
 				<div className="absolute inset-0 z-0">
 					<Image
 						src="/remodel-images/IMG_7646.jpg"
@@ -207,7 +211,7 @@ export default function KitchenBathPage() {
 					<div className="absolute inset-0 bg-linear-to-r from-[#14201D] via-[#14201D]/85 to-transparent" />
 				</div>
 
-				<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-32">
+				<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
 					<div className="max-w-4xl space-y-6">
 						<div className="flex items-center gap-3">
 							<span className="px-4 py-1 bg-[#FFB800] text-black text-xs font-black uppercase tracking-widest rounded">

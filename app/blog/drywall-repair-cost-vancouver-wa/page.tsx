@@ -107,8 +107,8 @@ export default function DrywallRepairCost() {
 												{/* INTRO */}
 						<div className="space-y-6 text-gray-700 text-lg leading-relaxed">
 							<p>
-								Drywall damage is one of the most common repair requests we get
-								from Vancouver homeowners — and one of the most mispriced. Quotes
+								Drywall damage is one of the most common repairs
+								for Vancouver homeowners — and one of the most mispriced. Quotes
 								can vary wildly depending on who you call. Here's a straight
 								breakdown of what drywall repair actually costs in Clark County,
 								based on 2026 Clark County rates across Vancouver, Salmon Creek,

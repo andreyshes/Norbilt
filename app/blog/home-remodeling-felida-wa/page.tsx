@@ -196,8 +196,8 @@ export default function BlogPost() {
 							Most Common Projects in Felida
 						</h2>
 						<p className="text-[#2C3E3A] leading-relaxed">
-							Given the 1980–2000 construction window and the ownership profile, the projects we see
-							most often in Felida break down like this:
+							Given the 1980–2000 construction window and the ownership profile, the most common
+							projects in Felida break down like this:
 						</p>
 						<ul className="space-y-3 pl-4">
 							{[

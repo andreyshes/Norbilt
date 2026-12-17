@@ -142,7 +142,7 @@ export default function RidgefieldHandymanPost() {
 				{/* INTRO */}
 				<section className="space-y-5 text-gray-700 text-lg leading-relaxed font-medium">
 					<p>
-						Ridgefield has grown fast — and new construction means a whole category of handyman jobs that come up once the builder warranty expires. Sticking doors from initial settling, unfinished punch-list items, caulk that was rushed, hardware that was skipped — these are the most common calls we get from Ridgefield homeowners.
+						Ridgefield has grown fast — and new construction means a whole category of handyman jobs that come up once the builder warranty expires. Sticking doors from initial settling, unfinished punch-list items, caulk that was rushed, hardware that was skipped — these are the most common handyman calls in Ridgefield.
 					</p>
 					<p>
 						Norbilt is a licensed WA General Contractor serving Ridgefield, Union Ridge, Ridgefield Crossings, and all of north Clark County. We charge the same rates as Vancouver with no travel surcharge and offer same-week scheduling.
@@ -294,7 +294,7 @@ export default function RidgefieldHandymanPost() {
 						Book a Handyman in Ridgefield WA
 					</h2>
 					<p className="text-[#A7C4B5] font-medium mb-8 max-w-lg mx-auto">
-						Norbilt is a licensed WA General Contractor serving Ridgefield and all of Clark County. licensed, fully insured, written flat-rate estimate. Free same-week estimates.
+						Norbilt is a licensed WA General Contractor serving Ridgefield and all of Clark County. Bonded, fully insured, written flat-rate estimate. Free same-week estimates.
 					</p>
 					<div className="flex flex-col sm:flex-row gap-4 justify-center">
 						<Link

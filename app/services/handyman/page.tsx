@@ -169,7 +169,11 @@ export default function HandymanPage() {
 			<div className="overflow-hidden bg-[#FDFCFB]">
 
 			{/* HERO SECTION - BILLBOARD STYLE */}
-			<section className="relative min-h-[75vh] flex items-center overflow-hidden">
+			{/* paddingTop reserves the real fixed-header height (+24px) so the badge/H1 never render under the header — see --header-h in globals.css / Navigation.tsx */}
+			<section
+				className="relative min-h-[75vh] flex items-center overflow-hidden"
+				style={{ paddingTop: "calc(var(--header-h) + 24px)", paddingBottom: "8rem" }}
+			>
 				<div className="absolute inset-0 z-0">
 					<Image
 						src="https://plus.unsplash.com/premium_photo-1682597000363-97fdf9b85bbc?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGhhbmR5bWFufGVufDB8fDB8fHww"
@@ -182,7 +186,7 @@ export default function HandymanPage() {
 					<div className="absolute inset-0 bg-linear-to-r from-[#14201D] via-[#14201D]/85 to-transparent" />
 				</div>
 
-				<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-32">
+				<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
 					<div className="max-w-4xl space-y-6">
 						<div className="flex items-center gap-3 animate-fade-in-up">
 							<span className="px-4 py-1 bg-[#FFB800] text-black text-xs font-black uppercase tracking-widest rounded">

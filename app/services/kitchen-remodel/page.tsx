@@ -152,7 +152,7 @@ const schema = {
 			provider: { "@id": "https://www.norbilt.com/#business" },
 			areaServed: "Clark County, WA",
 			description:
-				"Licensed kitchen remodeling contractor serving Vancouver WA and Clark County. Full gut remodels, cabinet replacement and reface, countertop installation, backsplash, and fixture upgrades. written flat-rate estimate.",
+				"Licensed kitchen remodeling contractor serving Vancouver WA and Clark County. Full gut remodels, cabinet replacement and reface, countertop installation, backsplash, and fixture upgrades. Written flat-rate estimate.",
 			serviceType: "Kitchen Remodeling",
 			url: "https://www.norbilt.com/services/kitchen-remodel",
 		},
@@ -211,7 +211,11 @@ export default function KitchenRemodelPage() {
 
 			<div className="overflow-hidden bg-[#FDFCFB]">
 				{/* HERO */}
-				<section className="relative min-h-[80vh] flex items-center overflow-hidden">
+				{/* paddingTop reserves the real fixed-header height (+24px) so the badge/H1 never render under the header — see --header-h in globals.css / Navigation.tsx */}
+				<section
+					className="relative min-h-[80vh] flex items-center overflow-hidden"
+					style={{ paddingTop: "calc(var(--header-h) + 24px)", paddingBottom: "8rem" }}
+				>
 					<div className="absolute inset-0 z-0">
 						<Image
 							src="/remodel-images/IMG_7646.jpg"
@@ -224,7 +228,7 @@ export default function KitchenRemodelPage() {
 						<div className="absolute inset-0 bg-linear-to-r from-[#14201D] via-[#14201D]/85 to-transparent" />
 					</div>
 
-					<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-32">
+					<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
 						<div className="max-w-4xl space-y-6">
 							<div className="flex items-center gap-3">
 								<span className="px-4 py-1 bg-[#FFB800] text-black text-xs font-black uppercase tracking-widest rounded">
@@ -238,7 +242,7 @@ export default function KitchenRemodelPage() {
 							</h1>
 
 							<p className="text-xl text-white/90 leading-relaxed max-w-2xl font-medium border-l-4 border-[#FFB800] pl-6">
-								From a single-day hardware swap to a full gut remodel — Norbilt handles every level of kitchen remodeling in Clark County. Cabinets, countertops, backsplash, fixtures, and full layout changes. Licensed WA contractor. written flat-rate estimate.
+								From a single-day hardware swap to a full gut remodel — Norbilt handles every level of kitchen remodeling in Clark County. Cabinets, countertops, backsplash, fixtures, and full layout changes. Licensed WA contractor. Written flat-rate estimate.
 							</p>
 
 							<div className="pt-4">

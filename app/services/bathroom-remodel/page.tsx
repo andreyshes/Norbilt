@@ -140,7 +140,7 @@ const schema = {
 				{ "@type": "AdministrativeArea", name: "Clark County", containedInPlace: { "@type": "State", name: "Washington" } },
 			],
 			description:
-				"Licensed bathroom remodeling contractor serving Vancouver WA and Clark County. Tub-to-shower conversions, full gut remodels, vanity installs, tile work, and cosmetic refreshes. written flat-rate estimate.",
+				"Licensed bathroom remodeling contractor serving Vancouver WA and Clark County. Tub-to-shower conversions, full gut remodels, vanity installs, tile work, and cosmetic refreshes. Written flat-rate estimate.",
 			serviceType: "Bathroom Remodeling",
 			url: "https://www.norbilt.com/services/bathroom-remodel",
 		},
@@ -199,11 +199,15 @@ export default function BathroomRemodelPage() {
 
 			<div className="overflow-hidden bg-[#FDFCFB]">
 				{/* HERO */}
-				<section className="relative min-h-[80vh] flex items-center overflow-hidden">
+				{/* paddingTop reserves the real fixed-header height (+24px) so the badge/H1 never render under the header — see --header-h in globals.css / Navigation.tsx */}
+				<section
+					className="relative min-h-[80vh] flex items-center overflow-hidden"
+					style={{ paddingTop: "calc(var(--header-h) + 24px)", paddingBottom: "8rem" }}
+				>
 					<div className="absolute inset-0 z-0">
 						<Image
-							src="/remodel-images/IMG_7646.jpg"
-							alt="Bathroom remodel contractor Vancouver WA — Norbilt"
+							src="/remodel-images/IMG_1897%202.jpg"
+							alt="Marble tile walk-in shower remodel in Vancouver WA — Norbilt"
 							fill
 							priority
 							sizes="100vw"
@@ -212,7 +216,7 @@ export default function BathroomRemodelPage() {
 						<div className="absolute inset-0 bg-linear-to-r from-[#14201D] via-[#14201D]/85 to-transparent" />
 					</div>
 
-					<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-32">
+					<div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
 						<div className="max-w-4xl space-y-6">
 							<div className="flex items-center gap-3">
 								<span className="px-4 py-1 bg-[#FFB800] text-black text-xs font-black uppercase tracking-widest rounded">
@@ -226,7 +230,7 @@ export default function BathroomRemodelPage() {
 							</h1>
 
 							<p className="text-xl text-white/90 leading-relaxed max-w-2xl font-medium border-l-4 border-[#FFB800] pl-6">
-								Tub-to-shower conversions, full gut remodels, vanity installs, tile work, and cosmetic refreshes — Norbilt handles every level of bathroom remodeling in Clark County. Licensed WA contractor. written flat-rate estimate.
+								Tub-to-shower conversions, full gut remodels, vanity installs, tile work, and cosmetic refreshes — Norbilt handles every level of bathroom remodeling in Clark County. Licensed WA contractor. Written flat-rate estimate.
 							</p>
 
 							<div className="pt-4">

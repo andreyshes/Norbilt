@@ -46,7 +46,7 @@ export const locationsData: Record<string, CityData> = {
 		neighborhoods: ["Downtown", "Uptown", "Cascade Park", "Fishers Landing", "Hazel Dell", "Salmon Creek", "Mill Plain", "Orchards"],
 		housingH2: "Mid-Century to Modern: Vancouver WA Homes",
 		housingNotes:
-			"Vancouver is Clark County's largest and most diverse housing market. The city spans nearly a century of construction — 1940s and 1950s craftsman homes near downtown and Uptown, 1960s–70s ranches in Hazel Dell and Orchards, 1980s–90s suburbia in Salmon Creek and Felida, and newer construction in Cascade Park, Fishers Landing, and Mill Plain. Each era brings different repair realities. Older homes commonly have popcorn ceilings, original drywall with hairline settlement cracks, and outdated fixtures that are overdue for replacement. Homes from the 1980s and 90s often need trim refreshes and bathroom updates. Newer builds in east and north Vancouver tend to be in better structural condition but sometimes have builder-grade finishes that owners want upgraded — thicker trim profiles, custom tile, and higher-end fixture packages. Vancouver's wet winters accelerate caulk failure around windows, tubs, and exterior door frames, making re-caulking one of the most common single-visit repairs we do throughout the city. Norbilt works across all Vancouver zip codes with same-week estimates and flat-rate written quotes.",
+			"Vancouver is Clark County's largest and most diverse housing market. The city spans nearly a century of construction — 1940s and 1950s craftsman homes near downtown and Uptown, 1960s–70s ranches in Hazel Dell and Orchards, 1980s–90s suburbia in Salmon Creek and Felida, and newer construction in Cascade Park, Fishers Landing, and Mill Plain. Each era brings different repair realities. Older homes commonly have popcorn ceilings, original drywall with hairline settlement cracks, and outdated fixtures that are overdue for replacement. Homes from the 1980s and 90s often need trim refreshes and bathroom updates. Newer builds in east and north Vancouver tend to be in better structural condition but sometimes have builder-grade finishes that owners want upgraded — thicker trim profiles, custom tile, and higher-end fixture packages. Vancouver's wet winters accelerate caulk failure around windows, tubs, and exterior door frames, making re-caulking one of the most common single-visit repairs throughout the city. Norbilt works across all Vancouver zip codes with same-week estimates and flat-rate written quotes.",
 		commonProjects: [
 			{ name: "Drywall Repair & Texture Matching", desc: "Settlement cracks, water damage from older plumbing, and hole patches are constant in Vancouver's mid-century housing stock. We match orange peel, knockdown, and smooth textures precisely." },
 			{ name: "Bathroom Updates & Remodels", desc: "Older Vancouver bathrooms — especially in Hazel Dell and Orchards homes — have original 1970s tile and fixtures. Full gut remodels and cosmetic refreshes are among our most requested projects here." },
@@ -127,7 +127,7 @@ export const locationsData: Record<string, CityData> = {
 		cityFAQs: [
 			{
 				q: "Do you work in newer Ridgefield subdivisions like Union Ridge and Bellwood?",
-				a: "Yes — these are some of our most active areas. Newer builds in Union Ridge and Bellwood are structurally sound but often need finish work completed or upgraded. Trim packages, bathroom tile, and flooring upgrades are the most common requests. We provide free on-site estimates and flat-rate written quotes for all Ridgefield homeowners.",
+				a: "Yes — we regularly take on projects in these neighborhoods. Newer builds in Union Ridge and Bellwood are structurally sound but often need finish work completed or upgraded. Trim packages, bathroom tile, and flooring upgrades are the most common requests. We provide free on-site estimates and flat-rate written quotes for all Ridgefield homeowners.",
 			},
 			{
 				q: "How soon can you get to Ridgefield for an estimate?",
@@ -144,7 +144,7 @@ export const locationsData: Record<string, CityData> = {
 	"battle-ground": {
 		name: "Battle Ground, WA",
 		description:
-			"Norbilt provides reliable handyman services and licensed renovations in Battle Ground, WA. North Clark County homes in Daybreak and Cherry Grove vary widely in age and style, from acreage properties on larger lots to newer subdivision homes. Our team handles both small maintenance tasks and larger interior projects throughout Battle Ground. We are one of the most active licensed contractors in this area.",
+			"Norbilt provides reliable handyman services and licensed renovations in Battle Ground, WA. North Clark County homes in Daybreak and Cherry Grove vary widely in age and style, from acreage properties on larger lots to newer subdivision homes. Our team handles both small maintenance tasks and larger interior projects throughout Battle Ground.",
 		neighborhoods: ["Daybreak", "Cherry Grove", "Lewisville", "Tukes Valley", "Battle Ground Village"],
 		housingH2:
 			"Older North County Homes in Battle Ground",
@@ -366,7 +366,7 @@ export const locationsData: Record<string, CityData> = {
 		cityFAQs: [
 			{
 				q: "Is Five Corners in your regular service area?",
-				a: "Yes — Five Corners is one of the most central locations in east Vancouver and a frequent area for Norbilt. No travel surcharge, same-week estimates, and the same licensed standard as any other Clark County address.",
+				a: "Yes — Five Corners is one of the most central locations in east Vancouver. No travel surcharge, same-week estimates, and the same licensed standard as any other Clark County address.",
 			},
 			{
 				q: "What's the most common repair call from Five Corners homeowners?",
@@ -1059,7 +1059,7 @@ export const servicesData: Record<string, ServiceData> = {
 			},
 			{
 				q: "Do you repair window and door leaks?",
-				a: "Yes. Window and door leak repair is one of the most common calls in Clark County's wet climate. We identify the entry point — often failed flashing, caulk, or improper installation — fix the source, and restore any interior damage to drywall, trim, or flooring.",
+				a: "Yes. Window and door leak repair is a common issue in Clark County's wet climate. We identify the entry point — often failed flashing, caulk, or improper installation — fix the source, and restore any interior damage to drywall, trim, or flooring.",
 			},
 		],
 	},

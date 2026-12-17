@@ -272,7 +272,7 @@ export default function FinishCarpentryRidgefieldPage() {
 								{
 									area: "The Lakes / Hillhurst / Fargher Lake",
 									era: "2005–2018 production builds",
-									notes: "Builder-grade 2¼\" colonial baseboard is the standard here — homeowners upgrading to craftsman profile is the most common job we get. Crown molding in the main living area is usually the next request after that. Expect $2,500–$5,500 for a full main-floor trim upgrade.",
+									notes: "Builder-grade 2¼\" colonial baseboard is the standard here — homeowners upgrading to craftsman profile is the most common upgrade in this area. Crown molding in the main living area is usually the next request after that. Expect $2,500–$5,500 for a full main-floor trim upgrade.",
 								},
 								{
 									area: "Downtown / Historic Ridgefield",

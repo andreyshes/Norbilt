@@ -108,8 +108,8 @@ export default function RepairsBeforeSelling() {
 						<div className="space-y-6 text-gray-700 text-lg leading-relaxed">
 							<p>
 								We work with Vancouver and Clark County homeowners every year
-								who are preparing to list their homes. The question we get most
-								often is: &ldquo;What should I fix before I list?&rdquo; The
+								who are preparing to list their homes. The most common
+								question sellers ask is: &ldquo;What should I fix before I list?&rdquo; The
 								honest answer is that it depends on your home — but there are
 								patterns we see consistently in this market.
 							</p>

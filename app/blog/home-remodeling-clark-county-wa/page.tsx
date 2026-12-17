@@ -209,7 +209,7 @@ export default function HomeRemodelingClarkCounty() {
 								Bathroom remodels in Clark County range from a $920 cosmetic refresh (new toilet, faucet, mirror, recaulk, paint) to a $35,000+ primary suite gut with custom tile, heated floors, and layout reconfiguration. The most common mid-range scope — new vanity, tile floor, shower surround, and all fixtures — costs $3,450–$7,500 and takes 3–5 days.
 							</p>
 							<p className="text-gray-700 leading-relaxed">
-								Tub-to-shower conversions deserve their own mention: they're the most-requested project we do in Clark County. A prefab insert runs $1,500–$4,000. A full custom tile walk-in runs $7,500–$15,000+. See the <Link href="/blog/bathtub-to-shower-conversion-cost-clark-county-wa" className="text-[#2D5A3D] font-bold hover:underline">full tub-to-shower guide</Link> for a complete breakdown.
+								Tub-to-shower conversions deserve their own mention: they're one of the most-requested bathroom projects in Clark County. A prefab insert runs $1,500–$4,000. A full custom tile walk-in runs $7,500–$15,000+. See the <Link href="/blog/bathtub-to-shower-conversion-cost-clark-county-wa" className="text-[#2D5A3D] font-bold hover:underline">full tub-to-shower guide</Link> for a complete breakdown.
 							</p>
 							<div className="flex gap-3 flex-wrap">
 								{[

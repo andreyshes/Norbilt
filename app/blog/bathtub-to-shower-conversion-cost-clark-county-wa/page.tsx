@@ -207,7 +207,7 @@ export default function TubToShowerConversion() {
 						<div className="space-y-6 text-gray-700 text-lg leading-relaxed">
 							<p>
 								Converting a bathtub to a shower is one of the most-requested
-								bathroom projects we get in Clark County — and one of the most
+								bathroom projects in Clark County — and one of the most
 								variable in price. A straightforward prefab insert in a guest
 								bath and a custom walk-in tile shower in a primary suite are
 								both "tub-to-shower conversions," but they cost $1,500 and

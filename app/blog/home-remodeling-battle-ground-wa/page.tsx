@@ -188,7 +188,7 @@ export default function BlogPost() {
 						</h2>
 						<p className="text-[#2C3E3A] leading-relaxed">
 							Kitchen remodels in Battle Ground range from a targeted cosmetic refresh ($500–$2,000) to a full gut
-							remodel with custom cabinets and new layout ($20,000–$35,000+). The most common scope we see is a
+							remodel with custom cabinets and new layout ($20,000–$35,000+). The most common scope is a
 							mid-range kitchen update: new countertops, tile backsplash, cabinet reface or replacement, and
 							updated fixtures. That typically runs $8,000–$18,000 and takes 2–4 weeks.
 						</p>

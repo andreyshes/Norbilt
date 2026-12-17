@@ -294,7 +294,7 @@ export default function SalmonCreekHandymanPost() {
 						Book a Handyman in Salmon Creek WA
 					</h2>
 					<p className="text-[#A7C4B5] font-medium mb-8 max-w-lg mx-auto">
-						Norbilt is a licensed WA General Contractor serving Salmon Creek and all of Clark County. licensed, fully insured, written flat-rate estimate. Free same-week estimates.
+						Norbilt is a licensed WA General Contractor serving Salmon Creek and all of Clark County. Bonded, fully insured, written flat-rate estimate. Free same-week estimates.
 					</p>
 					<div className="flex flex-col sm:flex-row gap-4 justify-center">
 						<Link

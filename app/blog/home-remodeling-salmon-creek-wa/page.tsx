@@ -216,7 +216,7 @@ export default function BlogPost() {
 								},
 								{
 									title: "LVP flooring to replace carpet",
-									detail: "This is the single most common standalone project we see in Salmon Creek. Carpet from the late 1990s or early 2000s is done — even if it looks okay, it's holding odors and wear that no cleaning will fix. LVP (luxury vinyl plank) is the most common replacement: it handles PNW moisture better than solid hardwood, installs over existing subfloor in most cases, and looks clean in any finish level. $3,500–$8,000 for 1,000 sq ft.",
+									detail: "This is the single most common standalone project in Salmon Creek. Carpet from the late 1990s or early 2000s is done — even if it looks okay, it's holding odors and wear that no cleaning will fix. LVP (luxury vinyl plank) is the most common replacement: it handles PNW moisture better than solid hardwood, installs over existing subfloor in most cases, and looks clean in any finish level. $3,500–$8,000 for 1,000 sq ft.",
 								},
 							].map((item) => (
 								<li key={item.title} className="bg-white border border-[#2C3E3A]/8 rounded-xl p-5">

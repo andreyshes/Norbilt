@@ -221,7 +221,7 @@ export default function KitchenRemodelCostVancouverWA() {
 								<strong>$100,000+ for a fully custom build</strong>. The range is wide because the scope varies enormously — new cabinet hardware and a backsplash is a kitchen remodel, and so is tearing everything out and rebuilding with custom cabinetry and quartz.
 							</p>
 							<p>
-								This guide breaks down real 2026 prices for every scope of kitchen remodeling in Vancouver, including component-level costs, what hidden conditions in older Vancouver homes add to the budget, and neighborhood-by-neighborhood notes from jobs we do every week.
+								This guide breaks down real 2026 prices for every scope of kitchen remodeling in Vancouver, including component-level costs, what hidden conditions in older Vancouver homes add to the budget, and neighborhood-by-neighborhood notes from real Vancouver kitchen jobs.
 							</p>
 							<p>
 								Norbilt is a licensed general contractor (WA Lic.{" "}

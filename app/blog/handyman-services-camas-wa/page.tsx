@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "Handyman Services Camas WA | Norbilt",
 	description:
-		"Looking for a handyman in Camas WA? Real 2026 pricing for home repairs, drywall, fixtures, doors, and punch lists. Licensed, licensed, free same-week estimates.",
+		"Looking for a handyman in Camas WA? Real 2026 pricing for home repairs, drywall, fixtures, doors, and punch lists. Licensed, free same-week estimates.",
 	alternates: {
 		canonical: "https://www.norbilt.com/blog/handyman-services-camas-wa",
 	},
@@ -294,7 +294,7 @@ export default function CamasHandymanPost() {
 						Book a Handyman in Camas WA
 					</h2>
 					<p className="text-[#A7C4B5] font-medium mb-8 max-w-lg mx-auto">
-						Norbilt is a licensed WA General Contractor serving Camas and all of Clark County. licensed, fully insured, written flat-rate estimate. Free same-week estimates.
+						Norbilt is a licensed WA General Contractor serving Camas and all of Clark County. Bonded, fully insured, written flat-rate estimate. Free same-week estimates.
 					</p>
 					<div className="flex flex-col sm:flex-row gap-4 justify-center">
 						<Link

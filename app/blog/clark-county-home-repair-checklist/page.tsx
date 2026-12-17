@@ -189,9 +189,9 @@ export default function ClarkCountyChecklist() {
 							<p>
 								Western Washington's climate is hard on homes. The wet winters,
 								mild humidity, and wood construction common across Clark County
-								create predictable failure points. After hundreds of jobs in
+								create predictable failure points. Across
 								Vancouver, Battle Ground, Camas, Ridgefield, and the
-								surrounding neighborhoods, here's what we see homeowners
+								surrounding neighborhoods, here's what homeowners
 								neglect most — and what it ends up costing them.
 							</p>
 						</div>

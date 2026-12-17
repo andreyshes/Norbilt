@@ -191,8 +191,8 @@ export default function BlogPost() {
 						</h2>
 						<p className="text-[#2C3E3A] leading-relaxed">
 							The newer subdivisions in north Ridgefield share a common profile: solid construction, builder-grade
-							finishes, and owners who've been there long enough to want something better. The projects we see
-							most often in these neighborhoods:
+							finishes, and owners who've been there long enough to want something better. The most common
+							projects in these neighborhoods:
 						</p>
 						<ul className="space-y-3 pl-4">
 							{[

@@ -52,7 +52,7 @@ const projectTotals = [
 const neighborhoods = [
 	{
 		area: "New Subdivisions (Hillhurst, The Lakes, Fargher Lake Corridor)",
-		note: "Most of Ridgefield's growth over the last decade. Builder-grade carpet in bedrooms and builder LVP or laminate on the main floor — both are typically due for an upgrade within 5–8 years of construction. LVP replacement is the most common project we do in these neighborhoods: homeowners pull the builder floor and install a premium waterproof LVP in a wider plank and more modern colorway. Budget $4,000–$10,000 for a full main-floor replacement at 900–1,200 sq ft.",
+		note: "Most of Ridgefield's growth over the last decade. Builder-grade carpet in bedrooms and builder LVP or laminate on the main floor — both are typically due for an upgrade within 5–8 years of construction. LVP replacement is the most common flooring upgrade in these neighborhoods: homeowners pull the builder floor and install a premium waterproof LVP in a wider plank and more modern colorway. Budget $4,000–$10,000 for a full main-floor replacement at 900–1,200 sq ft.",
 	},
 	{
 		area: "Ridgefield Town Center & Historic Neighborhood",

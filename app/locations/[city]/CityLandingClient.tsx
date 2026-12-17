@@ -480,7 +480,7 @@ export default function CityLandingClient({ city, citySlug }: any) {
 								<span className="text-[#FFB800]">Book Today.</span>
 							</h2>
 							<p className="text-[#A7C4B5] text-lg font-medium max-w-xl mx-auto">
-								Norbilt is {cityNameShort}&apos;s licensed, licensed contractor. Free written estimates. written flat-rate estimate on every job. Spots fill fast — don&apos;t wait.
+								Norbilt is a licensed contractor serving {cityNameShort}. Free written, flat-rate estimates on every job.
 							</p>
 							<div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
 								<Link

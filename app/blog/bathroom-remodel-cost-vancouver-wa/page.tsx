@@ -235,7 +235,7 @@ export default function BathroomRemodelCostVancouverWA() {
 								bathroom work in Vancouver, including what each tier actually
 								includes, component-level costs, what hidden conditions in older
 								Vancouver homes add to the budget, and neighborhood-by-neighborhood
-								notes from jobs we do every week.
+								notes from real Vancouver bathroom jobs.
 							</p>
 							<p>
 								Norbilt is a licensed general contractor (WA Lic.{" "}

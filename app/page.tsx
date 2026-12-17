@@ -12,7 +12,7 @@ export const metadata = {
 	openGraph: {
 		title: "Home Remodeling Contractor Vancouver WA | Licensed | Norbilt",
 		description:
-			"Licensed home remodeling contractor in Vancouver WA — kitchen & bath remodels, finish carpentry, flooring, and more. licensed. Free same-week estimates.",
+			"Licensed home remodeling contractor in Vancouver WA — kitchen & bath remodels, finish carpentry, flooring, and more. Free same-week estimates.",
 		type: "website",
 		url: "https://www.norbilt.com",
 		images: [

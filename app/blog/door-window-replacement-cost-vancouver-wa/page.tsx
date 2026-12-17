@@ -140,7 +140,7 @@ export default function DoorWindowReplacementCostVancouverPage() {
 
 						{/* CITATION CAPSULE */}
 						<div className="bg-[#FFB800]/10 border-l-4 border-[#FFB800] rounded-r-2xl p-6">
-							<p className="font-black text-[#1F2E2B] text-lg leading-relaxed" dangerouslySetInnerHTML={{ __html: `Door and window replacement in Vancouver WA costs <strong>$300–$600 per interior door</strong>, <strong>$800–$2,500 for a standard exterior door</strong>, and <strong>$600–$1,400 per window</strong> installed. Vancouver&apos;s wet winters accelerate frame rot and seal failure — which is why this is one of the most common calls we get from pre-2000 homes.` }} />
+							<p className="font-black text-[#1F2E2B] text-lg leading-relaxed" dangerouslySetInnerHTML={{ __html: `Door and window replacement in Vancouver WA costs <strong>$300–$600 per interior door</strong>, <strong>$800–$2,500 for a standard exterior door</strong>, and <strong>$600–$1,400 per window</strong> installed. Vancouver&apos;s wet winters accelerate frame rot and seal failure — which is why this is one of the most common calls from pre-2000 homes.` }} />
 						</div>
 
 						{/* INTRO */}
