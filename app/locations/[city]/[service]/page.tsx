@@ -2,6 +2,7 @@ import { locationsData, servicesData } from "../../data";
 import { notFound } from "next/navigation";
 import ServicePageClient from "./ServicePageClient";
 import { Metadata } from "next";
+import { getIndexability } from "@/lib/indexability";
 
 export async function generateStaticParams() {
 	const params = [];
@@ -68,11 +69,13 @@ export async function generateMetadata({ params }: any): Promise<Metadata> {
 	const shortTitle = titleMap[serviceSlug] ?? `${serviceData.title} in ${cityName} WA | Norbilt`;
 	const fullDesc = descMap[serviceSlug] ?? `Licensed ${serviceData.title.toLowerCase()} in ${cityName}, WA. Free written estimate. Serving Clark County.`;
 	const pageUrl = `https://www.norbilt.com/locations/${resolvedParams.city}/${resolvedParams.service}`;
+	const { indexable } = getIndexability(resolvedParams.city, serviceSlug);
 
 	return {
 		title: shortTitle,
 		description: fullDesc,
 		alternates: { canonical: pageUrl },
+		robots: indexable ? undefined : { index: false, follow: true },
 		openGraph: {
 			title: shortTitle,
 			description: fullDesc,

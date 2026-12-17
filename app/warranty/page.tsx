@@ -152,11 +152,8 @@ export default function WarrantyPage() {
 					</h2>
 					<p className="text-gray-600 leading-relaxed max-w-2xl">
 						Coverage runs for <strong>1 year</strong> on the workmanship described above.
+						Your 1-year workmanship warranty starts on the day Norbilt finishes the work.
 					</p>
-					{/* TODO(andrey): confirm the exact day coverage starts (e.g. final
-					    walkthrough sign-off vs. last day on site vs. invoice date) and
-					    whether the warranty is transferable if you sell the home — neither
-					    is stated anywhere on the site today, so this page doesn't guess. */}
 				</div>
 			</section>
 

@@ -180,7 +180,7 @@ export default function CityLandingClient({ city, citySlug }: any) {
 			<div className="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
 				<div className="flex items-center gap-3 text-black font-black uppercase tracking-widest text-xs">
 					<Clock className="w-4 h-4 shrink-0" />
-					<span>Most estimates in {cityNameShort} scheduled within 48 hours — spots fill fast</span>
+					<span>Most estimates in {cityNameShort} scheduled within 48 hours</span>
 				</div>
 				<a
 					href="tel:+13602169920"

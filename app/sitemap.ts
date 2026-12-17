@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
-import { locationsData } from "./locations/data";
+import { locationsData, servicesData } from "./locations/data";
+import { getIndexability } from "@/lib/indexability";
 
 export default function sitemap(): MetadataRoute.Sitemap {
 	const baseUrl = "https://www.norbilt.com";
@@ -68,14 +69,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		},
 	];
 
-	// 2. Add Dynamic Location Landing Pages + all city+service combos
+	// 2. Add Dynamic Location Landing Pages + all indexable city×service combos.
+	// Which city×service pages are indexable is decided in one place —
+	// lib/indexability.ts — so this list and each page's own robots meta tag
+	// can never disagree. See PHASE-B-IMPLEMENTATION.md.
 	const locationKeys = Object.keys(locationsData);
-	const cityServiceSlugs = [
-		"handyman", "drywall-repair", "finish-carpentry", "door-window",
-		"flooring", "bathroom-remodel", "kitchen-remodel",
-		"lighting", "home-repair", "general-contractor",
-		"home-renovation", "home-additions", "construction-defect-repair",
-	];
 
 	locationKeys.forEach((location) => {
 		routes.push({
@@ -84,25 +82,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
 			changeFrequency: "monthly",
 			priority: 0.8,
 		});
-		cityServiceSlugs.forEach((service) => {
+	});
+
+	Object.entries(servicesData).forEach(([service, serviceData]) => {
+		locationKeys.forEach((city) => {
+			if (serviceData.limitToCities && !serviceData.limitToCities.includes(city)) return;
+			if (!getIndexability(city, service).indexable) return;
 			routes.push({
-				url: `${baseUrl}/locations/${location}/${service}`,
-				lastModified: new Date("2026-12-01"),
+				url: `${baseUrl}/locations/${city}/${service}`,
+				lastModified: new Date("2026-12-17"),
 				changeFrequency: "monthly",
 				priority: 0.7,
 			});
 		});
-	});
-
-	// Commercial — 9 cities only
-	const commercialCities = ["vancouver", "camas", "ridgefield", "battle-ground", "washougal", "hazel-dell", "salmon-creek", "orchards", "mill-plain"];
-	commercialCities.forEach((city) => {
-		routes.push({ url: `${baseUrl}/locations/${city}/commercial`, lastModified: new Date("2026-12-01"), changeFrequency: "monthly", priority: 0.7 });
-	});
-
-	// Crown molding — 2 cities only
-	["vancouver", "camas"].forEach((city) => {
-		routes.push({ url: `${baseUrl}/locations/${city}/crown-molding`, lastModified: new Date("2026-12-01"), changeFrequency: "monthly", priority: 0.7 });
 	});
 
 	// 4. Add Main Service Pages — only slugs that have a real /services/[slug]/page.tsx

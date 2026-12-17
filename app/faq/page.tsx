@@ -28,7 +28,6 @@ const faqs = [
 			},
 			{
 				q: "Do you give a price upfront or charge by the hour?",
-				// TODO(andrey): confirm "250+" project count is accurate before publishing
 				a: "We price by the job, not the hour. You get a flat written quote before work begins — no open-ended invoices, no surprises at the end.",
 			},
 		],
