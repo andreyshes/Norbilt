@@ -368,7 +368,8 @@ export default function LeadForm({
 				{/* Project type chips */}
 				<div>
 					<label className={labelBase}>Project type</label>
-					<div className="flex flex-wrap gap-2">
+					{/* Two per row on mobile (grid) so long labels can't force one-per-line; natural wrapping flex on md+ where there's room. */}
+					<div className="grid grid-cols-2 gap-2 md:flex md:flex-wrap">
 						{PROJECT_TYPES.map((pt) => {
 							const Icon = PROJECT_ICONS[pt.id] ?? Wrench;
 							const selected = selectedTypes.includes(pt.id);
@@ -378,7 +379,7 @@ export default function LeadForm({
 									type="button"
 									aria-pressed={selected}
 									onClick={() => toggleType(pt.id)}
-									className={`inline-flex items-center gap-1.5 h-9 pl-2.5 pr-3 rounded-full text-xs font-bold border transition-all ${
+									className={`inline-flex items-center justify-center gap-1.5 min-h-9 py-1.5 pl-2.5 pr-3 rounded-full text-xs font-bold border transition-all text-center ${
 										selected
 											? "bg-[#FFB800]/15 border-[#FFB800] text-[#1F2E2B]"
 											: "bg-white border-gray-200 text-gray-500 hover:border-gray-300"
