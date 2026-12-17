@@ -31,6 +31,9 @@ const VANCOUVER_PILLAR_OVERLAP_SERVICES = new Set([
 	"home-repair",
 	"drywall-repair",
 	"general-contractor",
+	"home-renovation",
+	"home-additions",
+	"construction-defect-repair",
 ]);
 
 /**

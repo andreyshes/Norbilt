@@ -65,6 +65,27 @@ const nextConfig = {
 				destination: "/locations/:city/flooring",
 				permanent: true,
 			},
+			// Crown molding removed as a standalone service — folded into Finish Carpentry
+			{
+				source: "/services/crown-molding",
+				destination: "/services/finish-carpentry",
+				permanent: true,
+			},
+			{
+				source: "/locations/vancouver/crown-molding",
+				destination: "/services/finish-carpentry",
+				permanent: true,
+			},
+			{
+				source: "/locations/camas/crown-molding",
+				destination: "/services/finish-carpentry",
+				permanent: true,
+			},
+			{
+				source: "/blog/crown-molding-installation-cost-vancouver-wa",
+				destination: "/services/finish-carpentry",
+				permanent: true,
+			},
 		];
 	},
 	images: {
