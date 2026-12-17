@@ -46,7 +46,7 @@ const faqs = [
 	},
 	{
 		q: "Do you serve Camas WA for handyman work?",
-		a: "Yes. Norbilt serves Camas regularly — including Prune Hill, Deer Creek, Grass Valley, and Fern Prairie. We offer same-week estimates and charge the same rates as Vancouver with no extra travel fees.",
+		a: "Yes. Norbilt serves all of Camas — including Prune Hill, Deer Creek, Grass Valley, and Fern Prairie. We offer same-week estimates and charge the same rates as Vancouver with no extra travel fees.",
 	},
 	{
 		q: "What handyman services do you offer in Camas?",

@@ -46,7 +46,7 @@ const faqs = [
 	},
 	{
 		q: "Do you serve Ridgefield WA for handyman work?",
-		a: "Yes. Norbilt serves Ridgefield regularly — including Union Ridge, Ridgefield Crossings, and the surrounding north Clark County area. We offer same-week estimates and charge the same rates as Vancouver with no extra travel fees.",
+		a: "Yes. Norbilt serves Ridgefield — including Union Ridge, Ridgefield Crossings, and the surrounding north Clark County area. We offer same-week estimates and charge the same rates as Vancouver with no extra travel fees.",
 	},
 	{
 		q: "What handyman services do you offer in Ridgefield?",

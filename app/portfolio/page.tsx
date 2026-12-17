@@ -254,7 +254,7 @@ export default function PortfolioPage() {
 								{[
 									{ value: "250+", label: "Projects Completed" },
 									{ value: "Free", label: "Written Estimates" },
-									{ value: "5+", label: "Years in Clark County" },
+									{ value: "5+", label: "Years in the Trade" },
 									{ value: "100%", label: "Licensed" },
 								].map((stat) => (
 									<div

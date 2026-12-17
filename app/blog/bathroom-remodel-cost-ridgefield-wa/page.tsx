@@ -211,8 +211,8 @@ export default function BathroomRemodel() {
 								Under RCW 18.27, Washington State requires a licensed contractor for all paid
 								construction and repair work — there is no dollar threshold. Beyond the legal
 								requirement, tile work done incorrectly leads to cracking and
-								water intrusion within 1–3 years. We regularly re-do DIY tile
-								jobs for homeowners who are now dealing with moisture damage
+								water intrusion within 1–3 years. We see DIY tile
+								jobs that need to be redone for homeowners now dealing with moisture damage
 								behind their walls.
 							</p>
 							<p className="text-[#A7C4B5] leading-relaxed">

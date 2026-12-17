@@ -98,7 +98,7 @@ export default function ServicePageClient({
 		},
 		{
 			q: `Is Norbilt licensed to work in ${cityNameShort}, WA?`,
-			a: `Yes — Norbilt is a licensed Washington State general contractor and carries liability insurance. We pull all required permits for ${cityNameShort} projects and are familiar with Clark County inspection requirements. You can verify any WA contractor's registration at the L&I Verify a Contractor tool at contractors.lni.wa.gov.`,
+			a: `Yes — Norbilt is a licensed Washington State general contractor and carries liability insurance. We pull all required permits for ${cityNameShort} projects and handle the Clark County inspection process. You can verify any WA contractor's registration at the L&I Verify a Contractor tool at contractors.lni.wa.gov.`,
 		},
 		{
 			q: `How do I get a ${service.title.toLowerCase()} estimate in ${cityNameShort}?`,

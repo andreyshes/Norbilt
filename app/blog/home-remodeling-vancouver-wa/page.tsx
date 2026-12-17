@@ -472,7 +472,7 @@ export default function HomeRemodelingVancouverPage() {
 							"Don't do cosmetic work over problems. If there's water damage behind the tile, a subfloor soft spot under the kitchen, or a failing cabinet box, address it during the remodel — not after. Opening the wall once is always cheaper than twice.",
 							"Know your permit jurisdiction. Vancouver incorporated areas permit through the City. Unincorporated areas (Hazel Dell, Orchards, Five Corners, Salmon Creek) permit through Clark County. Requirements are similar but the offices differ. We handle this for you.",
 							"Use a licensed contractor for permit-required work. Washington State requires a licensed contractor for work above the $500 threshold. Unlicensed work can void homeowner's insurance and create disclosure issues at resale — and in Vancouver's market, buyers are increasingly asking for permit history.",
-							"Budget a 10–15% contingency on pre-1990 homes. Vancouver's older stock is well built but surprises are common when walls open — older wiring, galvanized lines, asbestos texture, and soft subfloor are all things we find regularly. The contingency exists so they don't stop the project.",
+							"Budget a 10–15% contingency on pre-1990 homes. Vancouver's older stock is well built but surprises are common when walls open — older wiring, galvanized lines, asbestos texture, and soft subfloor are all things we find when walls open. The contingency exists so they don't stop the project.",
 						].map((tip, i) => (
 							<div key={i} className="flex gap-4 items-start">
 								<CheckCircle2 className="w-5 h-5 text-[#2D5A3D] shrink-0 mt-0.5" />

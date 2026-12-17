@@ -114,7 +114,7 @@ export default function BathroomRemodel() {
 								significantly more expensive if ignored.
 							</p>
 							<p>
-								Here are seven signs we see regularly when we walk bathrooms in
+								Here are seven signs we look for when we walk bathrooms in
 								Clark County homes. If you recognize more than a few, it's
 								worth getting an estimate.
 							</p>
@@ -136,7 +136,7 @@ export default function BathroomRemodel() {
 								{
 									number: "03",
 									title: "Your Flooring Is Soft or Bouncy",
-									body: "A soft spot near the toilet or tub base is a sign of subfloor damage from a slow water leak. This doesn't fix itself. By the time you feel it underfoot, the damage has usually spread beyond the spot you notice. We see this regularly in Felida, Orchards, and Mill Plain homes with original flooring.",
+									body: "A soft spot near the toilet or tub base is a sign of subfloor damage from a slow water leak. This doesn't fix itself. By the time you feel it underfoot, the damage has usually spread beyond the spot you notice. This is common in older Felida, Orchards, and Mill Plain homes with original flooring.",
 								},
 								{
 									number: "04",
@@ -156,7 +156,7 @@ export default function BathroomRemodel() {
 								{
 									number: "07",
 									title: "You're Planning to Sell Within 3 Years",
-									body: "In the Clark County real estate market, updated bathrooms are one of the top things buyers notice. Outdated tile, a worn vanity, or obvious water damage can reduce your offer price by far more than the cost of fixing it. We regularly work with Vancouver homeowners preparing for a listing.",
+									body: "In the Clark County real estate market, updated bathrooms are one of the top things buyers notice. Outdated tile, a worn vanity, or obvious water damage can reduce your offer price by far more than the cost of fixing it. We work with Vancouver homeowners preparing for a listing.",
 								},
 							].map((sign) => (
 								<div key={sign.number} className="flex gap-6">

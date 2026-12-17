@@ -67,7 +67,7 @@ const faqs = [
 			},
 			{
 				q: "Do you serve Battle Ground, WA?",
-				a: "Yes. Battle Ground is one of our most active service areas. We do drywall repair, handyman work, finish carpentry, flooring, and bathroom remodels in Battle Ground regularly. Free estimates available for all Battle Ground homeowners.",
+				a: "Yes. Norbilt has completed projects in Battle Ground — drywall repair, handyman work, finish carpentry, flooring, and bathroom remodels. Free estimates available for all Battle Ground homeowners.",
 			},
 			{
 				q: "Do you work in Camas, WA?",

@@ -39,7 +39,7 @@ const faqs = [
 	},
 	{
 		q: "Do you paint the trim or is that a separate contractor?",
-		a: "Norbilt installs and primes trim — we do not provide finish painting as a standard part of the trim package. After installation, trim is caulked and ready for finish coats. We can refer you to a painter we work with regularly in Camas, or you can paint it yourself. Many homeowners paint trim themselves after installation to manage costs. The sequence is: we install and caulk, then you or your painter applies finish coats. If you want us to coordinate the full project including painting, let us know during the estimate and we will include a subcontractor in the scope.",
+		a: "Norbilt installs and primes trim — we do not provide finish painting as a standard part of the trim package. After installation, trim is caulked and ready for finish coats. We can refer you to a painter we work with in Camas, or you can paint it yourself. Many homeowners paint trim themselves after installation to manage costs. The sequence is: we install and caulk, then you or your painter applies finish coats. If you want us to coordinate the full project including painting, let us know during the estimate and we will include a subcontractor in the scope.",
 	},
 ];
 
@@ -146,7 +146,7 @@ export default function FinishCarpenteryCostCamasPage() {
 						{/* INTRO */}
 						<div className="space-y-6 text-gray-700 text-lg leading-relaxed">
 							<p>
-								Camas homeowners ask about finish carpentry more than almost any other interior project — and for good reason. The neighborhood comps support it, the homes are well-built, and the gap between builder-grade trim and custom carpentry is visible the moment you walk through the front door. Here is a straight breakdown of what finish carpentry costs in Camas in 2026, based on actual jobs we complete in Prune Hill, Lacamas Shores, and the surrounding neighborhoods.
+								Camas homeowners ask about finish carpentry more than almost any other interior project — and for good reason. The neighborhood comps support it, the homes are well-built, and the gap between builder-grade trim and custom carpentry is visible the moment you walk through the front door. Here is a straight breakdown of what finish carpentry costs in Camas in 2026, based on Clark County pricing for the year.
 							</p>
 							<p>
 								The three biggest cost variables are ceiling height, profile complexity, and material choice. Each one has a real dollar impact on your project. We will walk through all of them so you can estimate your scope before picking up the phone.
@@ -275,7 +275,7 @@ export default function FinishCarpenteryCostCamasPage() {
 								What most Camas homeowners want is a trim package that matches the actual quality of the house and the expectations of the neighborhood. Custom carpentry is one of the highest ROI interior upgrades available in Camas because the neighborhood comps support it and buyers expect it. A Prune Hill home with crown molding throughout shows meaningfully differently than one without — and that difference registers with buyers the moment they walk in the front door.
 							</p>
 							<p className="text-[#A7C4B5] leading-relaxed">
-								We regularly complete full-home trim packages in Camas: baseboard replacement throughout, crown molding on the main floor and primary suite, wainscoting in the dining room or entry, and casing upgrades on every door and window. These projects typically run $8,000–$18,000 for a 2,200–2,800 sq ft home, and they consistently generate strong pre-sale ROI in the Camas market where buyers pay attention to interior finish quality.
+								Full-home trim packages in Camas typically include baseboard replacement throughout, crown molding on the main floor and primary suite, wainscoting in the dining room or entry, and casing upgrades on every door and window. These projects typically run $8,000–$18,000 for a 2,200–2,800 sq ft home, and they consistently generate strong pre-sale ROI in the Camas market where buyers pay attention to interior finish quality.
 							</p>
 						</div>
 

@@ -80,7 +80,7 @@ export default function RepairsBeforeSelling() {
 						<p className="text-xl text-white/70 leading-relaxed max-w-2xl border-l-4 border-[#FFB800] pl-6">
 							Not every repair is worth doing before a sale. Here's what
 							actually moves the needle in the Vancouver and Clark County
-							market — from a contractor who does pre-sale work regularly.
+							market — from a contractor who does pre-sale work.
 						</p>
 						<div className="flex items-center gap-2 text-[#A7C4B5] text-sm">
 							<MapPin className="w-4 h-4" />
@@ -224,7 +224,7 @@ export default function RepairsBeforeSelling() {
 							</p>
 							<p className="text-[#A7C4B5] leading-relaxed">
 								We work with Vancouver and Clark County homeowners on pre-sale
-								punch lists regularly. We can walk your home, identify the
+								punch lists. We can walk your home, identify the
 								repairs with the best ROI for your specific listing, and get
 								them done efficiently — often within a week or two before
 								your listing date.

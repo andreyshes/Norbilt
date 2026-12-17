@@ -508,7 +508,7 @@ export default function GeneralContractorPage() {
 									Permits in Clark County
 								</h2>
 								<p className="text-gray-600 font-medium leading-relaxed mb-6">
-									Norbilt is familiar with the permit requirements for every jurisdiction in Clark County. We handle the application, the inspections, and the final sign-off as part of your project — not as a surprise add-on.
+									When your project needs a permit, Norbilt confirms the requirements for the jurisdiction your address falls under and handles the application, the inspections, and the final sign-off as part of your project — not as a surprise add-on.
 								</p>
 								<div className="space-y-4">
 									{[

@@ -115,7 +115,7 @@ export default function FlooringCost() {
 							<p>
 								Here's a realistic breakdown of what flooring installation
 								costs in Camas and the surrounding Clark County area, based on
-								jobs we complete regularly in this market.
+								2026 Clark County rates for this market.
 							</p>
 						</div>
 

@@ -305,8 +305,8 @@ export default function DrywallRepairCostHazelDellWA() {
 						<p className="text-[#A7C4B5] leading-relaxed">
 							Some of the oldest Hazel Dell homes — those from the late 1940s and early 1950s — have original plaster rather
 							than drywall. Plaster repair requires different materials and technique: it bonds differently, sets differently,
-							and the substrate is rigid in ways that modern joint compound doesn&apos;t match without prep. We encounter
-							this regularly in the older sections of Hazel Dell closest to NE Hazel Dell Avenue and do not charge a
+							and the substrate is rigid in ways that modern joint compound doesn&apos;t match without prep. This is common
+							in the older sections of Hazel Dell closest to NE Hazel Dell Avenue, and we do not charge a
 							discovery fee when we find it during the estimate — we just adjust the scope accordingly.
 						</p>
 						<p className="text-[#A7C4B5] leading-relaxed">

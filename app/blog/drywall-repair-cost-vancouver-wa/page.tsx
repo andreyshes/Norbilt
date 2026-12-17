@@ -111,7 +111,7 @@ export default function DrywallRepairCost() {
 								from Vancouver homeowners — and one of the most mispriced. Quotes
 								can vary wildly depending on who you call. Here's a straight
 								breakdown of what drywall repair actually costs in Clark County,
-								based on jobs we do regularly across Vancouver, Salmon Creek,
+								based on 2026 Clark County rates across Vancouver, Salmon Creek,
 								Hazel Dell, and the surrounding area.
 							</p>
 							<p>

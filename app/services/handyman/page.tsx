@@ -133,7 +133,7 @@ export default function HandymanPage() {
 										"name": "Do you offer handyman services for seniors in Vancouver WA?",
 										"acceptedAnswer": {
 											"@type": "Answer",
-											"text": "Yes. We regularly help seniors with grab bar installation, non-slip modifications, door adjustments, smart lock installation, and general home maintenance. We are patient, communicative, and keep job sites clean and safe."
+											"text": "Yes. We help seniors with grab bar installation, non-slip modifications, door adjustments, smart lock installation, and general home maintenance. We are patient, communicative, and keep job sites clean and safe."
 										}
 									},
 									{
@@ -538,7 +538,7 @@ export default function HandymanPage() {
 							},
 							{
 								q: "Do you offer senior-friendly handyman services?",
-								a: "Yes. We regularly help seniors with grab bar installation, slip-resistant thresholds, door adjustments, smart lock installation, and general home maintenance. We are licensed, insured, and take extra care to leave every job site clean and safe.",
+								a: "Yes. We help seniors with grab bar installation, slip-resistant thresholds, door adjustments, smart lock installation, and general home maintenance. We are licensed, insured, and take extra care to leave every job site clean and safe.",
 							},
 							{
 								q: "Do you do commercial repairs for offices and retail?",

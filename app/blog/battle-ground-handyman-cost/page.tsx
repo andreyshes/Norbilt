@@ -50,7 +50,7 @@ const faqs = [
 	},
 	{
 		q: "Do you serve Battle Ground WA?",
-		a: "Yes. Norbilt serves Battle Ground and north Clark County regularly — no travel surcharge, no minimum order above our standard rate. We schedule Battle Ground estimates and jobs at the same rates as Vancouver and the rest of Clark County. Most estimates are scheduled within the same week.",
+		a: "Yes. Norbilt serves Battle Ground and north Clark County — no travel surcharge, no minimum order above our standard rate. We schedule Battle Ground estimates and jobs at the same rates as Vancouver and the rest of Clark County. Most estimates are scheduled within the same week.",
 	},
 	{
 		q: "What handyman services do you offer in Battle Ground?",
@@ -144,7 +144,7 @@ export default function BattleGroundHandymanPage() {
 						A licensed handyman in Battle Ground WA charges <strong>$65–$95/hour</strong> in 2026. Most
 						common jobs run <strong>$150–$500</strong>. A half-day punch list runs{" "}
 						<strong>$350–$600</strong>. Battle Ground is in north Clark County — some contractors add a small
-						travel surcharge, but Norbilt serves Battle Ground regularly with <strong>no extra fees</strong>.
+						travel surcharge, but Norbilt serves Battle Ground with <strong>no extra fees</strong>.
 					</p>
 				</div>
 			</section>
@@ -269,7 +269,7 @@ export default function BattleGroundHandymanPage() {
 							},
 							{
 								title: "Drive Time from Vancouver",
-								body: "Battle Ground is 15–20 minutes north of Vancouver via I-5 or SR-503. Some contractors charge a travel surcharge for north Clark County jobs. Norbilt does not — we serve Battle Ground at the same rates as Vancouver and schedule it regularly as part of our weekly service area.",
+								body: "Battle Ground is 15–20 minutes north of Vancouver via I-5 or SR-503. Some contractors charge a travel surcharge for north Clark County jobs. Norbilt does not — we serve Battle Ground at the same rates as Vancouver as part of our standard service area.",
 							},
 							{
 								title: "Older Homes Near Downtown Battle Ground",

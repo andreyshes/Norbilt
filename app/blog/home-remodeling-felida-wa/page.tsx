@@ -147,9 +147,8 @@ export default function BlogPost() {
 							option — they're looking for the contractor who'll do it right.
 						</p>
 						<p className="text-[#2C3E3A] leading-relaxed">
-							Norbilt serves Felida as part of our northwest Clark County service area. The neighborhoods
-							we work in regularly include Felida Overlook, Lakeshore Park, Erickson Farms, Felida Park,
-							and Ridgecrest.
+							Norbilt serves Felida as part of our northwest Clark County service area. That includes
+							Felida Overlook, Lakeshore Park, Erickson Farms, Felida Park, and Ridgecrest.
 						</p>
 					</section>
 

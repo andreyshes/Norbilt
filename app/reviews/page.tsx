@@ -337,7 +337,7 @@ export default function ReviewsPage() {
 							Ready to Get Started?
 						</h2>
 						<p className="text-black/70 text-xl font-medium max-w-xl mx-auto">
-							Join dozens of Clark County homeowners who trust Norbilt for
+							Join the Clark County homeowners who trust Norbilt for
 							quality repairs and remodeling.
 						</p>
 						<div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">

@@ -583,7 +583,7 @@ export default function CamasBathroomRemodel() {
 							Ready to Talk About Your Camas Bathroom?
 						</h2>
 						<p className="text-black/70 text-lg font-medium max-w-xl mx-auto">
-							Norbilt is a licensed WA general contractor (Licensed Contractor) specializing in bathroom remodels in Camas, Prune Hill, and Lacamas Shores. Free written estimates, same-week scheduling, and a job site that&apos;s clean at the end of every day.
+							Norbilt is a licensed WA general contractor (Licensed Contractor) serving Camas and all of Clark County. Free written estimates, same-week scheduling, and a job site that&apos;s clean at the end of every day.
 						</p>
 						<div className="flex flex-col sm:flex-row gap-4 justify-center">
 							<Link
