@@ -7,7 +7,6 @@ import {
 	Layers,
 	Zap,
 	MapPin,
-	ShieldCheck,
 	Phone,
 	BadgeCheck,
 	DollarSign,
@@ -15,6 +14,17 @@ import {
 
 import SectionHeader from "@/app/components/SectionHeader";
 import LeadFormSection from "@/app/components/LeadFormSection";
+import Breadcrumbs from "@/app/components/Breadcrumbs";
+import ProofStrip from "@/app/components/pillar/ProofStrip";
+import PillarToc from "@/app/components/pillar/PillarToc";
+import PillarReviews from "@/app/components/pillar/PillarReviews";
+
+const tocItems = [
+	{ id: "cost", label: "Cost" },
+	{ id: "capabilities", label: "Capabilities" },
+	{ id: "reviews", label: "Reviews" },
+	{ id: "faq", label: "FAQ" },
+];
 
 const serviceTypes = [
 	{
@@ -110,22 +120,14 @@ const schema = {
 	"@context": "https://schema.org",
 	"@graph": [
 		{
-			"@type": "BreadcrumbList",
-			itemListElement: [
-				{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.norbilt.com" },
-				{ "@type": "ListItem", position: 2, name: "Services", item: "https://www.norbilt.com/services" },
-				{ "@type": "ListItem", position: 3, name: "Drywall Repair", item: "https://www.norbilt.com/services/drywall-repair" },
-			],
-		},
-		{
-			"@type": "LocalBusiness",
-			name: "Norbilt",
-			url: "https://www.norbilt.com/services/drywall-repair",
-			telephone: "+1-3602169920",
+			"@type": "Service",
+			name: "Drywall Repair Vancouver WA",
+			provider: { "@id": "https://www.norbilt.com/#business" },
 			areaServed: "Clark County, WA",
 			description:
 				"Licensed drywall repair contractor serving Vancouver WA and Clark County. Hole patching, texture matching, water damage repair, popcorn ceiling removal.",
-
+			serviceType: "Drywall Repair",
+			url: "https://www.norbilt.com/services/drywall-repair",
 		},
 		{
 			"@type": "FAQPage",
@@ -139,16 +141,16 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Drywall Repair Vancouver WA | Norbilt",
+	title: "Drywall Repair in Vancouver, WA | Owner-Run | Norbilt",
 	description:
-		"Licensed drywall repair in Vancouver WA. Hole patches, texture matching, water damage & popcorn ceiling removal. All of Clark County. Free estimates.",
+		"Hole patches, texture matching, water damage repair, and popcorn ceiling removal. Typical cost $150–$4,000. Free estimate. Licensed NORBI**741CS.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/drywall-repair",
 	},
 	openGraph: {
-		title: "Drywall Repair Vancouver WA | Norbilt",
+		title: "Drywall Repair in Vancouver, WA | Owner-Run | Norbilt",
 		description:
-			"Hole patches, texture matching, water damage & ceiling repair for homes in Vancouver and Clark County WA.",
+			"Hole patches, texture matching, water damage repair, and popcorn ceiling removal. Typical cost $150–$4,000.",
 		url: "https://www.norbilt.com/services/drywall-repair",
 		type: "website",
 		siteName: "Norbilt",
@@ -164,9 +166,9 @@ export const metadata = {
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "Drywall Repair Vancouver WA | Norbilt",
+		title: "Drywall Repair in Vancouver, WA | Owner-Run | Norbilt",
 		description:
-			"Hole patches, texture matching, water damage & ceiling repair for homes in Vancouver and Clark County WA.",
+			"Hole patches, texture matching, water damage repair, and popcorn ceiling removal. Typical cost $150–$4,000.",
 		images: ["https://www.norbilt.com/og-image.jpg"],
 	},
 };
@@ -245,17 +247,9 @@ export default function DrywallRepairPage() {
 				</div>
 			</section>
 
-			{/* BREADCRUMB */}
-			<div className="bg-[#FDFCFB] border-b border-gray-100">
-				<div className="max-w-7xl mx-auto px-6 lg:px-8 py-3">
-					<Link
-						href="/services"
-						className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#2D5A3D] hover:text-[#FFB800] transition-colors"
-					>
-						← All Services
-					</Link>
-				</div>
-			</div>
+			<Breadcrumbs items={[{ name: "Services", href: "/services" }, { name: "Drywall Repair" }]} />
+			<PillarToc items={tocItems} />
+
 			{/* AUTHOR & DATE BAR */}
 			<div className="bg-[#1F2E2B] border-b border-white/10 py-3 px-6">
 				<div className="max-w-7xl mx-auto flex flex-wrap items-center gap-2 text-sm text-[#A7C4B5]">
@@ -264,29 +258,7 @@ export default function DrywallRepairPage() {
 				</div>
 			</div>
 
-			{/* TRUST STRIP */}
-			<section className="py-8 bg-[#1F2E2B] text-white">
-				<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
-					<div className="flex items-center gap-3">
-						<ShieldCheck className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Expert Texture Matching
-						</span>
-					</div>
-					<div className="flex items-center gap-3">
-						<BadgeCheck className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Written Flat-Rate Estimate
-						</span>
-					</div>
-					<div className="flex items-center gap-3">
-						<Sparkles className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Dust-Free Sanding Technology
-						</span>
-					</div>
-				</div>
-			</section>
+			<ProofStrip />
 
 			{/* CITATION CAPSULE */}
 			<section className="py-10 bg-[#FFFBEA] border-y-2 border-[#FFB800]/40">
@@ -385,14 +357,22 @@ export default function DrywallRepairPage() {
 			</section>
 
 			{/* TYPES OF SERVICE */}
-			<section className="py-24 bg-[#1F2E2B] text-white">
+			<section id="cost" className="py-24 bg-[#1F2E2B] text-white scroll-mt-28">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8">
 					<h2 className="text-4xl font-black uppercase tracking-tighter mb-4">
 						Types of Drywall Repair
 					</h2>
 					<p className="text-white/60 font-medium mb-12 max-w-2xl">
 						Every drywall job is different. Here's how we scope and price the most
-						common types across Clark County — based on 2026 local market rates.
+						common types across Clark County — based on 2026 local market rates. See the full{" "}
+						<Link href="/pricing" className="text-[#FFB800] font-bold underline hover:text-white">
+							Clark County pricing guide
+						</Link>{" "}
+						or the{" "}
+						<Link href="/blog/drywall-repair-cost-clark-county-wa" className="text-[#FFB800] font-bold underline hover:text-white">
+							drywall repair cost breakdown
+						</Link>
+						.
 					</p>
 					<div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
 						{serviceTypes.map((type, i) => (
@@ -423,8 +403,13 @@ export default function DrywallRepairPage() {
 				</div>
 			</section>
 
+			<LeadFormSection service="Drywall Repair" />
+
+			{/* TODO(andrey): add 4–10 photos from a real drywall repair job — no
+			    drywall category exists yet in content/portfolioPhotos.ts. */}
+
 			{/* CAPABILITIES GRID */}
-			<section className="py-24 lg:py-32 bg-[#F8F6F3]">
+			<section id="capabilities" className="py-24 lg:py-32 bg-[#F8F6F3] scroll-mt-28">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8 text-center">
 					<SectionHeader
 						eyebrow="Expertise"
@@ -474,8 +459,17 @@ export default function DrywallRepairPage() {
 				</div>
 			</section>
 
+			{/* REVIEWS */}
+			<section id="reviews" className="py-24 bg-[#14201D] scroll-mt-28">
+				<div className="max-w-5xl mx-auto px-6 lg:px-8">
+					<p className="text-sm font-black uppercase tracking-widest text-[#FFB800] mb-3">What Clark County Homeowners Say</p>
+					<h2 className="text-3xl font-black text-white mb-12">Real Reviews from Real Projects</h2>
+					<PillarReviews serviceLabels={["Home Repairs"]} />
+				</div>
+			</section>
+
 			{/* FAQ SECTION */}
-			<section className="py-24 bg-white">
+			<section id="faq" className="py-24 bg-white scroll-mt-28">
 				<div className="max-w-4xl mx-auto px-6">
 					<h2 className="text-4xl font-black text-[#1F2E2B] uppercase tracking-tighter mb-4">
 						Frequently Asked Questions

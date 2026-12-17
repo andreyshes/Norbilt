@@ -2,17 +2,29 @@ import Link from "next/link";
 import Image from "next/image";
 import {
 	ArrowRight,
-	Sparkles,
 	MapPin,
-	ShieldCheck,
 	Phone,
-	BadgeCheck,
 	AlertTriangle,
 	CheckCircle,
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
 import LeadFormSection from "@/app/components/LeadFormSection";
+import Breadcrumbs from "@/app/components/Breadcrumbs";
+import ProofStrip from "@/app/components/pillar/ProofStrip";
+import PillarToc from "@/app/components/pillar/PillarToc";
+import PillarPhotos from "@/app/components/pillar/PillarPhotos";
+import PillarReviews from "@/app/components/pillar/PillarReviews";
+
+const tocItems = [
+	{ id: "cost", label: "Cost" },
+	{ id: "cabinets", label: "Cabinets" },
+	{ id: "timeline", label: "Timeline" },
+	{ id: "permits", label: "Permits" },
+	{ id: "photos", label: "Our Work" },
+	{ id: "reviews", label: "Reviews" },
+	{ id: "faq", label: "FAQ" },
+];
 
 const costRows = [
 	{
@@ -43,12 +55,12 @@ const costRows = [
 	{
 		scope: "Full Gut Kitchen Remodel",
 		description: "Demo to studs, new layout possible, everything rebuilt",
-		range: "$25,000–$55,000",
+		range: "$25,000–$60,000",
 	},
 	{
 		scope: "High-End Custom Kitchen",
 		description: "Custom cabinetry, stone countertops, full electrical and plumbing reconfiguration",
-		range: "$55,000–$100,000+",
+		range: "$60,000+",
 	},
 ];
 
@@ -83,7 +95,7 @@ const timelineRows = [
 const faqs = [
 	{
 		q: "How much does a kitchen remodel cost in Vancouver WA?",
-		a: "In 2026, a kitchen hardware and fixture swap costs $400–$1,500. A backsplash installation runs $800–$3,000. A countertop replacement is $2,000–$8,000. A cabinet reface is $3,000–$8,000. A mid-range kitchen remodel (new cabinets, countertops, backsplash, fixtures — same layout) typically runs $12,000–$28,000. A full gut remodel is $25,000–$55,000, and a high-end custom kitchen can exceed $100,000. The biggest variable in any kitchen remodel is cabinets — they represent 30–40% of a typical remodel budget.",
+		a: "In 2026, a kitchen hardware and fixture swap costs $400–$1,500. A backsplash installation runs $800–$3,000. A countertop replacement is $2,000–$8,000. A cabinet reface is $3,000–$8,000. A mid-range kitchen remodel (new cabinets, countertops, backsplash, fixtures — same layout) typically runs $12,000–$28,000. A full gut remodel typically runs $25,000–$60,000, and a high-end custom kitchen runs $60,000+. The biggest variable in any kitchen remodel is cabinets — they represent 30–40% of a typical remodel budget.",
 	},
 	{
 		q: "How long does a kitchen remodel take?",
@@ -135,19 +147,6 @@ const schema = {
 	"@context": "https://schema.org",
 	"@graph": [
 		{
-			"@type": "BreadcrumbList",
-			itemListElement: [
-				{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.norbilt.com" },
-				{ "@type": "ListItem", position: 2, name: "Services", item: "https://www.norbilt.com/services" },
-				{
-					"@type": "ListItem",
-					position: 3,
-					name: "Kitchen Remodel Contractor Vancouver WA",
-					item: "https://www.norbilt.com/services/kitchen-remodel",
-				},
-			],
-		},
-		{
 			"@type": "Service",
 			name: "Kitchen Remodel Contractor Vancouver WA",
 			provider: { "@id": "https://www.norbilt.com/#business" },
@@ -170,16 +169,16 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Kitchen Remodel Contractor Vancouver WA | Norbilt",
+	title: "Kitchen Remodeling in Vancouver, WA | Owner-Run | Norbilt",
 	description:
-		"Licensed kitchen remodel contractor in Vancouver WA and Clark County. Full gut remodels, cabinets, countertops, backsplash & more. Free written estimates.",
+		"Cabinets, countertops, backsplash and full gut remodels in Clark County. Full remodels typically $25k–$60k. Free written estimate. Lic. NORBI**741CS.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/kitchen-remodel",
 	},
 	openGraph: {
-		title: "Kitchen Remodel Contractor Vancouver WA | Norbilt",
+		title: "Kitchen Remodeling in Vancouver, WA | Owner-Run | Norbilt",
 		description:
-			"Full kitchen remodels, cabinets, countertops & backsplash in Vancouver WA and Clark County. Licensed contractor. Free written estimates.",
+			"Cabinets, countertops, backsplash and full gut remodels in Clark County. Full remodels typically $25k–$60k.",
 		url: "https://www.norbilt.com/services/kitchen-remodel",
 		siteName: "Norbilt",
 		locale: "en_US",
@@ -195,9 +194,9 @@ export const metadata = {
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "Kitchen Remodel Contractor Vancouver WA | Norbilt",
+		title: "Kitchen Remodeling in Vancouver, WA | Owner-Run | Norbilt",
 		description:
-			"Full kitchen remodels, cabinets, countertops & backsplash in Vancouver WA and Clark County. Licensed contractor. Free written estimates.",
+			"Cabinets, countertops, backsplash and full gut remodels in Clark County. Full remodels typically $25k–$60k.",
 		images: ["https://www.norbilt.com/og-image.jpg"],
 	},
 };
@@ -261,17 +260,8 @@ export default function KitchenRemodelPage() {
 					</div>
 				</section>
 
-				{/* BREADCRUMB */}
-				<div className="bg-[#FDFCFB] border-b border-gray-100">
-					<div className="max-w-7xl mx-auto px-6 lg:px-8 py-3">
-						<Link
-							href="/services"
-							className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#2D5A3D] hover:text-[#FFB800] transition-colors"
-						>
-							← All Services
-						</Link>
-					</div>
-				</div>
+				<Breadcrumbs items={[{ name: "Services", href: "/services" }, { name: "Kitchen Remodeling" }]} />
+				<PillarToc items={tocItems} />
 
 				{/* AUTHOR & DATE BAR */}
 				<div className="bg-[#1F2E2B] border-b border-white/10 py-3 px-6">
@@ -283,37 +273,10 @@ export default function KitchenRemodelPage() {
 					</div>
 				</div>
 
-				{/* TRUST STRIP */}
-				<section className="py-8 bg-[#1F2E2B] text-white">
-					<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
-						<div className="flex items-center gap-3">
-							<ShieldCheck className="text-[#FFB800] w-5 h-5" />
-							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								Licensed WA Contractor · 
-							</span>
-						</div>
-						<div className="flex items-center gap-3">
-							<BadgeCheck className="text-[#FFB800] w-5 h-5" />
-							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								Written Flat-Rate Estimate
-							</span>
-						</div>
-						<div className="flex items-center gap-3">
-							<Sparkles className="text-[#FFB800] w-5 h-5" />
-							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								Free Written Estimates
-							</span>
-						</div>
-					</div>
-					<div className="text-center mt-4">
-						<Link href="/remodel-promise" className="text-xs font-bold text-[#FFB800] hover:text-white transition-colors">
-							Every remodel is backed by the Norbilt Remodel Promise →
-						</Link>
-					</div>
-				</section>
+				<ProofStrip />
 
 				{/* COST TABLE */}
-				<section className="py-24 bg-white">
+				<section id="cost" className="py-24 bg-white scroll-mt-28">
 					<div className="max-w-5xl mx-auto px-6 lg:px-8">
 						<div className="text-center mb-12">
 							<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">
@@ -323,7 +286,15 @@ export default function KitchenRemodelPage() {
 								How Much Does a Kitchen Remodel Cost in Vancouver WA?
 							</h2>
 							<p className="mt-4 text-gray-600 max-w-2xl mx-auto font-medium">
-								Prices below reflect installed cost — labor and materials — for Clark County projects in 2026. Appliances are not included in any range. Your actual quote depends on cabinet spec, countertop material, and whether the layout changes.
+								Prices below reflect installed cost — labor and materials — for Clark County projects in 2026. Appliances are not included in any range. Your actual quote depends on cabinet spec, countertop material, and whether the layout changes. See the full{" "}
+								<Link href="/pricing" className="text-[#2D5A3D] font-bold underline hover:text-[#FFB800]">
+									Clark County pricing guide
+								</Link>{" "}
+								or the{" "}
+								<Link href="/blog/kitchen-remodel-cost-clark-county-wa" className="text-[#2D5A3D] font-bold underline hover:text-[#FFB800]">
+									kitchen remodel cost breakdown
+								</Link>
+								.
 							</p>
 						</div>
 
@@ -356,6 +327,8 @@ export default function KitchenRemodelPage() {
 						</p>
 					</div>
 				</section>
+
+				<LeadFormSection service="Kitchen Remodel" />
 
 				{/* REAL COST DRIVERS */}
 				<section className="py-24 bg-[#1F2E2B] text-white">
@@ -447,7 +420,7 @@ export default function KitchenRemodelPage() {
 							{/* Full Gut */}
 							<div className="border-l-4 border-[#1F2E2B] pl-8">
 								<h3 className="text-xl font-black text-[#1F2E2B] uppercase tracking-tight mb-3">
-									Full Gut Remodel — $25,000–$55,000
+									Full Gut Remodel — $25,000–$60,000
 								</h3>
 								<p className="text-gray-600 font-medium leading-relaxed mb-4">
 									Everything comes out. New framing if needed, new electrical runs, new plumbing if the layout changes, new cabinets, new countertops, new flooring, new lighting. The result is a kitchen built exactly to spec with zero compromise on layout. Plan for 4–8 weeks out of the kitchen.
@@ -466,7 +439,7 @@ export default function KitchenRemodelPage() {
 				</section>
 
 				{/* CABINET DECISION GUIDE */}
-				<section className="py-24 bg-[#F8F6F3]">
+				<section id="cabinets" className="py-24 bg-[#F8F6F3] scroll-mt-28">
 					<div className="max-w-5xl mx-auto px-6 lg:px-8">
 						<div className="text-center mb-12">
 							<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">
@@ -553,7 +526,7 @@ export default function KitchenRemodelPage() {
 				</section>
 
 				{/* TIMELINE TABLE */}
-				<section className="py-24 bg-white">
+				<section id="timeline" className="py-24 bg-white scroll-mt-28">
 					<div className="max-w-5xl mx-auto px-6 lg:px-8">
 						<div className="text-center mb-12">
 							<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">
@@ -596,7 +569,7 @@ export default function KitchenRemodelPage() {
 				</section>
 
 				{/* PERMIT SECTION */}
-				<section className="py-24 bg-[#F8F6F3]">
+				<section id="permits" className="py-24 bg-[#F8F6F3] scroll-mt-28">
 					<div className="max-w-5xl mx-auto px-6 lg:px-8">
 						<div className="text-center mb-12">
 							<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">
@@ -662,7 +635,7 @@ export default function KitchenRemodelPage() {
 				</section>
 
 				{/* FAQ SECTION */}
-				<section className="py-24 bg-white">
+				<section id="faq" className="py-24 bg-white scroll-mt-28">
 					<div className="max-w-4xl mx-auto px-6">
 						<h2 className="text-4xl font-black text-[#1F2E2B] uppercase tracking-tighter mb-4">
 							Frequently Asked Questions
@@ -748,63 +721,31 @@ export default function KitchenRemodelPage() {
 					</div>
 				</section>
 
-				{/* WHAT CLIENTS SAY */}
-				<section className="py-24 bg-white border-t border-gray-100">
+				{/* PHOTOS */}
+				<section id="photos" className="py-24 bg-[#1F2E2B] scroll-mt-28">
 					<div className="max-w-5xl mx-auto px-6 lg:px-8">
-						<p className="text-sm font-black uppercase tracking-widest text-[#FFB800] mb-3">What Clark County Homeowners Say</p>
-						<h2 className="text-3xl font-black text-[#1F2E2B] mb-12">Real Reviews from Real Projects</h2>
-						<div className="grid md:grid-cols-3 gap-6">
-							{[
-								{
-									name: "Taylor K.",
-									location: "Vancouver, WA",
-									body: "I had a great experience working with Norbilt on my remodeling project. From start to finish, their team was professional, detail-oriented, and easy to communicate with. The quality of work really shows, and the final result turned out even better than I imagined.",
-								},
-								{
-									name: "M. Taylor",
-									location: "Clark County, WA",
-									body: "I worked with Andrey, who was courteous, professional, efficient, and delivered high-quality work in a timely manner. It's hard to find reliable help these days, and I truly appreciated his attention to detail and expertise.",
-								},
-								{
-									name: "David B.",
-									location: "Battle Ground, WA",
-									body: "NorBilt did a great job. The work was clean, precise, and finished on time. Everything looks solid and professionally done. Definitely recommend them for quality remodeling work in Clark County.",
-								},
-							].map((r, i) => (
-								<div key={i} className="bg-[#F8F6F3] rounded-2xl p-6 flex flex-col gap-4">
-									<div className="flex gap-0.5">
-										{[...Array(5)].map((_, s) => (
-											<svg key={s} className="w-4 h-4 fill-[#FFB800]" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-										))}
-									</div>
-									<p className="text-gray-700 text-sm leading-relaxed flex-1">&ldquo;{r.body}&rdquo;</p>
-									<div>
-										<p className="font-black text-[#1F2E2B] text-sm">{r.name}</p>
-										<p className="text-gray-400 text-xs">{r.location}</p>
-									</div>
-								</div>
-							))}
+						<div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 mb-10">
+							<div>
+								<p className="text-[#FFB800] font-black uppercase tracking-widest text-sm mb-2">Portfolio</p>
+								<h2 className="text-3xl font-black text-white">See Our Kitchen Work</h2>
+							</div>
+							<Link
+								href="/portfolio"
+								className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-widest text-[#FFB800] hover:text-white transition-colors shrink-0"
+							>
+								View Full Portfolio <ArrowRight className="w-4 h-4" />
+							</Link>
 						</div>
+						<PillarPhotos pillarId="kitchen" />
 					</div>
 				</section>
 
-				{/* SEE OUR WORK */}
-				<section className="py-20 bg-[#1F2E2B]">
-					<div className="max-w-5xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-8">
-						<div className="space-y-3">
-							<p className="text-[#FFB800] font-black uppercase tracking-widest text-sm">Portfolio</p>
-							<h2 className="text-3xl font-black text-white">See Our Kitchen Work</h2>
-							<p className="text-[#A7C4B5] text-sm max-w-md leading-relaxed">
-								Before-and-after photos from kitchen and bathroom remodels across Clark County —
-								full gut remodels, cabinet replacements, tile work, and more.
-							</p>
-						</div>
-						<Link
-							href="/portfolio"
-							className="inline-flex items-center gap-3 px-8 py-4 bg-[#FFB800] text-black font-black uppercase tracking-widest rounded-xl hover:scale-105 transition-all shrink-0"
-						>
-							View Portfolio <ArrowRight className="w-5 h-5" />
-						</Link>
+				{/* REVIEWS */}
+				<section id="reviews" className="py-24 bg-white border-t border-gray-100 scroll-mt-28">
+					<div className="max-w-5xl mx-auto px-6 lg:px-8">
+						<p className="text-sm font-black uppercase tracking-widest text-[#FFB800] mb-3">What Clark County Homeowners Say</p>
+						<h2 className="text-3xl font-black text-[#1F2E2B] mb-12">Real Reviews from Real Projects</h2>
+						<PillarReviews serviceLabels={["Remodeling"]} />
 					</div>
 				</section>
 

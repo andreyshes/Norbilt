@@ -3,10 +3,8 @@ import Image from "next/image";
 import {
 	ArrowRight,
 	MapPin,
-	ShieldCheck,
 	Phone,
 	BadgeCheck,
-	DollarSign,
 	HardHat,
 	ClipboardList,
 	Users,
@@ -18,6 +16,18 @@ import {
 
 import SectionHeader from "@/app/components/SectionHeader";
 import LeadFormSection from "@/app/components/LeadFormSection";
+import Breadcrumbs from "@/app/components/Breadcrumbs";
+import ProofStrip from "@/app/components/pillar/ProofStrip";
+import PillarToc from "@/app/components/pillar/PillarToc";
+import PillarReviews from "@/app/components/pillar/PillarReviews";
+
+const tocItems = [
+	{ id: "scope", label: "What We Handle" },
+	{ id: "process", label: "Process" },
+	{ id: "permits", label: "Permits" },
+	{ id: "reviews", label: "Reviews" },
+	{ id: "faq", label: "FAQ" },
+];
 
 const scopeRows = [
 	{
@@ -141,24 +151,6 @@ const schema = {
 	"@context": "https://schema.org",
 	"@graph": [
 		{
-			"@type": "BreadcrumbList",
-			itemListElement: [
-				{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.norbilt.com" },
-				{ "@type": "ListItem", position: 2, name: "Services", item: "https://www.norbilt.com/services" },
-				{ "@type": "ListItem", position: 3, name: "General Contractor", item: "https://www.norbilt.com/services/general-contractor" },
-			],
-		},
-		{
-			"@type": "LocalBusiness",
-			name: "Norbilt",
-			url: "https://www.norbilt.com/services/general-contractor",
-			telephone: "+1-3602169920",
-			areaServed: "Clark County, WA",
-			description:
-				"Licensed general contractor in Vancouver WA and Clark County. Full residential remodels, kitchen and bathroom renovation, finish carpentry, drywall, flooring, and home repair. WA Lic. NORBI**741CS.",
-
-		},
-		{
 			"@type": "FAQPage",
 			mainEntity: faqs.map((f) => ({
 				"@type": "Question",
@@ -172,14 +164,14 @@ const schema = {
 export const metadata = {
 	title: "General Contractor Vancouver WA | Licensed | Norbilt",
 	description:
-		"Licensed general contractor in Vancouver WA. Kitchen & bath remodels, finish carpentry, drywall, flooring, permits & more. Free written estimate.",
+		"Full remodels, repairs, and permit management across Clark County. Free written estimate, usually a reply within an hour. Licensed NORBI**741CS.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/general-contractor",
 	},
 	openGraph: {
-		title: "General Contractor Vancouver WA | Norbilt",
+		title: "General Contractor Vancouver WA | Licensed | Norbilt",
 		description:
-			"Licensed WA general contractor serving Vancouver and all of Clark County. Full remodels, repairs, permits. Free written estimate.",
+			"Full remodels, repairs, and permit management across Clark County. Free written estimate, usually a reply within an hour.",
 		url: "https://www.norbilt.com/services/general-contractor",
 		type: "website",
 		siteName: "Norbilt",
@@ -195,9 +187,9 @@ export const metadata = {
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "General Contractor Vancouver WA | Norbilt",
+		title: "General Contractor Vancouver WA | Licensed | Norbilt",
 		description:
-			"Licensed WA general contractor serving Vancouver and all of Clark County. Full remodels, repairs, permits. Free written estimate.",
+			"Full remodels, repairs, and permit management across Clark County. Free written estimate, usually a reply within an hour.",
 		images: ["https://www.norbilt.com/og-image.jpg"],
 	},
 };
@@ -282,17 +274,8 @@ export default function GeneralContractorPage() {
 					</div>
 				</section>
 
-				{/* BREADCRUMB */}
-				<div className="bg-[#FDFCFB] border-b border-gray-100">
-					<div className="max-w-7xl mx-auto px-6 lg:px-8 py-3">
-						<Link
-							href="/services"
-							className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#2D5A3D] hover:text-[#FFB800] transition-colors"
-						>
-							← All Services
-						</Link>
-					</div>
-				</div>
+				<Breadcrumbs items={[{ name: "Services", href: "/services" }, { name: "General Contractor" }]} />
+				<PillarToc items={tocItems} />
 
 				{/* AUTHOR BAR */}
 				<div className="bg-[#1F2E2B] border-b border-white/10 py-3 px-6">
@@ -302,35 +285,7 @@ export default function GeneralContractorPage() {
 					</div>
 				</div>
 
-				{/* TRUST STRIP */}
-				<section className="py-8 bg-[#1F2E2B] text-white">
-					<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
-						<div className="flex items-center gap-3">
-							<ShieldCheck className="text-[#FFB800] w-5 h-5" />
-							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								WA Licensed Contractor
-							</span>
-						</div>
-						<div className="flex items-center gap-3">
-							<BadgeCheck className="text-[#FFB800] w-5 h-5" />
-							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								Liability Insurance Carried
-							</span>
-						</div>
-						<div className="flex items-center gap-3">
-							<FileText className="text-[#FFB800] w-5 h-5" />
-							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								Written Flat-Rate Estimates
-							</span>
-						</div>
-						<div className="flex items-center gap-3">
-							<MapPin className="text-[#FFB800] w-5 h-5" />
-							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								All of Clark County WA
-							</span>
-						</div>
-					</div>
-				</section>
+				<ProofStrip />
 
 				{/* WHAT A GC DOES */}
 				<section className="py-24 lg:py-32 bg-white">
@@ -442,7 +397,7 @@ export default function GeneralContractorPage() {
 				</section>
 
 				{/* SCOPE OF WORK TABLE */}
-				<section className="py-24 bg-[#1F2E2B] text-white">
+				<section id="scope" className="py-24 bg-[#1F2E2B] text-white scroll-mt-28">
 					<div className="max-w-7xl mx-auto px-6 lg:px-8">
 						<h2 className="text-4xl font-black uppercase tracking-tighter mb-4">
 							What Norbilt Handles as Your GC
@@ -475,8 +430,10 @@ export default function GeneralContractorPage() {
 					</div>
 				</section>
 
+				<LeadFormSection service="General Contractor Project" />
+
 				{/* PROCESS */}
-				<section className="py-24 lg:py-32 bg-[#F8F6F3]">
+				<section id="process" className="py-24 lg:py-32 bg-[#F8F6F3] scroll-mt-28">
 					<div className="max-w-7xl mx-auto px-6 lg:px-8">
 						<SectionHeader
 							eyebrow="How It Works"
@@ -500,7 +457,7 @@ export default function GeneralContractorPage() {
 				</section>
 
 				{/* PERMITS SECTION */}
-				<section className="py-20 bg-white border-y border-gray-100">
+				<section id="permits" className="py-20 bg-white border-y border-gray-100 scroll-mt-28">
 					<div className="max-w-7xl mx-auto px-6 lg:px-8">
 						<div className="grid lg:grid-cols-2 gap-16 items-center">
 							<div>
@@ -608,8 +565,17 @@ export default function GeneralContractorPage() {
 					</div>
 				</section>
 
+				{/* REVIEWS */}
+				<section id="reviews" className="py-24 bg-[#14201D] scroll-mt-28">
+					<div className="max-w-5xl mx-auto px-6 lg:px-8">
+						<p className="text-sm font-black uppercase tracking-widest text-[#FFB800] mb-3">What Clark County Homeowners Say</p>
+						<h2 className="text-3xl font-black text-white mb-12">Real Reviews from Real Projects</h2>
+						<PillarReviews serviceLabels={["Remodeling", "Home Repairs"]} />
+					</div>
+				</section>
+
 				{/* FAQ */}
-				<section className="py-24 bg-white">
+				<section id="faq" className="py-24 bg-white scroll-mt-28">
 					<div className="max-w-4xl mx-auto px-6">
 						<h2 className="text-4xl font-black text-[#1F2E2B] uppercase tracking-tighter mb-4">
 							Frequently Asked Questions

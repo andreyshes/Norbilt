@@ -1,16 +1,16 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Flooring Installation Vancouver WA | Norbilt",
+	title: "Flooring Installation in Vancouver, WA | Norbilt",
 	description:
-		"Licensed flooring contractor in Vancouver WA & Clark County. LVP, hardwood, tile & laminate installation, with subfloor prep and leveling included when needed.",
+		"LVP, laminate, tile, and hardwood installation across Clark County. Typical cost $3.50–$14 per sq ft. Free written estimate. Licensed NORBI**741CS.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/flooring",
 	},
 	openGraph: {
-		title: "Flooring Installation Vancouver WA | Norbilt",
+		title: "Flooring Installation in Vancouver, WA | Norbilt",
 		description:
-			"LVP, tile, and hardwood flooring installation for homes in Vancouver and Clark County WA.",
+			"LVP, laminate, tile, and hardwood installation across Clark County. Typical cost $3.50–$14 per sq ft.",
 		url: "https://www.norbilt.com/services/flooring",
 		type: "website",
 		siteName: "Norbilt",
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "Flooring Installation Vancouver WA | Norbilt",
+		title: "Flooring Installation in Vancouver, WA | Norbilt",
 		description:
-			"LVP, tile, and hardwood flooring installation for homes in Vancouver and Clark County WA.",
+			"LVP, laminate, tile, and hardwood installation across Clark County. Typical cost $3.50–$14 per sq ft.",
 		images: ["https://www.norbilt.com/og-image.jpg"],
 	},
 };

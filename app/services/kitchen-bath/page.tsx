@@ -2,12 +2,10 @@ import Link from "next/link";
 import Image from "next/image";
 import {
 	ArrowRight,
-	Sparkles,
 	Droplets,
 	Hammer,
 	Layout,
 	MapPin,
-	ShieldCheck,
 	Phone,
 	Waves,
 	BadgeCheck,
@@ -15,6 +13,20 @@ import {
 
 import SectionHeader from "@/app/components/SectionHeader";
 import LeadFormSection from "@/app/components/LeadFormSection";
+import Breadcrumbs from "@/app/components/Breadcrumbs";
+import ProofStrip from "@/app/components/pillar/ProofStrip";
+import PillarToc from "@/app/components/pillar/PillarToc";
+import PillarPhotos from "@/app/components/pillar/PillarPhotos";
+import PillarReviews from "@/app/components/pillar/PillarReviews";
+
+const tocItems = [
+	{ id: "cost", label: "Cost" },
+	{ id: "timeline", label: "Timeline" },
+	{ id: "capabilities", label: "Capabilities" },
+	{ id: "photos", label: "Our Work" },
+	{ id: "reviews", label: "Reviews" },
+	{ id: "faq", label: "FAQ" },
+];
 
 const serviceTypes = [
 	{
@@ -30,10 +42,16 @@ const serviceTypes = [
 		priceRange: "$12,000–$28,000",
 	},
 	{
-		name: "Full Gut Remodel",
+		name: "Full Bathroom Remodel",
 		description:
 			"Everything stripped to the studs and rebuilt — new tile, plumbing fixtures, vanity, lighting, exhaust, and flooring. Layout stays the same; everything else is new.",
-		priceRange: "$35,000–$75,000+",
+		priceRange: "$12,000–$30,000",
+	},
+	{
+		name: "Full Kitchen Remodel",
+		description:
+			"Everything stripped to the studs and rebuilt — new cabinets, countertops, backsplash, lighting, and flooring. Layout can change if needed.",
+		priceRange: "$25,000–$60,000",
 	},
 	{
 		name: "Tub-to-Shower Conversion",
@@ -62,7 +80,7 @@ const faqs = [
 	},
 	{
 		q: "What is the difference between a cosmetic update and a full remodel?",
-		a: "A cosmetic update refreshes surfaces and fixtures within the existing layout — typically $2,500–$6,000. A full remodel strips to the studs and rebuilds everything, typically $35,000–$75,000+. We help you identify which scope makes sense for your goals and budget.",
+		a: "A cosmetic update refreshes surfaces and fixtures within the existing layout — typically $2,500–$6,000. A full remodel strips to the studs and rebuilds everything: a full bathroom remodel typically runs $12,000–$30,000, and a full kitchen remodel typically runs $25,000–$60,000. We help you identify which scope makes sense for your goals and budget.",
 	},
 	{
 		q: "How long does a bathroom remodel take?",
@@ -105,14 +123,6 @@ const cities = [
 const schema = {
 	"@context": "https://schema.org",
 	"@graph": [
-		{
-			"@type": "BreadcrumbList",
-			itemListElement: [
-				{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.norbilt.com" },
-				{ "@type": "ListItem", position: 2, name: "Services", item: "https://www.norbilt.com/services" },
-				{ "@type": "ListItem", position: 3, name: "Kitchen & Bath Remodeling", item: "https://www.norbilt.com/services/kitchen-bath" },
-			],
-		},
 		{ "@id": "https://www.norbilt.com/#business" },
 		{
 			"@type": "FAQPage",
@@ -126,16 +136,16 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Kitchen & Bath Remodeling Vancouver WA | Norbilt",
+	title: "Kitchen & Bath Remodeling in Vancouver, WA | Norbilt",
 	description:
-		"Licensed kitchen & bathroom remodeling in Vancouver WA: full gut remodels, tile, vanities, backsplash & tub-to-shower. All Clark County. Free estimate.",
+		"Kitchen and bathroom remodeling in Clark County. Full bath remodels typically $12k–$30k, kitchens $25k–$60k. Free written estimate. Lic. NORBI**741CS.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/kitchen-bath",
 	},
 	openGraph: {
-		title: "Kitchen & Bathroom Remodeling Vancouver WA | Norbilt",
+		title: "Kitchen & Bath Remodeling in Vancouver, WA | Norbilt",
 		description:
-			"Full kitchen and bathroom remodels for homeowners in Vancouver and Clark County WA. Licensed contractor with free estimates.",
+			"Kitchen and bathroom remodeling in Clark County. Full bath remodels typically $12k–$30k, kitchens $25k–$60k.",
 		url: "https://www.norbilt.com/services/kitchen-bath",
 		type: "website",
 		siteName: "Norbilt",
@@ -151,9 +161,9 @@ export const metadata = {
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "Kitchen & Bathroom Remodeling Vancouver WA | Norbilt",
+		title: "Kitchen & Bath Remodeling in Vancouver, WA | Norbilt",
 		description:
-			"Full kitchen and bathroom remodels for homeowners in Vancouver and Clark County WA. Licensed contractor with free estimates.",
+			"Kitchen and bathroom remodeling in Clark County. Full bath remodels typically $12k–$30k, kitchens $25k–$60k.",
 		images: ["https://www.norbilt.com/og-image.jpg"],
 	},
 };
@@ -230,16 +240,9 @@ export default function KitchenBathPage() {
 				</div>
 			</section>
 
-			{/* BREADCRUMB */}
+			<Breadcrumbs items={[{ name: "Services", href: "/services" }, { name: "Kitchen & Bath Remodeling" }]} />
 			<div className="bg-[#FDFCFB] border-b border-gray-100">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8 py-3 flex flex-wrap items-center gap-x-6 gap-y-2">
-					<Link
-						href="/services"
-						className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#2D5A3D] hover:text-[#FFB800] transition-colors"
-					>
-						← All Services
-					</Link>
-					<span className="text-gray-200 hidden sm:inline">|</span>
 					<Link
 						href="/services/kitchen-remodel"
 						className="text-xs font-black uppercase tracking-widest text-gray-400 hover:text-[#FFB800] transition-colors"
@@ -254,6 +257,8 @@ export default function KitchenBathPage() {
 					</Link>
 				</div>
 			</div>
+			<PillarToc items={tocItems} />
+
 			{/* AUTHOR & DATE BAR */}
 			<div className="bg-[#1F2E2B] border-b border-white/10 py-3 px-6">
 				<div className="max-w-7xl mx-auto flex flex-wrap items-center gap-2 text-sm text-[#A7C4B5]">
@@ -262,30 +267,7 @@ export default function KitchenBathPage() {
 				</div>
 			</div>
 
-			{/* TRUST STRIP */}
-			<section className="py-8 bg-[#1F2E2B] text-white">
-				<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
-					<div className="flex items-center gap-3">
-						<ShieldCheck className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Licensed WA General Contractor
-						</span>
-					</div>
-					<div className="flex items-center gap-3">
-						<BadgeCheck className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Written Flat-Rate Estimate
-						</span>
-					</div>
-					<div className="flex items-center gap-3">
-						<Sparkles className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Free Written Estimates
-						</span>
-					</div>
-				</div>
-			</section>
-
+			<ProofStrip />
 
 			{/* VALUE PROPOSITION */}
 			<section className="py-24 lg:py-32 bg-white">
@@ -377,7 +359,7 @@ export default function KitchenBathPage() {
 			</section>
 
 			{/* SCOPE OF WORK */}
-			<section className="py-24 bg-[#1F2E2B] text-white">
+			<section id="cost" className="py-24 bg-[#1F2E2B] text-white scroll-mt-28">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8">
 					<h2 className="text-4xl font-black uppercase tracking-tighter mb-4">
 						Project Scopes We Handle
@@ -401,16 +383,22 @@ export default function KitchenBathPage() {
 						))}
 					</div>
 					<p className="mt-10 text-[#FFB800]/70 text-sm font-bold">
-						Wondering what your project will cost?{" "}
+						Wondering what your project will cost? See the full{" "}
+						<Link href="/pricing" className="underline hover:text-white transition-colors">
+							Clark County pricing guide
+						</Link>{" "}
+						or our{" "}
 						<Link href="/blog/kitchen-remodel-cost-clark-county-wa" className="underline hover:text-[#FFB800] transition-colors">
-							See our 2026 Clark County cost guide →
+							2026 cost guide →
 						</Link>
 					</p>
 				</div>
 			</section>
 
+			<LeadFormSection service="Kitchen & Bath Remodel" />
+
 			{/* TIMELINE TABLE */}
-			<section className="py-24 bg-white">
+			<section id="timeline" className="py-24 bg-white scroll-mt-28">
 				<div className="max-w-5xl mx-auto px-6 lg:px-8">
 					<div className="text-center mb-12">
 						<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">Project Timelines</span>
@@ -458,7 +446,7 @@ export default function KitchenBathPage() {
 			</section>
 
 			{/* CAPABILITIES SECTION */}
-			<section className="py-24 lg:py-32 bg-[#F8F6F3]">
+			<section id="capabilities" className="py-24 lg:py-32 bg-[#F8F6F3] scroll-mt-28">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8 text-center">
 					<SectionHeader
 						eyebrow="Our Process"
@@ -508,8 +496,42 @@ export default function KitchenBathPage() {
 				</div>
 			</section>
 
+			{/* PHOTOS */}
+			<section id="photos" className="py-24 bg-[#1F2E2B] scroll-mt-28">
+				<div className="max-w-5xl mx-auto px-6 lg:px-8 space-y-16">
+					<div>
+						<div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 mb-10">
+							<div>
+								<p className="text-[#FFB800] font-black uppercase tracking-widest text-sm mb-2">Portfolio</p>
+								<h2 className="text-3xl font-black text-white">See Our Kitchen & Bath Work</h2>
+							</div>
+							<Link
+								href="/portfolio"
+								className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-widest text-[#FFB800] hover:text-white transition-colors shrink-0"
+							>
+								View Full Portfolio <ArrowRight className="w-4 h-4" />
+							</Link>
+						</div>
+						<PillarPhotos pillarId="bathroom" />
+					</div>
+					<div>
+						<p className="text-[#A7C4B5] font-black uppercase tracking-widest text-xs mb-6">Kitchen Projects</p>
+						<PillarPhotos pillarId="kitchen" />
+					</div>
+				</div>
+			</section>
+
+			{/* REVIEWS */}
+			<section id="reviews" className="py-24 bg-[#14201D] scroll-mt-28">
+				<div className="max-w-5xl mx-auto px-6 lg:px-8">
+					<p className="text-sm font-black uppercase tracking-widest text-[#FFB800] mb-3">What Clark County Homeowners Say</p>
+					<h2 className="text-3xl font-black text-white mb-12">Real Reviews from Real Projects</h2>
+					<PillarReviews serviceLabels={["Bathroom Remodel", "Bathroom Tile", "Remodeling"]} />
+				</div>
+			</section>
+
 			{/* FAQ SECTION */}
-			<section className="py-24 bg-white">
+			<section id="faq" className="py-24 bg-white scroll-mt-28">
 				<div className="max-w-4xl mx-auto px-6">
 					<h2 className="text-4xl font-black text-[#1F2E2B] uppercase tracking-tighter mb-4">
 						Frequently Asked Questions

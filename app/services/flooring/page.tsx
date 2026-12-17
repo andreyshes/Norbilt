@@ -7,15 +7,35 @@ import {
 	Shield,
 	Ruler,
 	Hammer,
-	Layers,
 	Zap,
-	ShieldCheck,
 	Phone,
 	Droplets,
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
 import LeadFormSection from "@/app/components/LeadFormSection";
+import Breadcrumbs from "@/app/components/Breadcrumbs";
+import ProofStrip from "@/app/components/pillar/ProofStrip";
+import PillarToc from "@/app/components/pillar/PillarToc";
+import PillarPhotos from "@/app/components/pillar/PillarPhotos";
+import PillarReviews from "@/app/components/pillar/PillarReviews";
+
+const tocItems = [
+	{ id: "cost", label: "Cost" },
+	{ id: "included", label: "Capabilities" },
+	{ id: "photos", label: "Our Work" },
+	{ id: "reviews", label: "Reviews" },
+	{ id: "faq", label: "FAQ" },
+	{ id: "timeline", label: "How It Works" },
+];
+
+const costRows = [
+	{ scope: "LVP Installation", description: "Luxury vinyl plank, floating or glue-down", range: "$4.75–$7 / sq ft" },
+	{ scope: "Laminate Installation", description: "Floating laminate plank", range: "$3.50–$6 / sq ft" },
+	{ scope: "Engineered Hardwood", description: "Nail-down or floating engineered wood", range: "$7–$10 / sq ft" },
+	{ scope: "Tile Installation", description: "Set, grouted, and sealed", range: "$9.25–$14 / sq ft" },
+	{ scope: "Subfloor Prep / Leveling", description: "Included in the install when the subfloor needs it", range: "$300–$800" },
+];
 
 const faqs = [
 	{
@@ -93,21 +113,6 @@ export default function FlooringPage() {
 				dangerouslySetInnerHTML={{
 					__html: JSON.stringify({
 						"@context": "https://schema.org",
-						"@type": "BreadcrumbList",
-						"itemListElement": [
-							{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.norbilt.com" },
-							{ "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.norbilt.com/services" },
-							{ "@type": "ListItem", "position": 3, "name": "Flooring Installation", "item": "https://www.norbilt.com/services/flooring" }
-						]
-					}),
-				}}
-			/>
-
-			<script
-				type="application/ld+json"
-				dangerouslySetInnerHTML={{
-					__html: JSON.stringify({
-						"@context": "https://schema.org",
 						"@graph": [
 							{
 								"@type": "Service",
@@ -180,14 +185,9 @@ export default function FlooringPage() {
 				</div>
 			</section>
 
-			{/* BREADCRUMB */}
-			<div className="bg-[#FDFCFB] border-b border-gray-100">
-				<div className="max-w-7xl mx-auto px-6 lg:px-8 py-3">
-					<Link href="/services" className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#2D5A3D] hover:text-[#FFB800] transition-colors">
-						← All Services
-					</Link>
-				</div>
-			</div>
+			<Breadcrumbs items={[{ name: "Services", href: "/services" }, { name: "Flooring Installation" }]} />
+			<PillarToc items={tocItems} />
+
 			{/* AUTHOR & DATE BAR */}
 			<div className="bg-[#1F2E2B] border-b border-white/10 py-3 px-6">
 				<div className="max-w-7xl mx-auto flex flex-wrap items-center gap-2 text-sm text-[#A7C4B5]">
@@ -196,26 +196,72 @@ export default function FlooringPage() {
 				</div>
 			</div>
 
-			{/* TRUST STRIP */}
-			<section className="py-8 bg-[#1F2E2B] border-y-4 border-[#FFB800]/20 text-white">
-				<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
-					<div className="flex items-center gap-3">
-						<Layers className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Laminate • LVP • Hardwood • Tile
-						</span>
+			<ProofStrip />
+
+			{/* COST TABLE */}
+			<section id="cost" className="py-24 bg-white scroll-mt-28">
+				<div className="max-w-5xl mx-auto px-6 lg:px-8">
+					<div className="text-center mb-12">
+						<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">2026 Cost Ranges</span>
+						<h2 className="mt-3 text-3xl md:text-4xl font-black text-[#1F2E2B] uppercase tracking-tighter">
+							How Much Does Flooring Installation Cost in Vancouver WA?
+						</h2>
+						<p className="mt-4 text-gray-600 max-w-2xl mx-auto font-medium">
+							Prices below are installed cost — labor and materials — for Clark County projects in 2026. See the full{" "}
+							<Link href="/pricing" className="text-[#2D5A3D] font-bold underline hover:text-[#FFB800]">
+								Clark County pricing guide
+							</Link>{" "}
+							or the{" "}
+							<Link href="/blog/flooring-installation-cost-clark-county-wa" className="text-[#2D5A3D] font-bold underline hover:text-[#FFB800]">
+								flooring cost breakdown
+							</Link>
+							.
+						</p>
 					</div>
-					<div className="flex items-center gap-3">
-						<ShieldCheck className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Precision Installation
-						</span>
+					<div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
+						<table className="w-full text-sm">
+							<thead className="bg-[#1F2E2B] text-white">
+								<tr>
+									<th className="text-left px-6 py-4 font-black uppercase tracking-wider">Material</th>
+									<th className="text-left px-6 py-4 font-black uppercase tracking-wider hidden md:table-cell">Notes</th>
+									<th className="text-left px-6 py-4 font-black uppercase tracking-wider whitespace-nowrap">2026 Rate</th>
+								</tr>
+							</thead>
+							<tbody>
+								{costRows.map((row, i) => (
+									<tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-[#F8F6F3]"}>
+										<td className="px-6 py-4 font-black text-[#1F2E2B]">{row.scope}</td>
+										<td className="px-6 py-4 text-gray-500 text-xs hidden md:table-cell">{row.description}</td>
+										<td className="px-6 py-4 font-black text-[#2D5A3D] whitespace-nowrap">{row.range}</td>
+									</tr>
+								))}
+							</tbody>
+						</table>
+					</div>
+					<div className="mt-8 bg-[#F8F6F3] rounded-2xl p-6">
+						<p className="text-xs font-black uppercase tracking-widest text-[#2D5A3D] mb-3">What Changes the Price</p>
+						<ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2">
+							{[
+								"Material choice — LVP and laminate cost less than hardwood or tile",
+								"Subfloor condition — dips, soft spots, or squeaks found during the estimate",
+								"Square footage and number of rooms involved",
+								"Transitions, thresholds, and baseboard renail",
+								"Old flooring removal, when it's not already demoed",
+							].map((item) => (
+								<li key={item} className="flex items-start gap-2 text-sm text-gray-600 font-medium">
+									<span className="w-1.5 h-1.5 bg-[#FFB800] rounded-full mt-2 shrink-0" />
+									{item}
+								</li>
+							))}
+						</ul>
 					</div>
 				</div>
 			</section>
 
+			<LeadFormSection service="Flooring Installation" />
+
 			{/* CORE VALUE PROP */}
-			<section className="py-24 lg:py-32 bg-white">
+			<section id="included" className="py-24 lg:py-32 bg-white scroll-mt-28">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8">
 					<div className="grid lg:grid-cols-2 gap-20 items-center">
 						<div className="space-y-8">
@@ -312,7 +358,7 @@ export default function FlooringPage() {
 
 
 			{/* FAQ SECTION */}
-			<section className="py-24 bg-[#F8F6F3]">
+			<section id="faq" className="py-24 bg-[#F8F6F3] scroll-mt-28">
 				<div className="max-w-4xl mx-auto px-6">
 					<div className="text-center mb-16">
 						<span className="text-xs font-black uppercase tracking-widest text-[#2D5A3D]">FAQ</span>
@@ -342,49 +388,33 @@ export default function FlooringPage() {
 				</div>
 			</section>
 
-			{/* TESTIMONIALS */}
-			<section className="py-24 bg-white">
-				<div className="max-w-7xl mx-auto px-6 lg:px-8">
-					<div className="text-center mb-16">
-						<span className="text-xs font-black uppercase tracking-widest text-[#2D5A3D]">What Homeowners Say</span>
-						<h2 className="text-4xl md:text-5xl font-black text-[#1F2E2B] uppercase tracking-tighter mt-2">Real Flooring Reviews</h2>
+			{/* PHOTOS */}
+			<section id="photos" className="py-24 bg-[#1F2E2B] scroll-mt-28">
+				<div className="max-w-5xl mx-auto px-6 lg:px-8">
+					<div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 mb-10">
+						<div>
+							<p className="text-[#FFB800] font-black uppercase tracking-widest text-sm mb-2">Before &amp; After</p>
+							<h2 className="text-3xl font-black text-white">See Our Flooring Work</h2>
+						</div>
+						<Link href="/portfolio" className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-widest text-[#FFB800] hover:text-white transition-colors shrink-0">
+							View Full Portfolio <ArrowRight className="w-4 h-4" />
+						</Link>
 					</div>
-					<div className="grid md:grid-cols-3 gap-8">
-						{[
-							{ name: "Mike H.", text: "Andrey and his crew installed LVP throughout our main floor — they were on time, cleaned up every day, and the transitions came out perfect. Would hire again without hesitation.", stars: 5 },
-							{ name: "Roman K.", text: "Had flooring installed in two rooms. Fair pricing, fast turnaround, and the subfloor issue they found would have been a problem later. Glad they caught it.", stars: 5 },
-							{ name: "M. Taylor", text: "Very professional from estimate to finish. They matched the existing flooring perfectly in the addition and you can't see the seam. Highly recommend.", stars: 5 },
-						].map((r, i) => (
-							<div key={i} className="bg-[#F8F6F3] rounded-2xl p-8 border border-gray-100">
-								<div className="flex gap-1 mb-4">
-									{Array.from({ length: r.stars }).map((_, s) => (
-										<svg key={s} className="w-5 h-5 text-[#FFB800]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-									))}
-								</div>
-								<p className="text-gray-700 font-medium leading-relaxed mb-4">&ldquo;{r.text}&rdquo;</p>
-								<p className="text-xs font-black uppercase tracking-widest text-[#2D5A3D]">{r.name} · Clark County, WA</p>
-							</div>
-						))}
-					</div>
+					<PillarPhotos pillarId="flooring" />
 				</div>
 			</section>
 
-			{/* PORTFOLIO TEASER */}
-			<section className="py-16 bg-[#1F2E2B]">
-				<div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-8">
-					<div>
-						<p className="text-[#FFB800] text-xs font-black uppercase tracking-widest mb-2">Before & After</p>
-						<h2 className="text-3xl md:text-4xl font-black text-white uppercase tracking-tighter leading-none">See Our Flooring Work</h2>
-						<p className="text-[#A7C4B5] mt-3 max-w-md">LVP, hardwood, tile, and full main-floor installs across Clark County.</p>
-					</div>
-					<Link href="/portfolio" className="shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-[#FFB800] text-black font-black uppercase tracking-widest rounded-xl hover:scale-105 transition-all">
-						View Portfolio <ArrowRight className="w-5 h-5" />
-					</Link>
+			{/* REVIEWS */}
+			<section id="reviews" className="py-24 bg-[#14201D] scroll-mt-28">
+				<div className="max-w-5xl mx-auto px-6 lg:px-8">
+					<span className="text-xs font-black uppercase tracking-widest text-[#FFB800]">What Homeowners Say</span>
+					<h2 className="text-3xl md:text-4xl font-black text-white uppercase tracking-tighter mt-2 mb-12">Real Flooring Reviews</h2>
+					<PillarReviews serviceLabels={["Flooring Installation", "Flooring & Baseboards"]} />
 				</div>
 			</section>
 
 			{/* HOW IT WORKS */}
-			<section className="py-24 bg-[#F8F6F3]">
+			<section id="timeline" className="py-24 bg-[#F8F6F3] scroll-mt-28">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8">
 					<div className="text-center mb-16">
 						<span className="text-xs font-black uppercase tracking-widest text-[#2D5A3D]">The Process</span>

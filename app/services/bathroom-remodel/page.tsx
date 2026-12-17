@@ -2,11 +2,8 @@ import Link from "next/link";
 import Image from "next/image";
 import {
 	ArrowRight,
-	Sparkles,
 	MapPin,
-	ShieldCheck,
 	Phone,
-	BadgeCheck,
 	CheckCircle,
 	XCircle,
 	AlertTriangle,
@@ -14,6 +11,21 @@ import {
 
 import SectionHeader from "@/app/components/SectionHeader";
 import LeadFormSection from "@/app/components/LeadFormSection";
+import Breadcrumbs from "@/app/components/Breadcrumbs";
+import ProofStrip from "@/app/components/pillar/ProofStrip";
+import PillarToc from "@/app/components/pillar/PillarToc";
+import PillarPhotos from "@/app/components/pillar/PillarPhotos";
+import PillarReviews from "@/app/components/pillar/PillarReviews";
+
+const tocItems = [
+	{ id: "cost", label: "Cost" },
+	{ id: "included", label: "What's Included" },
+	{ id: "timeline", label: "Timeline" },
+	{ id: "permits", label: "Permits" },
+	{ id: "photos", label: "Our Work" },
+	{ id: "reviews", label: "Reviews" },
+	{ id: "faq", label: "FAQ" },
+];
 
 const costRows = [
 	{
@@ -29,12 +41,12 @@ const costRows = [
 	{
 		scope: "Full Gut Remodel",
 		description: "Demo to studs, new tile, plumbing, vanity, exhaust, fixtures",
-		range: "$12,000–$25,000",
+		range: "$12,000–$30,000",
 	},
 	{
 		scope: "Primary Bath Full Remodel",
-		description: "Large bath, double vanity, tile shower, soaking tub or walk-in",
-		range: "$20,000–$45,000",
+		description: "Large bath, double vanity, tile shower, soaking tub or walk-in, premium finishes",
+		range: "$30,000+",
 	},
 	{
 		scope: "Tub-to-Shower (Prefab Insert)",
@@ -60,7 +72,7 @@ const timelineRows = [
 const faqs = [
 	{
 		q: "How much does a bathroom remodel cost in Vancouver WA?",
-		a: "In 2026, a cosmetic bathroom refresh in Vancouver WA runs $800–$2,500. A mid-range update (vanity, tile, fixtures, same layout) typically costs $5,000–$12,000. A full gut remodel — demo to studs, new tile, new plumbing fixtures, vanity, and exhaust — runs $12,000–$25,000. A large primary bath with double vanity can reach $20,000–$45,000. These ranges cover labor and materials; actual quotes depend on your tile selection, vanity spec, and whether permits are required.",
+		a: "In 2026, a cosmetic bathroom refresh in Vancouver WA runs $800–$2,500. A mid-range update (vanity, tile, fixtures, same layout) typically costs $5,000–$12,000. A full gut remodel — demo to studs, new tile, new plumbing fixtures, vanity, and exhaust — typically runs $12,000–$30,000. A large primary bath with double vanity and premium finishes runs $30,000+. These ranges cover labor and materials; actual quotes depend on your tile selection, vanity spec, and whether permits are required.",
 	},
 	{
 		q: "Do I need a permit for a bathroom remodel in Clark County?",
@@ -116,19 +128,6 @@ const schema = {
 	"@context": "https://schema.org",
 	"@graph": [
 		{
-			"@type": "BreadcrumbList",
-			itemListElement: [
-				{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.norbilt.com" },
-				{ "@type": "ListItem", position: 2, name: "Services", item: "https://www.norbilt.com/services" },
-				{
-					"@type": "ListItem",
-					position: 3,
-					name: "Bathroom Remodel Contractor Vancouver WA",
-					item: "https://www.norbilt.com/services/bathroom-remodel",
-				},
-			],
-		},
-		{
 			"@type": "Service",
 			name: "Bathroom Remodel Contractor Vancouver WA",
 			provider: { "@id": "https://www.norbilt.com/#business" },
@@ -158,16 +157,16 @@ const schema = {
 };
 
 export const metadata = {
-	title: "Bathroom Remodeling Vancouver WA | Norbilt",
+	title: "Bathroom Remodeling in Vancouver, WA | Owner-Run | Norbilt",
 	description:
-		"Licensed bathroom remodeling contractor in Vancouver WA. Full gut remodels, tub-to-shower conversions, tile & vanity. Free estimate.",
+		"Tub-to-shower conversions, full gut remodels and custom tile in Clark County. Full remodels typically $12k–$30k. Free written estimate. Lic. NORBI**741CS.",
 	alternates: {
 		canonical: "https://www.norbilt.com/services/bathroom-remodel",
 	},
 	openGraph: {
-		title: "Bathroom Remodel Contractor Vancouver WA & Clark County | Norbilt",
+		title: "Bathroom Remodeling in Vancouver, WA | Owner-Run | Norbilt",
 		description:
-			"Full gut remodels, tub-to-shower conversions, custom tile showers & vanities. Licensed Clark County contractor. Free written estimates.",
+			"Tub-to-shower conversions, full gut remodels and custom tile in Clark County. Full remodels typically $12k–$30k. Free written estimate.",
 		url: "https://www.norbilt.com/services/bathroom-remodel",
 		siteName: "Norbilt",
 		locale: "en_US",
@@ -183,9 +182,9 @@ export const metadata = {
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "Bathroom Remodel Contractor Vancouver WA & Clark County | Norbilt",
+		title: "Bathroom Remodeling in Vancouver, WA | Owner-Run | Norbilt",
 		description:
-			"Full gut remodels, tub-to-shower conversions, custom tile showers & vanities. Licensed Clark County contractor. Free written estimates.",
+			"Tub-to-shower conversions, full gut remodels and custom tile in Clark County. Full remodels typically $12k–$30k. Free written estimate.",
 		images: ["https://www.norbilt.com/og-image.jpg"],
 	},
 };
@@ -249,17 +248,8 @@ export default function BathroomRemodelPage() {
 					</div>
 				</section>
 
-				{/* BREADCRUMB */}
-				<div className="bg-[#FDFCFB] border-b border-gray-100">
-					<div className="max-w-7xl mx-auto px-6 lg:px-8 py-3">
-						<Link
-							href="/services"
-							className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#2D5A3D] hover:text-[#FFB800] transition-colors"
-						>
-							← All Services
-						</Link>
-					</div>
-				</div>
+				<Breadcrumbs items={[{ name: "Services", href: "/services" }, { name: "Bathroom Remodeling" }]} />
+				<PillarToc items={tocItems} />
 
 				{/* AUTHOR & DATE BAR */}
 				<div className="bg-[#1F2E2B] border-b border-white/10 py-3 px-6">
@@ -271,37 +261,10 @@ export default function BathroomRemodelPage() {
 					</div>
 				</div>
 
-				{/* TRUST STRIP */}
-				<section className="py-8 bg-[#1F2E2B] text-white">
-					<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
-						<div className="flex items-center gap-3">
-							<ShieldCheck className="text-[#FFB800] w-5 h-5" />
-							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								Licensed WA Contractor · 
-							</span>
-						</div>
-						<div className="flex items-center gap-3">
-							<BadgeCheck className="text-[#FFB800] w-5 h-5" />
-							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								Written Flat-Rate Estimate
-							</span>
-						</div>
-						<div className="flex items-center gap-3">
-							<Sparkles className="text-[#FFB800] w-5 h-5" />
-							<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-								Free Written Estimates
-							</span>
-						</div>
-					</div>
-					<div className="text-center mt-4">
-						<Link href="/remodel-promise" className="text-xs font-bold text-[#FFB800] hover:text-white transition-colors">
-							Every remodel is backed by the Norbilt Remodel Promise →
-						</Link>
-					</div>
-				</section>
+				<ProofStrip />
 
 				{/* COST TABLE */}
-				<section className="py-24 bg-white">
+				<section id="cost" className="py-24 bg-white scroll-mt-28">
 					<div className="max-w-5xl mx-auto px-6 lg:px-8">
 						<div className="text-center mb-12">
 							<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">
@@ -311,7 +274,15 @@ export default function BathroomRemodelPage() {
 								How Much Does a Bathroom Remodel Cost in Vancouver WA?
 							</h2>
 							<p className="mt-4 text-gray-600 max-w-2xl mx-auto font-medium">
-								Prices below reflect installed cost — labor and materials — for Clark County projects in 2026. Your actual quote depends on tile selection, vanity spec, and whether the layout changes. We provide written estimates before any work starts.
+								Prices below reflect installed cost — labor and materials — for Clark County projects in 2026. Your actual quote depends on tile selection, vanity spec, and whether the layout changes. We provide written estimates before any work starts. See the full{" "}
+								<Link href="/pricing" className="text-[#2D5A3D] font-bold underline hover:text-[#FFB800]">
+									Clark County pricing guide
+								</Link>{" "}
+								or the{" "}
+								<Link href="/blog/bathroom-remodel-cost-clark-county-wa" className="text-[#2D5A3D] font-bold underline hover:text-[#FFB800]">
+									bathroom remodel cost breakdown
+								</Link>
+								.
 							</p>
 						</div>
 
@@ -340,13 +311,36 @@ export default function BathroomRemodelPage() {
 							</table>
 						</div>
 						<p className="text-sm text-gray-400 italic mt-4">
-							Ranges cover labor and standard materials in Clark County, WA. Premium tile, specialty fixtures, and structural changes add cost. Permits ($150–$600 depending on scope) are additional when required.
+							Ranges cover labor and standard materials in Clark County, WA.
 						</p>
+
+						<div className="mt-8 bg-[#F8F6F3] rounded-2xl p-6">
+							<p className="text-xs font-black uppercase tracking-widest text-[#2D5A3D] mb-3">
+								What Changes the Price
+							</p>
+							<ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2">
+								{[
+									"Tile selection — standard ceramic vs. large-format or natural stone",
+									"Vanity spec — stock vs. custom or double vanity",
+									"Whether plumbing or the layout moves (triggers a permit)",
+									"Structural changes — removing or moving a wall",
+									"Hidden conditions found once demo starts — soft subfloor, water damage",
+									"Permits ($150–$600 depending on scope) when required",
+								].map((item) => (
+									<li key={item} className="flex items-start gap-2 text-sm text-gray-600 font-medium">
+										<span className="w-1.5 h-1.5 bg-[#FFB800] rounded-full mt-2 shrink-0" />
+										{item}
+									</li>
+								))}
+							</ul>
+						</div>
 					</div>
 				</section>
 
+				<LeadFormSection service="Bathroom Remodel" />
+
 				{/* WHAT'S INCLUDED */}
-				<section className="py-24 bg-[#1F2E2B] text-white">
+				<section id="included" className="py-24 bg-[#1F2E2B] text-white scroll-mt-28">
 					<div className="max-w-7xl mx-auto px-6 lg:px-8">
 						<h2 className="text-4xl font-black uppercase tracking-tighter mb-4">
 							What's Included in a Norbilt Bathroom Remodel
@@ -452,7 +446,7 @@ export default function BathroomRemodelPage() {
 							{/* Full Gut */}
 							<div className="border-l-4 border-[#1F2E2B] pl-8">
 								<h3 className="text-xl font-black text-[#1F2E2B] uppercase tracking-tight mb-3">
-									Full Gut Remodel — $12,000–$25,000
+									Full Gut Remodel — $12,000–$30,000
 								</h3>
 								<p className="text-gray-600 font-medium leading-relaxed mb-4">
 									Demo to the studs, then rebuild from scratch. This is the right move when there's damage behind the tile, the subfloor is soft or rotted, or you want a completely different look. It allows for proper waterproofing, a new layout if needed, and a result that will last 20+ years. Permit required in Clark County when plumbing fixtures are relocated.
@@ -484,7 +478,7 @@ export default function BathroomRemodelPage() {
 				</section>
 
 				{/* TIMELINE TABLE */}
-				<section className="py-24 bg-[#F8F6F3]">
+				<section id="timeline" className="py-24 bg-[#F8F6F3] scroll-mt-28">
 					<div className="max-w-5xl mx-auto px-6 lg:px-8">
 						<div className="text-center mb-12">
 							<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">
@@ -527,7 +521,7 @@ export default function BathroomRemodelPage() {
 				</section>
 
 				{/* PERMIT SECTION */}
-				<section className="py-24 bg-white">
+				<section id="permits" className="py-24 bg-white scroll-mt-28">
 					<div className="max-w-5xl mx-auto px-6 lg:px-8">
 						<div className="text-center mb-12">
 							<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">
@@ -591,7 +585,7 @@ export default function BathroomRemodelPage() {
 				</section>
 
 				{/* FAQ SECTION */}
-				<section className="py-24 bg-[#F8F6F3]">
+				<section id="faq" className="py-24 bg-[#F8F6F3] scroll-mt-28">
 					<div className="max-w-4xl mx-auto px-6">
 						<h2 className="text-4xl font-black text-[#1F2E2B] uppercase tracking-tighter mb-4">
 							Frequently Asked Questions
@@ -677,63 +671,31 @@ export default function BathroomRemodelPage() {
 					</div>
 				</section>
 
-				{/* WHAT CLIENTS SAY */}
-				<section className="py-24 bg-white border-t border-gray-100">
+				{/* PHOTOS */}
+				<section id="photos" className="py-24 bg-[#1F2E2B] scroll-mt-28">
 					<div className="max-w-5xl mx-auto px-6 lg:px-8">
-						<p className="text-sm font-black uppercase tracking-widest text-[#FFB800] mb-3">What Clark County Homeowners Say</p>
-						<h2 className="text-3xl font-black text-[#1F2E2B] mb-12">Real Reviews from Real Projects</h2>
-						<div className="grid md:grid-cols-3 gap-6">
-							{[
-								{
-									name: "Ruvim C.",
-									location: "Vancouver, WA",
-									body: "Andrey did an outstanding job on our bathroom remodel. The tile work was precise, everything was cleaned up every day, and the finished shower looks incredible. Highly recommend Norbilt for anyone doing a bathroom renovation in Clark County.",
-								},
-								{
-									name: "Taylor K.",
-									location: "Clark County, WA",
-									body: "I had a great experience working with Norbilt on my remodeling project. From start to finish, their team was professional, detail-oriented, and easy to communicate with. The final result turned out even better than I imagined.",
-								},
-								{
-									name: "M. Taylor",
-									location: "Vancouver, WA",
-									body: "I worked with Andrey, who was courteous, professional, efficient, and delivered high-quality work in a timely manner. It's hard to find reliable help these days, and I truly appreciated his attention to detail and expertise.",
-								},
-							].map((r, i) => (
-								<div key={i} className="bg-[#F8F6F3] rounded-2xl p-6 flex flex-col gap-4">
-									<div className="flex gap-0.5">
-										{[...Array(5)].map((_, s) => (
-											<svg key={s} className="w-4 h-4 fill-[#FFB800]" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-										))}
-									</div>
-									<p className="text-gray-700 text-sm leading-relaxed flex-1">&ldquo;{r.body}&rdquo;</p>
-									<div>
-										<p className="font-black text-[#1F2E2B] text-sm">{r.name}</p>
-										<p className="text-gray-400 text-xs">{r.location}</p>
-									</div>
-								</div>
-							))}
+						<div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 mb-10">
+							<div>
+								<p className="text-[#FFB800] font-black uppercase tracking-widest text-sm mb-2">Portfolio</p>
+								<h2 className="text-3xl font-black text-white">See Our Bathroom Work</h2>
+							</div>
+							<Link
+								href="/portfolio"
+								className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-widest text-[#FFB800] hover:text-white transition-colors shrink-0"
+							>
+								View Full Portfolio <ArrowRight className="w-4 h-4" />
+							</Link>
 						</div>
+						<PillarPhotos pillarId="bathroom" />
 					</div>
 				</section>
 
-				{/* SEE OUR WORK */}
-				<section className="py-20 bg-[#1F2E2B]">
-					<div className="max-w-5xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-8">
-						<div className="space-y-3">
-							<p className="text-[#FFB800] font-black uppercase tracking-widest text-sm">Portfolio</p>
-							<h2 className="text-3xl font-black text-white">See Our Bathroom Work</h2>
-							<p className="text-[#A7C4B5] text-sm max-w-md leading-relaxed">
-								Before-and-after photos from tile surrounds, vanity upgrades, and full gut bathroom remodels
-								across Clark County — including Vancouver, Camas, and Battle Ground.
-							</p>
-						</div>
-						<Link
-							href="/portfolio"
-							className="inline-flex items-center gap-3 px-8 py-4 bg-[#FFB800] text-black font-black uppercase tracking-widest rounded-xl hover:scale-105 transition-all shrink-0"
-						>
-							View Portfolio <ArrowRight className="w-5 h-5" />
-						</Link>
+				{/* REVIEWS */}
+				<section id="reviews" className="py-24 bg-[#14201D] scroll-mt-28">
+					<div className="max-w-5xl mx-auto px-6 lg:px-8">
+						<p className="text-sm font-black uppercase tracking-widest text-[#FFB800] mb-3">What Clark County Homeowners Say</p>
+						<h2 className="text-3xl font-black text-white mb-12">Real Reviews from Real Projects</h2>
+						<PillarReviews serviceLabels={["Bathroom Remodel", "Bathroom Tile"]} />
 					</div>
 				</section>
 

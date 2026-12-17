@@ -4,29 +4,37 @@ import {
 	CheckCircle2,
 	ArrowRight,
 	Home,
-	Clock,
 	Hammer,
 	Settings,
 	Paintbrush,
 	Lightbulb,
-	ShieldCheck,
 	Phone,
 	Construction,
-	Star,
-	Quote,
-	Zap,
 } from "lucide-react";
 
 import SectionHeader from "@/app/components/SectionHeader";
 import LeadFormSection from "@/app/components/LeadFormSection";
+import Breadcrumbs from "@/app/components/Breadcrumbs";
+import ProofStrip from "@/app/components/pillar/ProofStrip";
+import PillarToc from "@/app/components/pillar/PillarToc";
+import PillarReviews from "@/app/components/pillar/PillarReviews";
+
+const tocItems = [
+	{ id: "cost", label: "Cost" },
+	{ id: "tasks", label: "What We Handle" },
+	{ id: "reviews", label: "Reviews" },
+	{ id: "faq", label: "FAQ" },
+];
 
 export const metadata = {
-	title: "Handyman Services Vancouver WA | Norbilt",
-	description: "Licensed handyman in Vancouver WA. Small repairs, TV mounting, drywall patches, door fixes & more. Same-day available. Clark County. Free estimate.",
+	title: "Handyman Services in Vancouver, WA | Owner-Run | Norbilt",
+	description:
+		"Small repairs, TV mounting, drywall patches, and punch lists across Clark County. Typical cost $100–$600. Free estimate. Licensed NORBI**741CS.",
 	alternates: { canonical: "https://www.norbilt.com/services/handyman" },
 	openGraph: {
-		title: "Handyman Services Vancouver WA | Norbilt",
-		description: "Licensed handyman in Vancouver WA. Small repairs, TV mounting, drywall patches, door fixes & more. Same-day available. Free estimate.",
+		title: "Handyman Services in Vancouver, WA | Owner-Run | Norbilt",
+		description:
+			"Small repairs, TV mounting, drywall patches, and punch lists across Clark County. Typical cost $100–$600.",
 		url: "https://www.norbilt.com/services/handyman",
 	},
 };
@@ -73,14 +81,6 @@ export default function HandymanPage() {
 					__html: JSON.stringify({
 						"@context": "https://schema.org",
 						"@graph": [
-							{
-								"@type": "BreadcrumbList",
-								itemListElement: [
-									{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.norbilt.com" },
-									{ "@type": "ListItem", position: 2, name: "Services", item: "https://www.norbilt.com/services" },
-									{ "@type": "ListItem", position: 3, name: "Handyman Services", item: "https://www.norbilt.com/services/handyman" },
-								],
-							},
 							{
 								"@id": "https://www.norbilt.com/#business",
 							},
@@ -223,14 +223,8 @@ export default function HandymanPage() {
 				</div>
 			</section>
 
-			{/* BREADCRUMB */}
-			<div className="bg-[#FDFCFB] border-b border-gray-100">
-				<div className="max-w-7xl mx-auto px-6 lg:px-8 py-3">
-					<Link href="/services" className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#2D5A3D] hover:text-[#FFB800] transition-colors">
-						&larr; All Services
-					</Link>
-				</div>
-			</div>
+			<Breadcrumbs items={[{ name: "Services", href: "/services" }, { name: "Handyman" }]} />
+			<PillarToc items={tocItems} />
 
 			{/* AUTHOR & DATE BAR */}
 			<div className="bg-[#1F2E2B] border-b border-white/10 py-3 px-6">
@@ -240,29 +234,7 @@ export default function HandymanPage() {
 				</div>
 			</div>
 
-			{/* TRUST STRIP */}
-			<section className="py-8 bg-[#1F2E2B] border-y-4 border-[#FFB800]/20 text-white">
-				<div className="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-6">
-					<div className="flex items-center gap-3">
-						<ShieldCheck className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Licensed & Insured
-						</span>
-					</div>
-					<div className="flex items-center gap-3">
-						<Clock className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							Same-Day & Next-Day Available
-						</span>
-					</div>
-					<div className="flex items-center gap-3">
-						<Zap className="text-[#FFB800] w-5 h-5" />
-						<span className="text-[#A7C4B5] font-black text-xs uppercase tracking-[0.2em]">
-							No Minimum Job Size
-						</span>
-					</div>
-				</div>
-			</section>
+			<ProofStrip />
 
 			{/* CORE CONTENT */}
 			<section className="py-24 lg:py-32 bg-white">
@@ -363,7 +335,7 @@ export default function HandymanPage() {
 			</section>
 
 			{/* FULL SERVICE LIST */}
-			<section className="py-24 bg-white">
+			<section id="tasks" className="py-24 bg-white scroll-mt-28">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8">
 					<div className="border border-[#E8E4DE] rounded-2xl p-8 lg:p-12 bg-[#FDFCFB]">
 						<h3 className="text-sm font-black uppercase tracking-widest text-[#2D5A3D] mb-8">
@@ -418,7 +390,7 @@ export default function HandymanPage() {
 			</section>
 
 			{/* PRICING + NEAR ME SECTION */}
-			<section className="py-24 bg-[#1F2E2B] text-white">
+			<section id="cost" className="py-24 bg-[#1F2E2B] text-white scroll-mt-28">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8">
 					<div className="text-center mb-16">
 						<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">Transparent Pricing</span>
@@ -426,7 +398,15 @@ export default function HandymanPage() {
 							Handyman Cost in Vancouver WA
 						</h2>
 						<p className="mt-4 text-[#A7C4B5] max-w-xl mx-auto font-medium">
-							2026 local rates for licensed handyman work in Clark County. Every job gets a free written estimate before we start.
+							2026 local rates for licensed handyman work in Clark County. Every job gets a free written estimate before we start. See the full{" "}
+							<Link href="/pricing" className="text-[#FFB800] font-bold underline hover:text-white">
+								Clark County pricing guide
+							</Link>{" "}
+							or the{" "}
+							<Link href="/blog/handyman-cost-vancouver-wa" className="text-[#FFB800] font-bold underline hover:text-white">
+								handyman cost breakdown
+							</Link>
+							.
 						</p>
 					</div>
 					<div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -449,6 +429,12 @@ export default function HandymanPage() {
 					</div>
 				</div>
 			</section>
+
+			<LeadFormSection service="Handyman Service" />
+
+			{/* TODO(andrey): add 4–10 photos from a real handyman job — no handyman
+			    category exists yet in content/portfolioPhotos.ts, so no photo
+			    section renders here rather than guessing at placeholder images. */}
 
 			{/* NEAR ME CITY GRID */}
 			<section className="py-16 bg-[#F8F6F3]">
@@ -507,7 +493,7 @@ export default function HandymanPage() {
 			</section>
 
 			{/* FAQ SECTION */}
-			<section className="py-24 bg-white">
+			<section id="faq" className="py-24 bg-white scroll-mt-28">
 				<div className="max-w-4xl mx-auto px-6 lg:px-8">
 					<SectionHeader
 						eyebrow="FAQ"
@@ -570,7 +556,7 @@ export default function HandymanPage() {
 			</section>
 
 			{/* REVIEWS */}
-			<section className="py-24 bg-[#F8F6F3]">
+			<section id="reviews" className="py-24 bg-[#F8F6F3] scroll-mt-28">
 				<div className="max-w-7xl mx-auto px-6 lg:px-8">
 					<div className="text-center mb-16 space-y-3">
 						<span className="text-[#FFB800] font-black uppercase tracking-[0.3em] text-sm">
@@ -579,71 +565,8 @@ export default function HandymanPage() {
 						<h2 className="text-3xl md:text-4xl font-black text-[#1F2E2B] uppercase tracking-tighter">
 							What Homeowners Say
 						</h2>
-						<div className="flex justify-center items-center gap-1 pt-1">
-							{[...Array(5)].map((_, i) => (
-								<Star key={i} className="w-5 h-5 fill-[#FFB800] text-[#FFB800]" />
-							))}
-							<span className="text-[#1F2E2B] font-black text-sm ml-2">Clark County</span>
-						</div>
 					</div>
-					<div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-						{[
-							{
-								quote: "We had a positive experience with Norbilt here in Vancouver, WA. I worked with Andrey, who was courteous, professional, efficient, and delivered high-quality work in a timely manner. It's hard to find reliable help these days, and I truly appreciated his attention to detail and expertise.",
-								name: "M. Taylor",
-								location: "Vancouver, WA",
-							},
-							{
-								quote: "I couldn't hold back on leaving a review, gotta say I am impressed with their professionalism! Came in, did the job and left a clean site always! I will recommend them to everyone!",
-								name: "Dennis",
-								location: "Vancouver, WA",
-							},
-							{
-								quote: "Great experience with Norbilt. Andrey and his team were professional, easy to work with, and delivered high-quality work. Everything was smooth from start to finish. Highly recommend!",
-								name: "Sam Y.",
-								location: "Vancouver, WA",
-							},
-							{
-								quote: "Andre, did a great job! He's very good at listening to the customer, he cares about making sure he gets it done, also he came on time and did with short notice from me the customer. Excellent service, I highly recommend him for any work needed. Five stars!",
-								name: "Susan",
-								location: "Vancouver, WA",
-							},
-							{
-								quote: "I had a great experience working with Norbilt on my remodeling project. From start to finish, their team was professional, detail-oriented, and easy to communicate with. Andrey was especially helpful — he made sure everything stayed on track and met my expectations.",
-								name: "Taylor K.",
-								location: "Vancouver, WA",
-							},
-							{
-								quote: "Andrey and his team did an excellent job. There was a mix up with the material that I ordered and Andrey handled the situation professionally with grace and patience. He communicated every step of the way, was timely and pleasant to work with.",
-								name: "Dawn Trano",
-								location: "Vancouver, WA",
-							},
-						].map((review, i) => (
-							<div
-								key={i}
-								className="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover:shadow-lg hover:border-[#FFB800]/30 transition-all duration-300 flex flex-col gap-4"
-							>
-								<div className="flex gap-1">
-									{[...Array(5)].map((_, j) => (
-										<Star key={j} className="w-4 h-4 fill-[#FFB800] text-[#FFB800]" />
-									))}
-								</div>
-								<Quote className="w-6 h-6 text-[#FFB800]/30" />
-								<p className="text-gray-700 leading-relaxed text-sm italic flex-1">
-									&ldquo;{review.quote}&rdquo;
-								</p>
-								<div className="flex items-center gap-3 pt-3 border-t border-gray-100">
-									<div className="w-9 h-9 rounded-full bg-[#1F2E2B] flex items-center justify-center text-white font-black text-xs">
-										{review.name[0]}
-									</div>
-									<div>
-										<p className="font-black text-[#1F2E2B] text-sm">{review.name}</p>
-										<p className="text-xs text-gray-400">{review.location}</p>
-									</div>
-								</div>
-							</div>
-						))}
-					</div>
+					<PillarReviews serviceLabels={["Home Repairs"]} />
 				</div>
 			</section>
 
