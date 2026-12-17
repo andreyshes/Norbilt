@@ -114,7 +114,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		"home-additions",
 		"commercial",
 		"construction-defect-repair",
-		"crown-molding",
 		"deck-repair",
 		"dry-rot-repair",
 		"grab-bar-installation",
@@ -503,12 +502,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		},
 		{
 			url: `${baseUrl}/blog/adu-in-law-suite-guide-clark-county-wa`,
-			lastModified: new Date("2026-12-01"),
-			changeFrequency: "monthly",
-			priority: 0.9,
-		},
-		{
-			url: `${baseUrl}/blog/crown-molding-installation-cost-vancouver-wa`,
 			lastModified: new Date("2026-12-01"),
 			changeFrequency: "monthly",
 			priority: 0.9,

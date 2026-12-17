@@ -105,7 +105,6 @@ export const locationsData: Record<string, CityData> = {
 			"home-additions": "Home additions in Camas are permitted through the City of Camas Community Development Department, which has a reputation for thorough permit review and inspection — plan for an extended permit timeline compared to some other Clark County jurisdictions. Camas addition projects often involve high-quality finish expectations: homeowners here typically specify custom tile, premium fixtures, and finish carpentry that matches the existing home rather than builder-grade alternatives. Common addition scopes in Camas include garage conversions to in-law suites and room additions for a home office or guest suite. ADU regulations in Camas have specific requirements that vary by zoning — we review the applicable rules for your property during the estimate. Written flat-rate price covering design coordination, permits, and all finish work.",
 			"construction-defect-repair": "Construction defect and water damage repair in Camas often involves higher-end homes where the existing finish quality sets a high bar for repair work. A defect repair in Prune Hill or Lacamas Shores isn't just patching drywall — it's matching premium tile, custom trim, and paint finishes that require precise work to restore invisibly. We start by identifying the moisture source and the full extent of damage before any restoration begins. Common Camas defect patterns include window flashing failures in 1990s and 2000s construction, inadequate roof-to-wall flashing at additions and bump-outs, and siding installation that allowed water to contact framing. We document our findings in writing, which supports HOA warranty claims and homeowner's insurance documentation. Free written estimate after assessment.",
 			"commercial": "Commercial handyman and facility maintenance in Camas serves the Camas business corridor — including downtown Camas retail, the Paper Mill District area, and professional office properties along 192nd and surrounding corridors. We handle interior maintenance and tenant improvement work for commercial properties here: door hardware repair and replacement, drywall and ceiling tile repair, restroom accessory installs, and general punch list work. Certificate of insurance available for property management programs. After-hours and weekend scheduling available for occupied businesses. For commercial work in Camas requiring permits, we apply through the City of Camas Community Development Department.",
-			"crown-molding": "Crown molding installation in Camas is in high demand — many of the city's 1990s and 2000s homes were built without any trim package, and owners who've been in their Prune Hill or Lacamas Shores home for several years are ready to add the architectural detail that makes a custom home feel finished. We install everything from simple 3-inch paint-grade cove to built-up stacked crown assemblies that match the quality level of Camas homes. All inside corners are coped, not mitered, so joints stay tight as the house moves seasonally. We also install wainscoting, chair rail, and door and window casing as part of the same scope. Free written estimate for all Camas homeowners — pricing is based on your specific room dimensions, not a generic average.",
 		},
 	},
 	ridgefield: {
@@ -1060,45 +1059,6 @@ export const servicesData: Record<string, ServiceData> = {
 			{
 				q: "Do you repair window and door leaks?",
 				a: "Yes. Window and door leak repair is a common issue in Clark County's wet climate. We identify the entry point — often failed flashing, caulk, or improper installation — fix the source, and restore any interior damage to drywall, trim, or flooring.",
-			},
-		],
-	},
-
-	"crown-molding": {
-		title: "Crown Molding & Trim Installation",
-		description:
-			"Crown molding is one of the most impactful upgrades a homeowner can make — it adds architectural character, visual height, and a finished quality that builder-grade homes rarely have from the start. Norbilt installs crown molding, cove molding, coffered ceiling details, wainscoting, chair rail, and full custom trim packages throughout Clark County. Every piece is hand-fit to your actual walls, coped at inside corners for tight joints, and nailed cleanly before you paint.",
-		process:
-			"We measure every wall and ceiling angle in the room before cutting anything. Inside corners are coped — not mitered — for joints that stay tight as the house moves seasonally. Outside corners are mitered to degree. Nail holes are filled and sanded before we leave. A single room (crown, baseboard, door casing) is typically completed in one day, leaving it ready to paint.",
-		features: [
-			"Crown Molding",
-			"Cove & Coffered Details",
-			"Wainscoting & Chair Rail",
-			"Door & Window Casing",
-			"Baseboard Install",
-			"Precision Coped Joints",
-		],
-		limitToCities: ["vancouver", "camas"],
-		faqs: [
-			{
-				q: "What is crown molding installation?",
-				a: "Crown molding is a decorative trim profile installed at the junction of walls and ceilings. It frames rooms, adds architectural detail, and visually raises the ceiling line. Profiles range from simple 3-inch cove to elaborate multi-piece built-up crown. We install everything from standard paint-grade profiles to custom stacked assemblies.",
-			},
-			{
-				q: "How much does crown molding installation cost in Vancouver WA?",
-				a: "Crown molding installation in Clark County typically runs $8–$20 per linear foot installed, depending on profile complexity, ceiling height, and room shape. A standard 12×14 living room (roughly 52 LF of crown) typically runs $500–$1,500 fully installed. Built-up stacked crown runs $20–$35/LF. We provide free written estimates — the number is based on your specific room, not a generic average.",
-			},
-			{
-				q: "What's the difference between coped and mitered inside corners?",
-				a: "Mitered inside corners (two pieces cut at 45°) look fine initially but open as wood expands and contracts seasonally. Coped corners (one piece cut to follow the profile of the other) stay tight year-round. Norbilt copes all inside corners as standard practice. It takes longer but produces joints that last.",
-			},
-			{
-				q: "Can crown molding be installed in rooms with cathedral or vaulted ceilings?",
-				a: "Crown molding on vaulted ceilings requires spring-angle calculations and compound miter cuts — it's significantly more complex than standard flat-ceiling installation. We handle vaulted crown installation, though we recommend a site walkthrough before quoting since every vault is different.",
-			},
-			{
-				q: "Do you install wainscoting and chair rail too?",
-				a: "Yes. We install traditional raised-panel wainscoting, beadboard wainscoting, board and batten, chair rail, and picture rail. These are frequently done as part of the same trim package as crown molding — one project, one visit, one consistent finish.",
 			},
 		],
 	},

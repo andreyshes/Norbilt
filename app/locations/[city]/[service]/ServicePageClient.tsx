@@ -20,7 +20,6 @@ import {
 	BadgeCheck,
 	Zap,
 	Building2,
-	Layers,
 	PlusSquare,
 } from "lucide-react";
 import Link from "next/link";
@@ -40,7 +39,6 @@ const iconMap: Record<string, any> = {
 	"home-additions": PlusSquare,
 	"commercial": Building2,
 	"construction-defect-repair": Wrench,
-	"crown-molding": Layers,
 };
 
 function getHeroIntro(city: any, cityNameShort: string, serviceSlug: string, serviceTitle: string): string {
@@ -75,7 +73,6 @@ function getTimelineFaq(serviceSlug: string, cityNameShort: string): string {
 		"home-additions": `Room addition timelines in ${cityNameShort} depend heavily on permit approval speed and scope. Once permits are approved, a framed room addition typically takes 6–10 weeks from groundwork to finish. Garage conversions with no structural changes run 4–8 weeks.`,
 		"commercial": `Commercial work in ${cityNameShort} is scheduled around your business hours. Single-trade punch list work is typically completed in one visit. Multi-trade tenant improvement scopes are phased over days to weeks and planned to minimize disruption to operations.`,
 		"construction-defect-repair": `Construction defect and water damage repair timelines vary by the extent of damage found. A typical water damage rebuild — drywall, flooring, and trim — takes 3–7 days once mitigation is complete and the area is dried out. We assess the full scope and give you a written timeline at the estimate.`,
-		"crown-molding": `Crown molding installation in a standard room in ${cityNameShort} takes one day from measuring to filling nail holes. Larger scopes covering multiple rooms, wainscoting, and built-up profiles are typically completed in 2–3 days. Ready to paint when we leave.`,
 	};
 	return timelines[serviceSlug] || `Most projects in ${cityNameShort} finish in 1–2 days. We give you a written timeline before any work begins.`;
 }

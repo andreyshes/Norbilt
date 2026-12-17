@@ -59,7 +59,6 @@ const SERVICE_COLUMNS: {
 		items: [
 			{ name: "Flooring Installation", href: "/services/flooring", desc: "LVP, tile & hardwood installation" },
 			{ name: "Finish Carpentry", href: "/services/finish-carpentry", desc: "Baseboards, casing & custom trim" },
-			{ name: "Crown Molding", href: "/services/crown-molding", desc: "Vancouver & Camas" },
 		],
 	},
 	{

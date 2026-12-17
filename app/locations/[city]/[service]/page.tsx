@@ -44,7 +44,6 @@ export async function generateMetadata({ params }: any): Promise<Metadata> {
 		"home-additions": `Home Additions in ${cityName} WA | Norbilt`,
 		"commercial": `Commercial Handyman in ${cityName} WA | Norbilt`,
 		"construction-defect-repair": `Construction Defect Repair in ${cityName} WA | Norbilt`,
-		"crown-molding": `Crown Molding in ${cityName} WA | Norbilt`,
 	};
 
 	const descMap: Record<string, string> = {
@@ -63,7 +62,6 @@ export async function generateMetadata({ params }: any): Promise<Metadata> {
 		"home-additions": `Licensed room additions, garage conversions & in-law suites in ${cityName}, WA. Permit management included. Free written estimate.`,
 		"commercial": `Commercial handyman & building maintenance in ${cityName}, WA. Tenant improvements, door repair, drywall. COI available. After-hours scheduling.`,
 		"construction-defect-repair": `Construction defect & water damage repair in ${cityName}, WA. Dry rot, water intrusion, builder defects & post-damage rebuild. Free written estimate.`,
-		"crown-molding": `Crown molding & trim installation in ${cityName}, WA. Coped joints, wainscoting, casing & built-up profiles. Licensed. Free estimate.`,
 	};
 
 	const shortTitle = titleMap[serviceSlug] ?? `${serviceData.title} in ${cityName} WA | Norbilt`;
