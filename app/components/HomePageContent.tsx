@@ -229,7 +229,8 @@ export default function HomePageContent() {
 								<span className="inline-flex items-center px-4 py-1.5 rounded-md bg-[#FFB800] text-black text-xs font-black uppercase tracking-widest shadow-lg">
 									Licensed Contractor
 								</span>
-								<span className="inline-flex items-center gap-2 text-white font-bold text-sm drop-shadow-md">
+								{/* Mobile: dropped — the H1 already says Vancouver, WA */}
+								<span className="hidden md:inline-flex items-center gap-2 text-white font-bold text-sm drop-shadow-md">
 									<MapPin className="w-5 h-5 text-[#FFB800]" />
 									VANCOUVER, WASHINGTON
 								</span>
@@ -238,18 +239,22 @@ export default function HomePageContent() {
 							<motion.h1
 								initial={{ opacity: 0, x: -30 }}
 								animate={{ opacity: 1, x: 0 }}
-								className="text-5xl md:text-7xl lg:text-7xl font-black text-white leading-[0.95] tracking-tighter uppercase drop-shadow-2xl"
+								className="text-[42px] md:text-7xl lg:text-7xl font-black text-white leading-[0.95] tracking-tighter uppercase drop-shadow-2xl"
 							>
 								General <br />
 								<span className="text-[#FFB800]">Contractor</span> <br />
 								Vancouver, WA
 							</motion.h1>
 
-							<p className="text-xl md:text-2xl text-white/90 leading-relaxed max-w-2xl font-medium drop-shadow-md border-l-8 border-[#FFB800] pl-6">
+							{/* Mobile: one short sentence so the button clears the fold. Desktop keeps the full paragraph. */}
+							<p className="md:hidden text-xl text-white/90 leading-relaxed max-w-2xl font-medium drop-shadow-md border-l-8 border-[#FFB800] pl-6">
+								Licensed, bonded and insured. Kitchen and bathroom remodels, flooring and finish carpentry across Clark County.
+							</p>
+							<p className="hidden md:block text-xl md:text-2xl text-white/90 leading-relaxed max-w-2xl font-medium drop-shadow-md border-l-8 border-[#FFB800] pl-6">
 								Licensed, bonded and insured general contractor in Vancouver, WA, specializing in kitchen and bathroom remodels, flooring installation and finish carpentry. Free written estimates across Clark County.
 							</p>
 
-							<div className="pt-8 space-y-4">
+							<div className="pt-6 md:pt-8 space-y-4">
 								{/* Mobile/tablet: the form isn't in the hero, so this scrolls to it further down the page */}
 								<button
 									type="button"

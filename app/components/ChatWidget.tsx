@@ -145,7 +145,7 @@ export default function ChatWidget() {
 			{/* CHAT PANEL */}
 			{open && (
 				<div
-					className={`fixed bottom-40 sm:bottom-24 z-50 w-[calc(100vw-2rem)] sm:w-[400px] max-h-[600px] flex flex-col rounded-2xl shadow-2xl overflow-hidden border border-[#E8E4DE] ${
+					className={`hidden md:flex fixed bottom-40 sm:bottom-24 z-50 w-[calc(100vw-2rem)] sm:w-[400px] max-h-[600px] flex-col rounded-2xl shadow-2xl overflow-hidden border border-[#E8E4DE] ${
 						formInView ? "left-4 sm:left-6" : "right-4 sm:right-6"
 					}`}
 				>
@@ -234,9 +234,11 @@ export default function ChatWidget() {
 			{/* FAB */}
 			<button
 				onClick={() => setOpen((v) => !v)}
-				// bottom-24 on mobile clears the sticky Call/Text bar (StickyMobileCTA); desktop has no sticky bar so it sits lower.
+				// Hidden on mobile entirely — the sticky Call/Text bar (StickyMobileCTA) already covers
+				// call/text there, and the bubble was overlapping hero buttons/text at narrow widths.
+				// Desktop has no sticky bar, so the chat bubble is the only quick-contact affordance there.
 				// Switches to the left side while a lead form is in view so it never overlaps the form card (always on the right of its layout).
-				className={`fixed bottom-24 sm:bottom-6 z-50 w-14 h-14 rounded-full bg-[#1F2E2B] shadow-2xl flex items-center justify-center hover:scale-110 transition-transform border-2 border-[#FFB800] ${
+				className={`hidden md:flex fixed bottom-6 z-50 w-14 h-14 rounded-full bg-[#1F2E2B] shadow-2xl items-center justify-center hover:scale-110 transition-transform border-2 border-[#FFB800] ${
 					formInView ? "left-4 sm:left-6" : "right-4 sm:right-6"
 				}`}
 				aria-label="Chat with Norbilt"
